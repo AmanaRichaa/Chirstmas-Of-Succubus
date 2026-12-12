@@ -1,0 +1,76 @@
+@BGM:Stop
+@SE:Stop
+@BGM:BGM_Intro_SnowyVillage
+@Img:Left:Delete
+@Img:Right:Delete
+@Img:Center:Delete
+@Name:Delete
+@Event:FadeOut
+@Event:SwitchMesageBox_Intro
+@Img:Back:BG:Cafe2
+@Event:FadeIn:WaitSys
+We brought in a big fir tree we'd cut down in the forest and stood it up in the room,<>and the two of us got to work decorating it with ornaments and string lights.
+@Name:Merino
+@Img:Center:Chara:Merino:Normal_Open
+"Isn't this nice! Decorating, I mean!<>It really feels like Christmas is just around the corner!"
+@Img:Center:Chara:Merino:Normal_Grin
+"That reminds me, there was this movie a long time ago, right? Where they fight off burglars by making them step on ornaments.
+@Img:Center:Chara:Merino:Doya
+Whenever I see these, I just can't help thinking of that movie."
+@Img:Center:Chara:Merino:Normal_Open_S
+"Huh? You don't know it? ...Come to think of it, how old are you, Onii-san?"
+@Img:Center:Chara:Merino:Normal_Open_S
+"Me? I only came into being the other day<sprite=0><>Well, of course. I'm a dream demon made for this year's Christmas<sprite=0>"
+@Img:Center:Chara:Merino:Normal_Open
+"Listen, Onii-san. Dream demons are born from everyone's fantasies.<>And I mean everyone, young and old, men and women. So there's nothing odd about me knowing an old movie or two<sprite=0>"
+@Img:Center:Chara:Merino:Normal_Open
+"Anyway, never mind that, it's decorating time!<sprite=0> I'll do the ornaments,<>so you handle the ribbons, Onii-san<sprite=0>"
+@Img:Center:Chara:Merino:Smile_Closed
+"What do you think, Onii-san?<sprite=0> Should I put up this apple or the bell?<>Ooh, the bell?<sprite=0> Then that's what I'll go with~<sprite=0>"
+@Img:Center:Chara:Merino:Normal_Closed
+"...The two of us decorating one tree together...<>It's kinda like we're family, or lovers, huh<sprite=0>"
+@Img:Center:Chara:Merino:Normal_Grin
+"Fufu<sprite=0> Did that make you a little flustered?<sprite=0><>Well, you can't leave this place until Christmas Day, Onii-san,<>so until then, you're pretty much family with me anyway~<sprite=0>"
+@Img:Center:Chara:Merino:Normal_Closed
+"...Do you want to get out of here soon, Onii-san?"
+@Img:Center:Chara:Merino:Normal_Open_S
+"Huh...? 'I'll stick it out until I get Santa's present'?
+@Img:Center:Chara:Merino:Forced_Smile
+Oh, i-is that so!<sprite=0> Geez~, aren't you the greedy one<sprite=0>"
+@Img:Center:Chara:Merino:Normal_Closed
+"Well, it's true the preparations are going smoothly, since you've been working so hard.
+@Img:Center:Chara:Merino:Normal_Open
+I'm sure you'll get your present, too!<sprite=0>"
+@Img:Center:Chara:Merino:Normal_Grin
+"But aren't you tired?<sprite=0> It's fine to rest juuust a little, you know?<sprite=0><>C'mon, how about a nice, relaxing cup of tea with me for once?<sprite=0>"
+@Img:Center:Chara:Merino:Smile_Ehe
+"If you rush too much, you'll run out of things to do before Christmas, you know?<sprite=0><>Taking breaks is an important job too~<sprite=0>"
+@Img:Center:Chara:Merino:Doya
+"Come on, come on, I'll make the tea myself for a change<sprite=0><>so you just sit on the sofa and rest, Onii-saaan<sprite=0>"
+@Name:Delete
+@Img:Center:Delete
+Merino pattered off to the kitchen.<>She came back with a tea set on a tray.
+@Img:Center:Chara:Merino:Normal_Closed
+Warm steam and a soothing aroma. I wanted to keep gazing at the tree like this a little longer, too,<>so I decided to take a breather with Merino.
+@Name:Merino
+@Img:Center:Chara:Merino:Smile_Ehe
+"Haaah...<sprite=0> Time spent not working really is the happiest time~<sprite=0>
+@Img:Center:Chara:Merino:Normal_Grin
+So thanks to you, Onii-san, I'm happy all the time<sprite=0> Thank you so much<sprite=0>"
+@Img:Center:Chara:Merino:Normal_Open_S
+"...By the way~, Onii-san... once you go back to your world,<>will you spend Christmas like this with some other girl?"
+@Img:Center:Chara:Merino:Normal_Open_S
+"...'No plans'?
+@Img:Center:Chara:Merino:Smile_Ehe
+Reaaally?<sprite=0><>A kind guy like you must have someone special, don't you~?<sprite=0>"
+@Img:Center:Chara:Merino:Normal_Grin
+"Hmmm...<sprite=0> Well, fine, whatever<sprite=0><>At least here, it's just you and me, Onii-san~<sprite=0>"
+@Img:Center:Chara:Merino:Normal_Open
+"...Oh, I know<sprite=0> Aren't you worn out from all the decorating, Onii-san?<sprite=0><>Don't you wanna flop down on the bed for a little rest?<sprite=0><sprite=0>"
+@Img:Center:Chara:Merino:Normal_Grin
+"Go ahead, go ahead<sprite=0> Lie down on your back on the bed and rest<sprite=0>"
+@Name:Delete
+When I lay down on my back on the bed as she said, Merino walked right up beside me.
+@Name:Merino
+@Img:Center:Chara:Merino:Drunk_Open
+"Ehehe<sprite=0> Then I'm going on break... in this VIP seat right here~<sprite=0>"

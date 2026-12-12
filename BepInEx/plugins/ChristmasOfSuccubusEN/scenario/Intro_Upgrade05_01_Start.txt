@@ -1,0 +1,106 @@
+@BGM:Stop
+@SE:Stop
+@BGM:BGM_Intro_SnowyVillage
+@Img:Left:Delete
+@Img:Right:Delete
+@Img:Center:Delete
+@Name:Delete
+@Event:FadeOut
+@Event:SwitchMesageBox_Intro
+Christmas Eve was right around the corner, and the workload was finally reaching its peak.<>The number of little people had grown, but even so, we were still short on hands.
+@Name:Delete
+I was heading out far every day too, collecting materials and directing assignments...<>On top of the strain on my arms and legs came the mental work, and the fatigue just kept piling up.
+@Name:Delete
+@Img:Back:BG:Dining_Unlit_Noon
+@Event:FadeIn:WaitSys
+That was when Merino came running up to me.
+@Name:Merino
+@Img:Center:Chara:Merino:Normal_Open
+"Thanks for all your hard work again today, Onii-san~<sprite=0>
+@Img:Center:Chara:Merino:Normal_Open_S
+You've been so busy lately... Is your body holding up okay?<sprite=0>"
+@Img:Center:Chara:Merino:Drunk_Open
+"I know!<sprite=0> Tonight, with my extra-special 'service,'<>I'll soothe both your body and your cock, Onii-san~<sprite=0><>Come on, come on, right this way to the beeed~<sprite=0>"
+@Img:Center:Chara:Merino:Eager_Smile
+"...'I'm tired today, so I'm going to bed'!?<>Wh-wh-wh-what, no way, Onii-san!? Are you out of your mind!?"
+@Img:Center:Chara:Merino:Eager_Smile
+"We're talking about Merino-chan's super-duper lewd sexual services here!?<>Okay then, today it's all-you-can-suck boobs AND all-you-can-sniff armpits! How about that!?"
+@Img:Center:Chara:Merino:Forced_Smile
+"Oh... You're going to bed... I see... You're tired, after all... Can't be helped, right...
+@Img:Center:Chara:Merino:Smile_Ehe
+You're tired, after all... Yeah... Okaaay, good niiight..."
+@Name:Delete
+Leaving the dejected Merino in the room, I headed into the bedroom first.
+@Name:Merino
+@Img:Center:Chara:Merino:Smile_Ehe
+"..."
+@Img:Center:Chara:Merino:Annoyed
+"...Why?"
+@Img:Center:Chara:Merino:Eager_Smile
+"Why won't you have sex with meee~!?<>I'm a succubus, you know!? I can't believe anyone could turn down a dream demon's temptation...!"
+@Img:Center:Chara:Merino:Serious
+"...If that's how you want it, Onii-san, I've got ideas of my own...!"
+@Img:Center:Chara:Merino:Eager_Smile
+"You'd better brace yourself...!<sprite=0>"
+@Name:Delete
+ 
+@Event:FadeOut:WaitSys
+@Img:Center:Delete
+@Img:Back:BG:Bedroom_Morning
+@Event:FadeIn:WaitSys
+@Name:Delete
+The next day.
+@Name:Delete
+I bolted upright. Outside the window, the sun was already high in the sky.<>Crap. I'd overslept. I hurriedly got dressed and headed for the kitchen.
+@Img:Back:BG:Dining_Lit_Morning
+@Img:Center:Chara:Merino:Normal_Closed
+@Name:Delete
+Merino was already there, lounging on the sofa.<>When she saw me, her face lit up with a smile.
+@Name:Merino
+@Img:Center:Chara:Merino:Normal_Open
+"Oh, Onii-san, good mooorning~<sprite=0><sprite=0>"
+@Img:Center:Chara:Merino:Normal_Open_S
+"What's wrong? Why the rush?
+@Img:Center:Chara:Merino:Normal_Open
+Ah, you've been working nonstop lately, after all~<sprite=0> There's no harm in sleeping in once in a while~<sprite=0>"
+@Img:Center:Chara:Merino:Normal_Grin
+"Don't push yourself, Onii-san. Rest when you want to rest, okay~<sprite=0>
+@Img:Center:Chara:Merino:Normal_Open
+I've got some 'breaklunch' (that's breakfast plus lunch) all ready for you~<sprite=0>"
+@Name:Delete
+ 
+@Event:FadeOut:WaitSys
+@Img:Center:Delete
+@Img:Back:BG:Dining_Lit_Noon
+@Event:FadeIn:WaitSys
+@Name:Delete
+I'd overslept again. For some reason I just couldn't get up in the mornings, and I'd been oversleeping day after day.
+@Name:Delete
+@Img:Center:Chara:Merino:Normal_Closed
+Though I was moping over my own uselessness, I got through the day's work<>and sat down to dinner with Merino.
+@Name:Merino
+@Img:Center:Chara:Merino:Normal_Open_S
+"Are you worried about oversleeping, Onii-san?<>That's no good, okay? Don't beat yourself up so much."
+@Img:Center:Chara:Merino:Normal_Open_S
+"...Huh? 'Sorry for oversleeping every day. And sorry for turning you down the other night'...?
+@Img:Center:Chara:Merino:Doya
+Geez~ what are you talking about?<sprite=0> I don't mind one tiny bit~<sprite=0>"
+@Img:Center:Chara:Merino:Normal_Grin
+"Falling a little behind on work is no big deal~<sprite=0>
+@Img:Center:Chara:Merino:Smile_Closed
+Besides, I looove watching your face when you're sleeping so peacefully<sprite=0>"
+@Img:Center:Chara:Merino:Normal_Open
+"It'd feel way worse to make you overdo it~<sprite=0>
+@Img:Center:Chara:Merino:Normal_Grin
+If you got some sleep and feel all refreshed, that's what matters most~<sprite=0>"
+@Img:Center:Chara:Merino:Normal_Open_S
+"Oh? You don't look too convinced.
+@Img:Center:Chara:Merino:Doya
+Fufu<sprite=0> Anyway, don't worry about it. Just sleep nice and soundly again tonight~<sprite=0>"
+@Img:Center:Chara:Merino:Smile_Closed
+"Come on, come on, let's go to bed right after dinner tonight<sprite=0><>If you go to bed early, maybe you'll be able to get up early, right?<sprite=0>
+@Img:Center:Chara:Merino:Drunk_Open
+Now then, get lots of sleep till morning, Onii-san~<sprite=0>"
+@Img:Center:Chara:Merino:Smile_Closed
+@Name:Delete
+At Merino's urging, I went to bed.

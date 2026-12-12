@@ -1,0 +1,27 @@
+@BGM:Stop
+@SE:Stop
+@BGM:BGM_Intro_SnowyVillage
+@Img:Left:Delete
+@Img:Right:Delete
+@Img:Center:Delete
+@Name:Delete
+@Event:FadeOut
+@Event:SwitchMesageBox_Intro
+@Img:Back:BG:Dining_Unlit_Noon
+@Event:FadeIn:WaitSys
+@Name:Merino
+@Img:Center:Chara:Merino:Eager_Smile
+"Th-The sauna's finished!?"
+@Name:Delete
+Indeed it was.
+@Name:Delete
+With the little people's help, in between gathering materials for Christmas,<>we'd finished building a proper wooden sauna room right next to the log cabin.
+@Name:Merino
+@Img:Center:Chara:Merino:Smile_Closed
+"That's amazing!
+@Img:Center:Chara:Merino:Forced_Smile
+...Never mind whether we actually needed to go that far...
+@Img:Center:Chara:Merino:Normal_Open
+Never mind! Now that we've got it, I wanna try it out! Let's go!<sprite=0>"
+@Name:Delete
+To test it out, Merino and I, each wearing nothing but a bath towel,<>stepped into the sauna room.

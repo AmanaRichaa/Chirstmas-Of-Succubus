@@ -1,0 +1,54 @@
+@BGM:Stop
+@SE:Stop
+@BGM:BGM_Intro_SnowyVillage
+@Img:Left:Delete
+@Img:Right:Delete
+@Img:Center:Delete
+@Event:FadeOut
+@Event:SwitchMesageBox_Intro
+@Name:Delete
+@Img:Back:BG:Bedroom_Morning
+@Event:FadeIn:WaitSys
+@Img:Center:Chara:Merino:Normal_Open_S
+@Name:Merino
+"How's it going? Think you can fix it?"
+@Name:Delete
+The bed we'd built ourselves had been getting wobblier and wobblier,<>so I had my head stuck under it, reinforcing it. A rush job apparently had its limits after all.
+@Name:Merino
+@Img:Center:Chara:Merino:Smile_Ehe
+"Well, I guess two people moving around that hard on a bed really puts a lot of strain on it.<>Then again, maybe you were the only one doing all that hard moving<sprite=0>"
+@Name:Merino
+@Img:Center:Chara:Merino:Forced_Smile
+"Huh? Onii-saaan? That was your cue to call me out.<>Does it take that much concentration?"
+@Name:Merino
+@Img:Center:Chara:Merino:Normal_Open_S
+"At least answer me~<sprite=0> Like this, I'm just some weird succubus talking to a butt."
+@Name:Merino
+@Img:Center:Chara:Merino:Normal_Grin
+"Hellooo, Mr. Butt. Heeey, Mr. Butt, hey, hey."
+@Name:Delete
+I could feel Merino patting my butt with little slaps,<>but I had my hands full at the moment.
+@Name:Merino
+@Img:Center:Chara:Merino:Doya
+"Geez~ Looks like this won't be so simple, huh.<>Be careful not to jerk your head up and bonk it, 'kay?"
+@Name:Delete
+Now Merino was squishing and kneading my butt.
+@Name:Merino
+@Img:Center:Chara:Merino:Normal_Open_S
+"...Oh, I know."
+@Name:Delete
+Suddenly, Merino let out a sound like she'd realized something.
+@Name:Delete
+—————————The next moment.
+@Name:Delete
+Shwoop!
+@Name:Delete
+With that sound, I felt my pants yanked down in one go, underwear and all.
+@Name:Delete
+Under the bed, I couldn't help letting out a protest that sounded more like a shriek.
+@Name:Merino
+@Img:Center:Chara:Merino:Normal_Open_S
+"Huh? 'What are you doing'? Well... because there was a butt right there... that's why..."
+@Name:Merino
+@Img:Center:Chara:Merino:Normal_Open_S
+"When a plump little butt's wiggling right in front of you, you just get the urge to strip it, you know...?<>Huh? You don't? You really don't?"

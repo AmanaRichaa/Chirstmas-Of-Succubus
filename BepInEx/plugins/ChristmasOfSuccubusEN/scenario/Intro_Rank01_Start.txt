@@ -1,0 +1,72 @@
+@BGM:Stop
+@SE:Stop
+@BGM:BGM_Intro_SnowyVillage
+@Img:Left:Delete
+@Img:Right:Delete
+@Img:Center:Delete
+@Name:Delete
+@Event:FadeOut
+@Event:SwitchMesageBox_Intro
+@Img:Back:BG:Dining_Unlit_Noon
+@Event:FadeIn:WaitSys
+@Name:Merino
+@Img:Center:Chara:Merino:Normal_Open
+"Oh, welcome baaack~<sprite=0><>Thanks for all your hard work out in the cold, Onii-san~<sprite=0>"
+@Img:Center:Chara:Merino:Normal_Open_S
+"Let's seee~ Did you gather everything we need, like you were supposed to?
+@Img:Center:Chara:Merino:Normal_Open
+Ooone, twooo, threeee... Ooh! That's perfect!"
+@Img:Center:Chara:Merino:Normal_Grin
+"That was way, way quicker than I thought it'd be~<sprite=0> Just what I'd expect from you, Onii-san!<sprite=0>
+@Img:Center:Chara:Merino:Drunk_Open
+...Oh, don't tell me you were looking forward to some service<sprite=0> from me?<sprite=0>"
+@Img:Center:Chara:Merino:Smile_Ehe
+"But before that, could I ask you to put more firewood in the fireplace?<>The fire's gone all droopy, and I wanna get nice and toasty already~<sprite=0>"
+@Name:Delete
+@Img:Back:BG:Dining_Lit_Noon
+I fed the firewood I'd gathered into the fireplace.<>A smoky smell drifted up as the logs charred black, glowing red seams showing through.<>Little by little, they grew into a warm blaze.
+@Name:Merino
+@Img:Center:Chara:Merino:Normal_Open
+"Wowww~<sprite=0> So warm!<>This is nice! It's starting to feel kinda like Christmas!"
+@Img:Center:Chara:Merino:Normal_Open_S
+"Huh? You think it's too early to say that?
+@Img:Center:Chara:Merino:Smile_Closed
+Now, now. A journey of a thousand miles and all that. This is the very first step toward Christmas~<sprite=0>"
+@Img:Center:Chara:Merino:Doya
+"Yeah, bringing you here was totally the right call after all~<sprite=0><>You're so reliable, Onii-san~<sprite=0>"
+@Img:Center:Chara:Merino:Normal_Open_S
+"If it were just me, I'd still be huddled in a corner of the room right now, shivering like crazy.
+@Img:Center:Chara:Merino:Normal_Grin
+Annoying heavy labor is best left to a wonderful guy like you, Onii-san, so cool and dependable!<sprite=0>"
+@Img:Center:Chara:Merino:Doya
+"...Mmm, being warm is so nice...<sprite=0><>I wish I could stay like this forever..."
+@Img:Center:Chara:Merino:Forced_Smile
+"See, I'm a dream demon who came into being just for Christmas, right?<>So once Christmas is over, I just vanish, poof!"
+@Img:Center:Chara:Merino:Smile_Ehe
+"Seems like nobody ever bothers to imagine<>what happens to a Christmas dream demon once Christmas is over."
+@Img:Center:Chara:Merino:Forced_Smile
+"Hooonestly, talk about working a dream demon to the bone, or whatever you'd call it.
+@Img:Center:Chara:Merino:Doya
+Well, in that case, aaall the annoying stuff, I'll just slack o— er, no, no, I'll leave it to someone who can do it well~<sprite=0>"
+@Img:Center:Chara:Merino:Normal_Grin
+"With the little time I've got,<>don't you think the smartest move is to spend it feeling good, all snug in a warm room?<sprite=0>"
+@Img:Center:Chara:Merino:Forced_Smile
+"Oh, but that's got nothing to do with you, Onii-san.<sprite=0> Ahaha<sprite=0>"
+@Img:Center:Chara:Merino:Eager_Smile
+"Ah, hey, no gloomy faces, okay? No, no! Those are forbiddeeen!
+@Img:Center:Chara:Merino:Normal_Open
+Don't worry about it. That's just how dream demons are~<sprite=0>"
+@Img:Center:Chara:Merino:Drunk_Open_S
+"...Phewww...<sprite=0> Anyway, it's getting kinda hot in here~<sprite=0><>I'm getting a little sweaty under my sweater~<sprite=0>"
+@Img:Center:Chara:Merino:Drunk_Open
+"...Wait, oh-ho? Onii-san?<sprite=0><>Were you sneaking peeks at my chest agaaain?<>Curious about the steamy, sweaty smell or something?<sprite=0>"
+@Img:Center:Chara:Merino:Drunk_Grin
+"The smell of sweaty boobs is... a real 'female' kind of scent, you know~<sprite=0><>Swe-eet... rich... a concentrated 'female musk'...<sprite=0>"
+@Img:Center:Chara:Merino:Drunk_Open
+"Actually... sniff, sniff<sprite=0><>I'm kinda getting a suuuper 'male' sort of smell<>coming off your body too, Onii-san...?<sprite=0>"
+@Img:Center:Chara:Merino:Drunk_Open
+"It was cold outside, but it got that steamy under your clothes, huh?
+@Img:Center:Chara:Merino:Drunk_Grin
+...I know! Then let me give you a 'performance check' using that steamy smell,<>to see whether you were working in the forest without slacking off~<sprite=0>"
+@Img:Center:Chara:Merino:Drunk_Open
+"If you worked hard and broke a sweat, I'll give you the 'service' I promised at the start~<sprite=0><>Come on, come on, stand right there and drop your pants and underwear, Onii-san!<sprite=0>"

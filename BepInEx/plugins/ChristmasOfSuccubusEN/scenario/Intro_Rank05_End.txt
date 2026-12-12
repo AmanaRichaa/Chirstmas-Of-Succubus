@@ -1,0 +1,107 @@
+@BGM:Stop
+@SE:Stop
+@BGM:BGMEnding_Rank5_End_Fragile_Heart
+@Img:Left:Delete
+@Img:Right:Delete
+@Img:Center:Delete
+@Name:Delete
+@Event:FadeOut
+@Event:SwitchMesageBox_Intro
+@Img:Back:BG:Bedroom_Night
+@Event:FadeIn:WaitSys
+@Name:Merino
+@Img:Center:Chara:Merino:Drunk_Open
+"...Thank you so much<sprite=0><>Getting to feel you one last time... having proof of you left inside me. I'm so, so happy<sprite=0>"
+@Name:Delete
+The hand stroking my head tightened ever so slightly.<>As if she'd made up her mind about something.
+@Name:Merino
+@Img:Center:Chara:Merino:Drunk_Pout
+"...Once I disappear, your memories of me will disappear too."
+@Name:Delete
+With a start, I tried to lift my head, but Merino held me down.
+@Name:Merino
+@Img:Center:Chara:Merino:Drunk_Open_S
+"That's just how dream demons are. I told you we're born from fantasies, right?<>So when a dream demon disappears, it vanishes from those fantasies—and from memory, too."
+@Img:Center:Chara:Merino:Drunk_Open
+"You'll forget all of it. Ehehe, surprised?"
+@Img:Center:Chara:Merino:Drunk_Open_S
+"But... I'll remember you right up until the moment I disappear.<>That's why I wanted to meet my end with the most wonderful memory of all."
+@Img:Center:Chara:Merino:Drunk_Open
+"...Thanks to you, I got the best memory ever<sprite=0><>I have nothing left to regret. Truly, thank you so much<sprite=0>"
+@Name:Delete
+Words wouldn't come. I was going to forget Merino.<>Then there was something I had to say, right now.
+@Name:Delete
+And yet my eyelids were heavy.<>It was as if an invisible hand were forcing my eyes shut.
+@Name:Merino
+@Img:Center:Chara:Merino:Drunk_Open
+"Fufu<sprite=0> ...Your eyes have gone all heavy and droopy<sprite=0><>Remember? You have to sleep soundly until morning, okay?"
+@Name:Delete
+Merino gently tucked me into bed, limp as I was.
+@Name:Merino
+@Img:Center:Chara:Merino:Drunk_Grin
+"So I cast a tiny spell to make you just a little sleepy, so you can drift right off<sprite=0><>Now, good night<sprite=0> Be a good boy and sleep till morning, okay?<sprite=0>"
+@Name:Delete
+Merino's figure was growing hazy.<>Not just her figure—her face, her voice, her little gestures, everything was slipping away.
+@Name:Merino
+@Img:Center:Chara:Merino:Drunk_Open
+"'A wonderful wife'—that's something to look forward to<sprite=0><>...I'll never get to meet her, so I won't know what kind of person she is, but
+@Img:Center:Chara:Merino:Drunk_Pout
+I'm a little—no, really jealous.<>After all, she gets someone as wonderful as you all to herself."
+@Img:Center:Chara:Merino:Drunk_Open
+"Thank you for the memories, right at the very end<sprite=0><>I'm going to spend every last moment thinking about our time together.<>Ehe<sprite=0> Isn't that lovely?<sprite=0>"
+@Name:Delete
+My memories of Merino thinned like mist and faded away.<>Just like forgetting a dream, everything would surely be gone once I woke.
+@Name:Merino
+@Img:Center:Chara:Merino:Drunk_Open
+"Good night, Onii-san.<>Thank you for the lovely dream.<>I was happy. It was only for a little while, but... so happy."
+@Name:Delete
+@Img:Center:Delete
+Merino left the room.<>I didn't want to forget. And yet the fog in my head grew deeper and thicker.
+@Name:Delete
+If nothing else, I couldn't let myself forget what mattered.<>Any form would do. Her. The days we spent. Our memories. Proof that she had lived.
+@Name:Delete
+So I would never forget that smile.
+@Name:Delete
+As my consciousness faded, I desperately grabbed hold of something.
+ 
+@Event:FadeOut:WaitSys
+@Img:Back:BG:Dining_Unlit_Midnight
+@Event:FadeIn:WaitSys
+@Name:Merino
+@Img:Center:Chara:Merino:Midnight_Normal_Closed
+"Well then, guess I'd better get going<sprite=0> Everyone's waiting for Santa, after all."
+@Img:Center:Chara:Merino:Midnight_Smile_Ehe
+"Whoa... it looks so cold out there..."
+@Img:Center:Chara:Merino:Midnight_Normal_Open_S
+"...He worked so hard, even in cold like this..."
+@Img:Center:Chara:Merino:Midnight_Normal_Open_S
+"Maybe I should've helped him out, at least a little...? Just kidding..."
+@Img:Center:Chara:Merino:Midnight_Forced_Smile
+"I wish we'd had just a little more time together..."
+@Img:Center:Chara:Merino:Midnight_Forced_Smile
+"And there was still... a little more I wanted to say..."
+@Img:Center:Chara:Merino:Midnight_Smile_Ehe
+"I wish I'd had so many more memories."
+@Img:Center:Chara:Merino:Midnight_Forced_Smile
+"Then maybe I wouldn't feel this lonely."
+@Img:Center:Chara:Merino:Midnight_Normal_Open_S
+"Then maybe I wouldn't have to disappear."
+@Img:Center:Chara:Merino:Midnight_Normal_Open_S
+"......"
+@Img:Center:Chara:Merino:Midnight_Normal_Open_S
+"My tummy... it feels warm."
+@Img:Center:Chara:Merino:Midnight_Closed_Grin
+"...Ehe, ehehehehehehehehehe"
+@Img:Center:Chara:Merino:Midnight_Closed_Grin
+"Ehe... hehe......"
+@Img:Center:Chara:Merino:Midnight_Cly1
+   
+@Img:Center:Chara:Merino:Midnight_Cly2
+   
+@Img:Center:Chara:Merino:Midnight_Cly3
+   
+@Event:FadeOut:WaitSys
+@Img:Center:Chara:Merino:Midnight_Cly3
+"...Goodbye, Onii-san. I love you. Always, and forever."
+@Img:Center:Chara:Merino:Midnight_Cly3
+"Merry Christmas."

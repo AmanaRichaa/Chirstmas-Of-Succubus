@@ -1,0 +1,111 @@
+@BGM:Stop
+@SE:Stop
+@BGM:BGM_Intro_SnowyVillage
+@Img:Left:Delete
+@Img:Right:Delete
+@Img:Center:Delete
+@Name:Delete
+@Event:FadeOut
+@Event:SwitchMesageBox_Intro
+"Helloooo~<sprite=0>"
+@Img:Center:Chara:Merino:Normal_Open
+"Oh, huh? Ummm, hello-o? Anybody there? Helloooo~<sprite=0>"
+@Img:Back:BG:Dining_Unlit_Morning
+@Event:FadeIn:WaitSys
+@Name:Merino
+@Img:Center:Chara:Merino:Normal_Open
+@Name:Merino
+"Oh, you're finally awake?<>Good morning, Oniii-san~<sprite=0>"
+@Img:Center:Chara:Merino:Drunk_Open
+"Huh? You only just woke up, and you're already staring straight at my boobs?<>Hey, hey! Could you listen to what I have to say first?"
+@Img:Center:Chara:Merino:Drunk_Open
+"Geez~ Don't stare at a girl's chest that much when you've only just met her~<sprite=0>"
+@Img:Center:Chara:Merino:Normal_Open
+"Now then, let's try this again. Nice to meet you, Onii-san.<>I'm Merino, a dream demon who only appears at Christmas!<sprite=0>"
+@Img:Center:Chara:Merino:Normal_Open_S
+"...Ahh, you've got a ridiculous number of question marks popping up over your head...<>'Where am I?' 'Why am I here?' 'What's a dream demon?'<>It's all written on your face, you know?"
+@Img:Center:Chara:Merino:Normal_Open
+"Let's go in order! First off, this is my world.<>Believe it or not, it's a mysterious world with nobody in it but me and you, Onii-san...<>plus the little people, I guess?<sprite=0>"
+@Img:Center:Chara:Merino:Smile_Closed
+"So, yeah, you were just walking around town, Onii-san,<>but you had suuuch a nice body that I went ahead and kidnapped you~<sprite=0>"
+@Img:Center:Chara:Merino:Eager_Smile
+"Now, as for why you, the chosen Onii-san, have come here!<>Weeell... to put it bluntly..."
+@Img:Center:Chara:Merino:Normal_Open
+"Starting today, I'm gonna leave aaall of this year's Christmas preparations to you, Onii-san!<>Or so I'm thinking~<sprite=0>"
+@Img:Center:Chara:Merino:Forced_Smile
+"Ahh, there they are, there they are. Question marks popping up over your head.<>Okay then, let's get back to the dream demon stuff."
+@Img:Center:Chara:Merino:Normal_Open
+"Onii-san, have you ever heard of dream demons?
+@Img:Center:Chara:Merino:Normal_Open_S
+Oh, no? I seeee~"
+@Img:Center:Chara:Merino:Smile_Closed
+"See, a 'dream demon' is an imaginary creature born from human fantasies."
+@Img:Center:Chara:Merino:Drunk_Open
+"You fantasize about stuff like naughty succubi too, don't you, Onii-san?<>Or ninja girls in super-raunchy outfits? It's that kind of thing~<sprite=0>"
+@Img:Center:Chara:Merino:Eager_Smile
+"And me? I'm the Christmas dream demon, born from Christmas fantasies!
+@Img:Center:Chara:Merino:Normal_Open_S
+A Christmas succubus, so to speak?
+@Img:Center:Chara:Merino:Normal_Open
+...And that's how it is~<sprite=0>
+@Img:Center:Chara:Merino:Smile_Ehe
+That's how it is, buuut..."
+@Img:Center:Chara:Merino:Normal_Open_S
+"You know Santa, right?<>Oh, yes, he's real. He's a dream demon, though."
+@Img:Center:Chara:Merino:Normal_Open
+"So, Santa's job is delivering presents to children all over the world,<>but would you believe it, kids these days go and imagine, 'There's no way one guy could do all that!'"
+@Img:Center:Chara:Merino:Smile_Ehe
+"They even fantasize their way to 'So how would that actually work?'<>Like, there's more than one Santa, or each area has its own Santa in charge."
+@Img:Center:Chara:Merino:Normal_Open_S
+"So now, this is how things are:<>'By order of the head Santa, each area's Santa is entrusted with Christmas for that area.'"
+@Img:Center:Chara:Merino:Normal_Open
+"And the one born out of all that is me, the Christmas succubus."
+@Img:Center:Chara:Merino:Eager_Smile
+"Decorations to liven up Christmas! Preparing the feast! Sorting presents! Delivering them!<>That's the Christmas work I've been entrusted with!"
+@Img:Center:Chara:Merino:Annoyed
+"Buuut, what a pain. Isn't that a pain? It's a pain, right?"
+@Img:Center:Chara:Merino:Annoyed
+"Plus, being told to go out in this cold and start by gathering materials... Ooh, terrible!<>It's so cold I'd be all shivery, brrr. I just don't wanna do it."
+@Img:Center:Chara:Merino:Smile_Ehe
+"So-o-o<sprite=0> I figured a handsome, well-built guy like you, Onii-san, was the perfect one to dump it all on—<>er, outsource it to~<sprite=0>"
+@Img:Center:Chara:Merino:Normal_Open_S
+"Ahh, the question marks are gone, and now an anger mark's popping up over your head?<>Are you thinking something like, 'Why me?'"
+@Img:Center:Chara:Merino:Normal_Grin
+"Relax~<sprite=0> I'm not planning to make you work for free, Onii-san~<sprite=0>"
+@Img:Center:Chara:Merino:Drunk_Open
+"That's right! On Christmas Day, a grown-up good boy like you, Onii-san, who worked hard in my place,<>will properly get a 'present' from the head Santa too!<sprite=0>"
+@Img:Center:Chara:Merino:Doya
+"If you liven up Christmas in my place,<>then whatever you wish for, Onii-san, aaanything at all, just one thing!<>I'll make it come true~<sprite=0>"
+@Img:Center:Chara:Merino:Eager_Smile
+"How about it? Sounds like a good deal, right? It totally is a good deal~<sprite=0>
+@Img:Center:Chara:Merino:Normal_Grin
+A-nd be-sides~<sprite=0>"
+@Img:Center:Chara:Merino:Drunk_Grin
+"Onii-san, aren't you looking at my chest agaaain?<>Are you that curious about them? About my boobs...?<sprite=0>"
+@Img:Center:Chara:Merino:Drunk_Open
+"I've noticed~<sprite=0> You keep sneaking peeks at my boobs, Onii-san...<sprite=0><>They're big, after all~<sprite=0> And they might be a little steamy from the fire, too~<sprite=0><>Did you catch a whiff?<sprite=0>"
+@Img:Center:Chara:Merino:Drunk_Open
+"...Oh!<sprite=0> Your nose just twitched, didn't it?<>Don't tell me you really... sniffed my scent?<sprite=0>"
+@Img:Center:Chara:Merino:Drunk_Grin
+"Ew, ew~<sprite=0> Not only staring right at my boobs, but sniffing their steamy scent too...<sprite=0><>Then how about over here? Look~<sprite=0>"
+@Img:Center:Chara:Merino:Drunk_Grin
+"If I raise my arm like this~ see, my armpit's all damp with sweat too~<sprite=0><>The swe-eet scent of a girl who's been snuggled up in a warm room... is it reaching you, Onii-san?<sprite=0>"
+@Img:Center:Chara:Merino:Drunk_Open
+"Iiif~<sprite=0> you're willing to work hard for me, Onii-san...<sprite=0><>I could give you some... service, you know?<sprite=0>"
+@Img:Center:Chara:Merino:Drunk_Open
+"Looking up close... sniffing them too...<>giving them a squeeze... a lick... and theeen~<sprite=0>"
+@Img:Center:Chara:Merino:Drunk_Grin
+"...Oh-ho? Onii-san, isn't your breathing a little rough?<>And right there in your pants... it's looking suuuper cramped, you know?<sprite=0>"
+@Img:Center:Chara:Merino:Drunk_Open
+"Hmmm...<sprite=0> So you do like this kind of thing~<sprite=0>
+@Img:Center:Chara:Merino:Drunk_Grin
+I seeee...<sprite=0>"
+@Img:Center:Chara:Merino:Drunk_Open
+"Besides the present from Santa, I'll even throw in some service from a 'succubus'~<sprite=0><>So how about it? Wanna give it a try?"
+@Img:Center:Chara:Merino:Drunk_Grin
+"Fufu<sprite=0> ...Look, it's nodding yes, yes<sprite=0><>Your cock is, Onii-san~<sprite=0>"
+@Img:Center:Chara:Merino:Drunk_Open
+"Aha<sprite=0> It twitched even more when I said 'cock'!<sprite=0> How cuuute~<sprite=0>
+@Img:Center:Chara:Merino:Doya
+Well then, do your best~<sprite=0> For starters, 10 logs of firewood!<sprite=0> I'll be waiting~<sprite=0>"
+@Event:FadeOut:WaitSys

@@ -1,0 +1,101 @@
+@BGM:Stop
+@SE:Stop
+@BGM:BGM_Intro_SnowyVillage
+@Img:Left:Delete
+@Img:Right:Delete
+@Img:Center:Delete
+@Name:Delete
+@Event:FadeOut
+@Event:SwitchMesageBox_Intro
+@Img:Back:BG:Dining_Unlit_Noon
+@Event:FadeIn:WaitSys
+@Name:Delete
+Done exploring the forest, I came back to the log cabin.
+@Name:Delete
+Merino was nowhere to be seen, but a cup of cocoa sat on the table, still warm.<>She'd probably just stepped away for a moment.
+@Name:Delete
+On the chair beside the table lay the sweater Merino had taken off, left just as she'd shed it.
+@Name:Delete
+Merino had said that sweater was her one and only outfit—so was she in nothing but a bikini up top right now...?<>Staring at the sweater, I pictured her like that and swallowed hard.
+@Name:Delete
+Just then, Merino came back from the far end of the kitchen, mug in hand.<>The moment she saw me, she looked startled.
+@Name:Merino
+@Img:Center:Chara:Merino:Serious
+"...Onii-san, don't tell me you were about to do it by yourself again, with something that smells like me...?<sprite=0>"
+@Name:Delete
+@Img:Center:Chara:Merino:Normal_Closed
+Merino, now back, was wearing a sweater.
+@Name:Merino
+@Img:Center:Chara:Merino:Normal_Open_S
+"Huh? Oh, that? I've got lots of the same sweater, but that one came unraveled.<>I was just mending it~<sprite=0>"
+@Name:Merino
+@Img:Center:Chara:Merino:Normal_Open_S
+"Then I saw you coming back through the window,<>so I thought I'd make you some cocoa, but...<sprite=0>"
+@Name:Merino
+@Img:Center:Chara:Merino:Drunk_Open
+"Who knew you'd be getting all hot and bothered, thinking it was a sweater I'd just taken off...<sprite=0>"
+@Name:Delete
+I shook my head in denial.
+@Name:Merino
+@Img:Center:Chara:Merino:Drunk_Open
+"Ehh? Really~? But I could've sworn the smell of a horny male was drifting off you, Onii-san...<sprite=0><sprite=0>"
+@Name:Delete
+@Img:Center:Chara:Merino:Forced_Smile
+Giggling, Merino set the cocoa down in front of me.<>We sat facing each other, and I drank it.
+@Name:Merino
+@Img:Center:Chara:Merino:Normal_Open_S
+"Sooo... how about it?<sprite=0>"
+@Name:Delete
+Merino spoke up while mending the unraveled spot on her sweater.
+@Name:Merino
+@Img:Center:Chara:Merino:Normal_Open
+"What do I mean? You told me the other day, didn't you~<sprite=0><>That you wanted to cure your masochism, Onii-san~<sprite=0>"
+@Name:Delete
+The sudden remark made me choke and start coughing.
+@Name:Merino
+@Img:Center:Chara:Merino:Eager_Smile
+"Whoa, whoa, are you okay?"
+@Name:Merino
+@Img:Center:Chara:Merino:Forced_Smile
+"Remember the other time we did it? I was on my back, and you were on top with your cock out...<sprite=0><>but it ended with just grinding...<sprite=0> You seemed kinda hung up on that~<sprite=0>"
+@Name:Merino
+@Img:Center:Chara:Merino:Normal_Open
+"And when I said there was a good way to cure your masochism, you nodded,<>so I figured you must be interested after all~<sprite=0>"
+@Img:Center:Chara:Merino:Normal_Grin
+@Name:Merino
+"...Hmm? Your eyes are darting all over the place, Onii-san<sprite=0> Do you wanna cure it? Or don't you~?<sprite=0><sprite=0>"
+@Name:Merino
+@Img:Center:Chara:Merino:Normal_Open_S
+"'There's no need to cure it'?
+@Img:Center:Chara:Merino:Normal_Grin
+...Hmmm<sprite=0> Acting all tough~<sprite=0><>I know your cock was twitching while you were staring at my sweater, y'know?<sprite=0>"
+@Name:Merino
+@Img:Center:Chara:Merino:Drunk_Grin
+"Stuff like, 'I bet it'd feel good to jerk off while sniffing it<sprite=0>'<>or, 'I wanna feel good all wrapped up in Merino's naughty smell<sprite=0>'...<sprite=0>"
+@Name:Merino
+@Img:Center:Chara:Merino:Drunk_Open
+"Weren't you having suuuch pathetic fantasies and dribbling precum all over the place?<sprite=0><>Am I wrong?<sprite=0>"
+@Name:Merino
+@Img:Center:Chara:Merino:Drunk_Open
+"...See, hard again<sprite=0><sprite=0> That's all the proof I need<sprite=0><>Your willy's rock-hard just from me teasing you with words, so there's no talking your way out of this<sprite=0>"
+@Name:Merino
+@Img:Center:Chara:Merino:Drunk_Grin
+"So, wanna do it? 'Maso Therapy Training'<sprite=0><sprite=0>"
+@Name:Merino
+@Img:Center:Chara:Merino:Drunk_Open
+"It's simple~<sprite=0> Right in front of you, I'll tempt you with the super vulgar,<>super naughty stuff you looove, and you just have to hold out<sprite=0>"
+@Name:Merino
+@Img:Center:Chara:Merino:Drunk_Open
+"Even when I jiggle my boobies or whisper dirty words,<>your cock is absolutely nooot allowed to get hard<sprite=0><sprite=0> Keep your composure and the training's a success<sprite=0>"
+@Name:Merino
+@Img:Center:Chara:Merino:Drunk_Open
+"By the time you stop reacting to my temptations, your masochism will be cured too—that's the plan<sprite=0><>How about it? Don't you wanna give it a try?<sprite=0>"
+@Name:Delete
+I hesitated, but I made up my mind that it was for the sake of changing myself, and nodded.
+@Name:Merino
+@Img:Center:Chara:Merino:Drunk_Grin
+"...Tee-hee<sprite=0><sprite=0>
+@Img:Center:Chara:Merino:Drunk_Open
+Okaaay, then let's begin the training~<sprite=0><>You can stay just like that, Onii-san~<sprite=0><sprite=0>"
+@Name:Delete
+I thought I saw Merino's eyes glint bewitchingly and her lips curl into a lewd smile,<>but it was probably just my imagination.

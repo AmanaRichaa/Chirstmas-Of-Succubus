@@ -1,0 +1,61 @@
+@BGM:Stop
+@SE:Stop
+@BGM:BGM_Intro_SnowyVillage
+@Img:Left:Delete
+@Img:Right:Delete
+@Img:Center:Delete
+@Name:Delete
+@Event:FadeOut
+@Event:SwitchMesageBox_Intro
+@Img:Back:BG:Dining_Unlit_Noon
+@Event:FadeIn:WaitSys
+@Img:Center:Chara:Merino:Serious
+@Name:Merino
+"You know, I really am worried about you, Onii-san."
+@Name:Delete
+One day, with Christmas Eve fast approaching, Merino brought it up with a solemn, formal air.
+@Name:Merino
+@Img:Center:Chara:Merino:Serious
+"Worried about what? Why, the fact that your maso streak hasn't been cured one bit!"
+@Name:Merino
+@Img:Center:Chara:Merino:Drunk_Open
+"Lately, your willy gets all big the second you come back to the room,<>your nose twitches when I just walk by, and if I whisper in your ear, the precum goes spurt, spurt..."
+@Name:Merino
+@Img:Center:Chara:Merino:Normal_Open_S
+"Huh...? 'Like I said, that's all your fault, Merino'?"
+@Name:Merino
+@Img:Center:Chara:Merino:Normal_Open_S
+"...Okay, sure? I'm always holed up in the house, so it's full of my pheromones, yeah?
+@Img:Center:Chara:Merino:Normal_Grin
+And sure, it's kinda fun, so I go out of my way to walk by you and whisper in your ear, yeah?
+@Img:Center:Chara:Merino:Smile_Ehe
+But still! That's got nothing to do with you being a masochist! Oh boy, geez~!<sprite=0><sprite=0>"
+@Name:Merino
+@Img:Center:Chara:Merino:Normal_Open
+"So, you see, before Christmas comes and I'm gone, I'd like to at least cure your masochism.
+@Img:Center:Chara:Merino:Smile_Ehe
+...I mean, your masochism getting worse might be... well, ten or twenty percent my fault<sprite=0>"
+@Name:Merino
+@Img:Center:Chara:Merino:Normal_Open_S
+"I think the way we did the last training session was all wrong.
+@Img:Center:Chara:Merino:Doya
+I mean, you wet yourself like crazy just from watching my air blowjob and air handjob...<sprite=0>"
+@Name:Merino
+@Img:Center:Chara:Merino:Drunk_Grin
+"The whole 'resist temptation' approach was maybe juuust a little too hard<>for your wimpy little cock as it is now...<sprite=0>"
+@Name:Merino
+@Img:Center:Chara:Merino:Eager_Smile
+"So today, I wanna try the complete opposite approach."
+@Name:Merino
+@Img:Center:Chara:Merino:Eager_Smile
+"In other words, you're gonna try being the one 'on the offensive'!"
+@Name:Merino
+@Img:Center:Chara:Merino:Drunk_Open
+"I won't lay a hand on you today. You'll ram your cock into the very back of my pussy...<>It's 'hands-on instruction,' so your body learns how it feels to go on the offensive with a girl<sprite=0>"
+@Name:Merino
+@Img:Center:Chara:Merino:Drunk_Grin
+"......You got hard, didn't you?<sprite=0>
+@Img:Center:Chara:Merino:Drunk_Open
+Seems you're not so against the idea after all~<sprite=0><>Okay then, to the bed!"
+@Name:Delete
+Lured by Merino's smile, I followed her into the bedroom while it was still light out.

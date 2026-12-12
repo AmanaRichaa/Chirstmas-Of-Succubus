@@ -1,0 +1,50 @@
+@BGM:Stop
+@SE:Stop
+@BGM:BGM_Intro_SnowyVillage
+@Img:Left:Delete
+@Img:Right:Delete
+@Img:Center:Delete
+@Event:FadeOut
+@Event:SwitchMesageBox_Intro
+@Name:Delete
+I dumped the materials I'd collected onto the ground with a thud. That was it for today's work.
+@Name:Delete
+Even with the little people's help, getting materials now meant venturing farther out.<>By the time I made it back to the cabin, my whole body was worn out.
+@Img:Back:BG:Dining_Unlit_Noon
+@Event:FadeIn:WaitSys
+Just as I was heaving a sigh, Merino popped her head in.
+@Img:Center:Chara:Merino:Normal_Open
+@Name:Merino
+"Welcome baaack, Onii-san.
+@Img:Center:Chara:Merino:Normal_Open_S
+...Wait, are you okay? You look suuuper tired."
+@Img:Center:Chara:Merino:Normal_Open_S
+"Uh-huh, uh-huh, I see? You've had to start making long trips for materials?
+@Img:Center:Chara:Merino:Normal_Open_S
+And since you can carry a lot more now, the sack's gotten heavy? Ahh, my, my~"
+@Img:Center:Chara:Merino:Normal_Open
+"I know! Then yours truly will give your shoulders a rub, Onii-san!<>Please, have a seat right here<sprite=0>"
+@Img:Center:Chara:Merino:Normal_Open
+"Well then, pardon me. Hup<sprite=0>
+@Img:Center:Chara:Merino:Normal_Open_S
+Oh my, you really are stiff as a board. Carrying heavy loads makes your shoulders tense up, doesn't it."
+@Img:Center:Chara:Merino:Normal_Open_S
+"Huh? Too weak? Ah, er, sorry.
+@Img:Center:Chara:Merino:Smile_Closed
+See, I'm technically a succubus, so if I went all out, your shoulders would get... gouged ou—"
+@Img:Center:Chara:Merino:Forced_Smile
+"Ahem! Well, it's true that just rubbing away like this won't loosen you up at all...<>Hmm, and if we leave it like this, it might even get in the way of tomorrow's work..."
+@Img:Center:Chara:Merino:Normal_Open_S
+"Also, Onii-san, are you feeling a little down?<>You seem kinda low on energy. Are you getting enough sleep?"
+@Img:Center:Chara:Merino:Serious
+"Huh? You're not sleeping well? See! That's no good! You've gotta get proper sleep.<>Your body's your most important asset! Staying up late is poison, you know?<sprite=0>"
+@Img:Center:Chara:Merino:Normal_Open_S
+"...'Merino tosses and turns and hogs my blanket, so I'm always cold'...?
+@Img:Center:Chara:Merino:Smile_Ehe
+W-weeell? Whatever could you mean? Not a clue?"
+@Img:Center:Chara:Merino:Normal_Open
+"...Oh, I know!<>For times like this, I've got a secret 'way to blow away your fatigue and sleep like a log'<sprite=0>"
+@Img:Center:Chara:Merino:Normal_Grin
+"How about it? Don't you wanna try it?<>It's not shady at aaall! It's just a special kind of massage to help you relax<sprite=0>"
+@Img:Center:Chara:Merino:Drunk_Open
+"Come on, just humor me~<sprite=0><>Okay, onto the bed, please<sprite=0> All you have to do is sit there and listen to my voice, Onii-san<sprite=0>"

@@ -1,0 +1,193 @@
+@SE:Stop
+@Img:Left:Delete
+@Img:Right:Delete
+@Img:Center:Delete
+@Name:Delete
+@Event:FadeOut
+@Event:SwitchMesageBox_CG
+@Img:Main:Delete
+@Img:Main:CG:Upgrade02_01:001
+@Event:FadeIn:WaitSys
+When I sat down on the bed, Merino pressed herself snugly against me and began whispering in my ear.
+@Name:Merino
+"Fufu...<sprite=1> First, get into a comfy position... whatever feels natural to you, Onii-san,<>and let your body lean on me...<sprite=1>"
+@Name:Merino
+"That's it<sprite=1> Don't think about anything difficult. All you have to do is follow my voice<sprite=1>"
+@Name:Merino
+"Your nerves, wound so tight from all your hard work, Onii-san...<sprite=1><>I'll unravel them one by one...<sprite=1> Yes<sprite=1> Just listen to my voice, all hazy...<sprite=1>"
+@Name:Merino
+"See... can you feel my body pressed up against you...?<sprite=1><>My warm body heat... and that sweeet girly scent...<sprite=1> You can feel them, right?<sprite=1>"
+@Name:Merino
+"Now breathe my scent in deeeply... and let it out sloooowly through your mouth<sprite=1><>Iiin...<sprite=1> Ouuut...<sprite=1> Iiin...<sprite=1> Ouuut...<sprite=1>"
+@Name:Merino
+"Yes<sprite=1> You're doing so well... Onii-san<sprite=1><>When you breathe in...<sprite=1> my sweet scent fills your chest all the way up...<sprite=1>"
+@Name:Merino
+"And then... every time you breathe out, fwooo<sprite=1> like that,<>all that heeeavy fatigue built up inside you goes right out along with it...<sprite=1>"
+@Name:Merino
+"Iiin...<sprite=1> breathe iiin...<sprite=1> Ouuut...<sprite=1> breathe ouuut...<sprite=1><>Fufu...<sprite=1> That's the way<sprite=1>"
+@Name:Merino
+"Now... I'm going to count down from ten to zero...<sprite=1><>With every number, Onii-san, your mind will keep sinking, down and down,<>into the warm, blissful depths of your consciousness...<sprite=1>"
+@Name:Merino
+"Ten...<sprite=1> The strength is draining from your toes...<sprite=1><>Every time you breathe out, it feels so good, like soaking in a warm bath...<>Your feet grow sooo sluggish... and heavy...<sprite=1>"
+@Name:Merino
+"Nine...<sprite=1> From your toes up to your thighs...<sprite=1><>The strength in your thighs drops away too... and now you can't move your legs on your own anymore...<sprite=1>"
+@Name:Merino
+"Eight...<sprite=1> Next, your hips...<sprite=1> The strength leaves your hips, too...<sprite=1><>As you breathe in my scent, all the thoughts swirling round and round in your head<>softly melt and fade away...<sprite=1>"
+@Name:Merino
+"Seven...<sprite=1> Your tummy grows heavy and sluggish, too...<sprite=1><>Just lean against me like that... and let yourself go all looose and limp...<sprite=1>"
+@Name:Merino
+"Six...<sprite=1> Now your chest...<sprite=1> Breathe in... breathe out...<>That feeling is all there is in your chest...<sprite=1>"
+@Name:Merino
+"Five...<sprite=1> And your fingertips...<sprite=1><>You don't even feel like moving them anymore, do you...<sprite=1><>That's fine. Just surrender yourself to me...<sprite=1>"
+@Name:Merino
+"Four...<sprite=1> The strength in your arms... slowly drains out of your body, too...<sprite=1><>leaving nothing but a toasty-warm, pleasant feeling behind...<sprite=1><>There's no strength left anywhere in your body...<sprite=1>"
+@Name:Merino
+"Three...<sprite=1> Your neck and shoulders...<sprite=1><>Even here, where so much of your fatigue had piled up, Onii-san...<sprite=1><>the tension softly slips away, and all you feel is heaviness...<sprite=1>"
+@Name:Merino
+"Two...<sprite=1> The strength leaves your face, too...<sprite=1><>Your mouth, your nose, your eyes... all the stiffness fades away...<sprite=1><>and your face turns so serene and carefree... so completely at ease...<sprite=1>"
+@Name:Merino
+"One...<sprite=1> The strength drains from your head...<sprite=1><>Thinking's such a hassle, isn't it...<sprite=1> So you don't need to think about anything now<sprite=1><>The line between dream and reality blurs... and only my voice echoes inside you...<sprite=1>"
+@Name:Merino
+"Zero...<sprite=1> Good night, Onii-san...<sprite=1>"
+@Name:Merino
+"......Fufu<sprite=1> You've gone all limp and sunk deeeep down into your mind<sprite=1><>It's like you're asleep, Onii-san, but you can still follow my voice perfectly,<>and your body responds exactly as I say...<sprite=1>"
+@Name:Merino
+"Now then, so you can sleep sooo blissfully, Onii-san...<sprite=1><>I'm going to melt your mind and body into a gooey mess...<sprite=1>"
+@Name:Merino
+"Now, slowly lean your body into me, just like that...<sprite=1><>Here you go<sprite=1> It's the boobs you looove so much, Onii-san<sprite=1>"
+@Img:Main:CG:Upgrade02_01:002
+@Name:Merino
+"What's right in front of you now, Onii-san... are boobs I just took out of my sweater,<>all steamy and hot and soft...<sprite=1>"
+@Name:Merino
+"That rich, sweet 'female' scent, steamed up inside my sweater...<sprite=1><>It's wafting right up your nose, too, all thick and muggy<sprite=1> isn't it...<sprite=1>"
+@Name:Merino
+"And then, the source of that scent... onto your lips...<sprite=1><>Fufu<sprite=1> Can you tell what just touched you?<sprite=1> It's my nipple, pressed right up against them...<sprite=1>"
+@Name:Merino
+"When I squished it against you, your mouth opened all on its own<sprite=1><>That's good<sprite=1> Now take it into your mouth just like that...<sprite=1><>and try sucking on it, suck, suuuck<sprite=1> like that...<sprite=1>"
+@Name:Merino
+"...Nn...<sprite=1> Suck, suck<sprite=1> Suuuck<sprite=1><>The sweet smell of my boobs is seeping into your empty head<sprite=1><>Suuuck...<sprite=1> Yes, that's a good boy, there, there...<sprite=1>"
+@Name:Merino
+"While you're sucking on my boobs... you can't think about anything hard at aaall...<sprite=1><>and all you want is to snuggle up and be spoiled by me...<sprite=1>"
+@Name:Merino
+"And then what do you think happens...?<sprite=1><>You'll fall so in looove with me, Onii-san...<>that you won't be able to live without my boobs...<sprite=1>"
+@Name:Merino
+"When you wake up in the morning...<sprite=1> while you're working during the day...<sprite=1> even when you go to bed at night...<sprite=1><>you'll remember my scent, my boobs, and my voice, and it'll drive you wild...<sprite=1>"
+@Name:Merino
+"See?<sprite=1> You'll be thinking of me all the time...<sprite=1><>And you'll want to be spoiled... you'll want to feel good...<sprite=1>"
+@Name:Merino
+"And your cock won't stop getting hard...<sprite=1>"
+@Name:Merino
+"Even now, it's bulging tight under your pants...<sprite=1><>Even while you're lost in being babied like this... deep in your subconscious,<>you're aching with lust for your cock to feel good too, you know...?<sprite=1>"
+@Name:Merino
+"Fufu<sprite=1> I'll take your rock-hard willy out for you now...<sprite=1><>Hup...<sprite=1>"
+@Img:Main:CG:Upgrade02_01:003
+@Name:Merino
+"...Aha<sprite=1> Your mind and body are all melty, but this part alone is sooo strong<sprite=1><>Precum's dribbling from the tip, too... drip...<sprite=1> drip...<sprite=1>"
+@Name:Merino
+"Now, in rhythm with you sucking on my boobs,<>I'm going to stroke you with my hand, sloooowly...<sprite=1> Stroooke...<sprite=1> stroooke...<sprite=1>"
+@SE:Stop
+@SE:SE_CGMemory_Hand_50_Loop
+@Name:Merino
+"How is it, Onii-san...?<sprite=1> Getting your cock stroked while your mind's all floaty<>feels suuuper good, doesn't it...<sprite=1>"
+@Name:Merino
+"...But you know, Onii-san...<sprite=1><>would it be okay if I cast a special spell, just for you...?<sprite=1>"
+@Name:Merino
+"Into that deeeep... deep place in your mind where you are right now...<sprite=1><>a very special suggestion that'll make it impossible for you to forget me...<sprite=1>"
+@Name:Merino
+"Yes...<sprite=1> Just from hearing my voice...<sprite=1><>your 'stinky maso cock' will be 'drooling precum all over'...<sprite=1>"
+@Name:Merino
+"Tee-hee...<sprite=1> When I whisper vulgar words that make fun of you...<sprite=1><>your cock will get even harder, and it'll feel so good your head starts seeing sparks...<sprite=1>"
+@Name:Merino
+"That's right...<sprite=1> All that 'thick, gloopy ball juice' you've stored up...<sprite=1><>You just love 'splurting it all out', don't you...<sprite=1> Onii-san...<sprite=1>"
+@Name:Merino
+"In my hand, your cock's going throb<sprite=1> throb<sprite=1> and bouncing all over...<sprite=1><>Sucking on my boobs like a baby while getting a dirty-talk handjob feels so good, huh...<sprite=1>"
+@Name:Merino
+"Someone like you, a 'pathetic boob addict'...<sprite=1><>can't resist being talked to like this by a girl, can you...?<sprite=1>"
+@Name:Merino
+"The words keep seeping into your empty head...<sprite=1><>That's it...<sprite=1> Keep turning into a 'masochist' who looooves dirty talk...<sprite=1><>and 'jerk out and dump' all your 'wasted sperm'...<sprite=1>"
+@Name:Merino
+"You're sucking harder than before, too, Onii-san...?<>Deep down, you're already admitting it... that smelling sweet scents while being maso-teased<>is what makes you happiest of all...<sprite=1>"
+@Name:Merino
+"And the proof...<sprite=1> you're leaking so much precum, it's making suuuch loud squishy noises, you know...?<sprite=1>"
+@Name:Merino
+"From now on, Onii-san, whenever you hear me suddenly murmur 'Maso<sprite=1>'... or 'cock<sprite=1>'...<>your crotch will throb like a conditioned reflex...<sprite=1>"
+@Name:Merino
+"Just seeing me... just hearing my voice... and once you smell me, it's all over...<>You'll instantly become a little monkey, willy twitching, desperate for maso torment...<sprite=1>"
+@Name:Merino
+"But that's a secret just between us...<sprite=1> No, a secret kept only in the deeeepest depths of your heart<sprite=1><>Fufu<sprite=1> I can't wait<sprite=1> to see how you'll react when we talk, starting tomorrow...<sprite=1>"
+@Img:Main:CG:Upgrade02_01:004
+@Name:Merino
+"Okay, I'm going to start speeding up my hand now<sprite=1><>Once you cum, every suggestion so far will be carved deep inside you<sprite=1>"
+@SE:Stop
+@SE:SE_CGMemory_Hand
+@Name:Merino
+"Shlick<sprite=1> Shlick<sprite=1> Stroke-stroke-stroke-stroke-stroke<sprite=1><>It feels good<sprite=1> My cock feels so good<sprite=1> I'm so happy getting my maso cock jerked<sprite=1>"
+@Name:Merino
+"The sperm's rising up from my balls!<sprite=1> I wanna jerk out my cum and dump it!<sprite=1><>I wanna squeeze thiiick cock milk out through my urethra!<sprite=1>"
+@Name:Merino
+"You're at your limit, aren't you?<sprite=1> Defeated by my scent, my dirty words, and the feel of my boobs,<>you'll become a maso slave who can't live without me...<sprite=1>"
+@Name:Merino
+"Of course, at the very end, you can't cum without my command...<sprite=1><>Unless I say 'Cum<sprite=1>', you can't spurt out of your cock, Onii-san<sprite=1>"
+@Name:Merino
+"Even with thick, stinky semen churning round and round in your balls,<>you can't let it out without my command...<sprite=1> Fufu<sprite=1>"
+@Name:Merino
+"Even after you cum, you'll stay deep down until I wake you...<sprite=1><>And aaall the naughty things that happened here will stay hidden deep inside you as a pleasant dream...<sprite=1>"
+@Name:Merino
+"But...<sprite=1> with a single word from me, it'll all come back...<sprite=1><>Your body will crave me on its own...<sprite=1> You'll be dying for some dirty talk...<sprite=1>"
+@Name:Merino
+"That's what happens once you cum, you know?<sprite=1><>Aren't you lucky?<sprite=1> You're happy, right~?<sprite=1>"
+@Name:Merino
+"I'll count down for you... and when I reach zero, I'll give the command<sprite=1><>Then you can wet yourself and feel sooo good...<sprite=1>"
+@Name:Merino
+"Threeee...<sprite=1> Something hot is welling up deep in your hips...<sprite=1><>Your hips are shaking on their own, and you can't stop them anymore...<sprite=1>"
+@Name:Merino
+"Twooo...<sprite=1> I wanna cum<sprite=1> I wanna shoot<sprite=1><>I wanna suckle on boobs and spew my cum while she whispers to me<sprite=1><>I wanna lose to a girl, jerk out and dump my trash sperm, and feel good<sprite=1>"
+@Name:Merino
+"Ooone<sprite=1> Ah<sprite=1> I'm cumming<sprite=1> It's coming out<sprite=1> Cum's gonna gush<sprite=1> Emptying my balls<sprite=1><>Clinging to Merino, I'm gonna blow a loser load there's no coming back from<sprite=1><>I'll become a maso slave<sprite=1> I want to be one<sprite=1>"
+@Name:Merino
+"Go ahead<sprite=1> Zeee-ro!<sprite=1> Now cum!<sprite=1> Cuuuuuuum!<sprite=1><>Spluuuuuuuuurt!<sprite=1><sprite=1><sprite=1><sprite=1><sprite=1>"
+@Img:Main:CG:Upgrade02_01:005
+@SE:Stop
+@SE:SE_CGMemory_FinishLongOut
+@Event:whiteflash2
+@Name:Merino
+"...Aha<sprite=1> So much force...<sprite=1> You came right on command, what a good boy~<sprite=1><>There, spurt, spuuurt~<sprite=1> Spurt<sprite=1> Spuuuuuuurt~<sprite=1><sprite=1>"
+@SE:Stop
+@SE:SE_CGMemory_FinishLongOut
+@Event:whiteflash2
+@Name:Merino
+"Your head's all flashing and sparking, and you can't think about anything anymore, right?<sprite=1><>It's okay. Soon you won't be able to think about anything but me...<sprite=1>"
+@SE:Stop
+@SE:SE_CGMemory_FinishLongOut
+@Event:whiteflash2
+@Name:Merino
+"Go on, you can suck on my boobs some more~<sprite=1><>I'll gently milk every last drop out of your urethra~<sprite=1><>Spurt<sprite=1> Spt<sprite=1> Spurrrrrt~<sprite=1><sprite=1><sprite=1>"
+@Img:Main:CG:Upgrade02_01:006
+@Name:Merino
+"...Fufu<sprite=1> It felt good spewing out sooo much cum from your cock, didn't it~<sprite=1><>Did it all come out? That's a crazy amount, you know?<sprite=1> And the smell, too... ehehe<sprite=1>"
+@Name:Merino
+"Now you can't get by without me anymore<sprite=1>"
+@Name:Merino
+"...Okay, now I'm going to bring you back to where you were, Onii-san<sprite=1><>When I blow a soft 'fooo' into your ear, you'll be able to wake up<sprite=1>"
+@Name:Merino
+"When you wake up, the heaviness in your shoulders and your fatigue will aaall be gone,<>and you'll wake up feeling suuuper good<sprite=1>"
+@Name:Merino
+"...But you remember, right? What I said earlier...<sprite=1> Fufu<sprite=1>"
+@Name:Merino
+"Here we go<sprite=1> Ooone, twooo, threeee...<sprite=1>"
+@Name:Merino
+"Fooo...<sprite=1>"
+@Name:Merino
+"...Ah, good morning, Onii-san<sprite=1><>How was it? Bet you feel suuuper refreshed, right?<sprite=1>"
+@Name:Merino
+"It's okay if you don't remember what happened<sprite=1> What happened stays between the two of us<sprite=1><>All you need to know, Onii-san, is that you feel refreshed and clear-headed<sprite=1>"
+@Name:Merino
+"I'm glad you seem to have perked up, Onii-san<sprite=1><>But don't push yourself. You can lean on me anytime, okay?<sprite=1>"
+@Name:Merino
+"..."
+@Name:Merino
+"...Oh, that's right, Onii-san<sprite=1>"
+@Img:Main:CG:Upgrade02_01:001
+@Name:Merino
+"...Maaa-so...<sprite=1>"
+@Event:FadeOut:WaitSys

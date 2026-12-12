@@ -1,0 +1,77 @@
+@BGM:Stop
+@SE:Stop
+@BGM:BGM_Intro_SnowyVillage
+@Img:Left:Delete
+@Img:Right:Delete
+@Img:Center:Delete
+@Name:Delete
+@Event:FadeOut
+@Event:SwitchMesageBox_Intro
+@Img:Back:BG:Bedroom_Morning
+@Event:FadeIn:WaitSys
+Christmas morning had come.
+@Name:Delete
+Even the little people, who'd made such a racket at the party, were spending the day quietly indoors,<>and the forest was wrapped in silence.
+@Name:Delete
+I sat up in bed.<>There was no one beside me.
+@Name:Delete
+Glancing beside the bed, I found some sort of enormous present box sitting there.
+@Name:Delete
+It looked big enough to fit a whole person.<>Rubbing my sleepy eyes, I began unwrapping the present.
+@Name:Delete
+Gingerly, I opened up the box.<>And there...
+@Name:Merino
+@Img:Center:Chara:Merino:Drunk_Pout
+"...Oh... hellooo...<sprite=0>"
+@Name:Delete
+Merino had been packed inside.
+@Name:Merino
+@Img:Center:Chara:Merino:Eager_Smile
+"Wai-wai-wait, hold on, what's with that<>'Yikes, she's a self-proclaimed wonderful wife...' look on your face!?<>It's not like that, okay!?"
+@Img:Center:Chara:Merino:Serious
+"What on earth was that!? That request you wrote!?<>'A wonderful wife'—that part's fine!"
+@Img:Center:Chara:Merino:Serious
+"The problem is what came after! What's with all those notes you crammed in!?
+@Img:Center:Chara:Merino:Serious
+'White hair,' 'red eyes,' 'Santa hat,' 'knit sweater,' 'wings with bells,'<>'lazy,' 'hates the cold,' 'scent fetish,' 'knows all about old movies,' and so on and so forth...!"
+@Img:Center:Chara:Merino:Annoyed
+"That's... that's just me, isn't it!?<>You didn't have to write it all out in such detail...!"
+@Name:Delete
+I couldn't help bursting out laughing.
+@Name:Delete
+Ah, that's right. I'd written frantically so I wouldn't forget Merino.<>Anything and everything about her, on whatever paper was close at hand.
+@Name:Merino
+@Img:Center:Chara:Merino:Eager_Smile
+"No, no, this is no laughing matter, okay!?
+@Img:Center:Chara:Merino:Annoyed
+Ugh, you have no idea how awkward it was when Santa was boxing me up, geez...!"
+@Name:Delete
+I hugged Merino tight.
+@Name:Merino
+@Img:Center:Chara:Merino:Eager_Smile
+"Fwah!? H-hey, wait, Onii-san!?<>What's gotten into you all of a sudden...!?"
+@Img:Center:Chara:Merino:Normal_Open_S
+"...Onii-san? ...Are you crying?"
+@Img:Center:Chara:Merino:Forced_Smile
+"...Geez. I'm back, okay?<>And of all things, I'm no longer a Christmas dream demon—I'm 'a wonderful wife' now, see?<>Honestly... how silly is that..."
+@Img:Center:Chara:Merino:Drunk_Open_S
+"I'm... lazy, and I hate the cold,<>and I'll even be mean to you sometimes, Onii-san.
+@Img:Center:Chara:Merino:Drunk_Pout
+Are you sure you're okay with that? With me?"
+@Name:Delete
+I just nodded.
+@Name:Merino
+@Img:Center:Chara:Merino:Drunk_Grin
+"Oh, dear...<sprite=0> Now you've gone and nodded<sprite=0>
+@Img:Center:Chara:Merino:Drunk_Open
+Well, I'm your dream demon of 'a wonderful wife' now, Onii-san,<>so I can't be anything else anyway<sprite=0>"
+@Name:Merino
+@Img:Center:Chara:Merino:Eager_Smile
+"From now on, we'll spend every day together, cuddling, playing, eating, sleeping, having sex,<>making loads of memories—you'll be such a good husband there won't be time to feel lonely!"
+@Img:Center:Chara:Merino:Drunk_Pout
+"......There's so much I want to talk to you about."
+@Img:Center:Chara:Merino:Drunk_Open_S
+"But right now, it's this:"
+@Img:Center:Chara:Merino:Normal_Open
+"Merry Christmas!"
+@Event:FadeOut:WaitSys

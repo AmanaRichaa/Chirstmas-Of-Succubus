@@ -1,0 +1,65 @@
+@BGM:Stop
+@SE:Stop
+@BGM:BGM_Intro_SnowyVillage
+@Img:Left:Delete
+@Img:Right:Delete
+@Img:Center:Delete
+@Name:Delete
+@Event:FadeOut
+@Event:SwitchMesageBox_Intro
+@Img:Back:BG:Bedroom_Evening
+@Event:FadeIn:WaitSys
+I assembled the materials I'd gathered and finished a big bed, roomy enough for two to sleep in with space to spare.
+@Name:Merino
+@Img:Center:Chara:Merino:Normal_Open
+"Waaah!<sprite=0> Amaaazing!<>It's a bed!"
+@Img:Center:Chara:Merino:Doya
+"Yeah, the two of us each sleeping on our own sofa really wasn't good after all, was it? Mm-hm, mm-hm.
+@Img:Center:Chara:Merino:Smile_Ehe
+My lower back was just starting to ache, too~<sprite=0>"
+@Img:Center:Chara:Merino:Normal_Grin
+"So, this bed... can I be the first one on it?<sprite=0> Here goes~!<sprite=0>"
+@Name:Delete
+Merino dove onto the bed.
+@Name:Merino
+@Img:Center:Chara:Merino:Smile_Closed
+"Waaah~<sprite=0> It's so fluffy-soft~<sprite=0><>A proper bed really is the best~<sprite=0>"
+@Img:Center:Chara:Merino:Smile_Ehe
+"Gosh, having you make a bed like this, even though we'll only use it until Christmas...<sprite=0><>I'm being spoiled rotten!<sprite=0>"
+@Img:Center:Chara:Merino:Normal_Grin
+"...Oh-ho? What's wrong? Aren't you gonna try it too, Onii-san?<>It's so nice and big, you know?<sprite=0> Let's lie on it together and see how comfy it is~<sprite=0>"
+@Img:Center:Chara:Merino:Drunk_Open
+"Are you wary of something? Or are you hoping for something?<sprite=0><>We're just gonna lie down and test it out, though~?"
+@Img:Center:Chara:Merino:Smile_Ehe
+"Well, if you're fine passing on it, then fine by me<sprite=0><>Aww, maybe I'll just get off the bed already~<sprite=0>"
+@Name:Delete
+When I lay down on the bed as she urged, Merino rolled over and pressed her body right up against mine.
+@Name:Merino
+@Img:Center:Chara:Merino:Normal_Grin
+"Nfufu~<sprite=0> Welcome, welcome~<sprite=0>
+@Img:Center:Chara:Merino:Smile_Ehe
+It's so waaarm next to you, Onii-san<sprite=0>"
+@Img:Center:Chara:Merino:Doya
+"Somehow... cuddling up close like this feels kinda reassuring...<sprite=0>
+@Img:Center:Chara:Merino:Normal_Closed
+or soothing, maybe... Don't you think so?<sprite=0>"
+@Name:Delete
+As she said this, Merino kept rubbing her breasts and thighs against me.
+@Name:Merino
+@Img:Center:Chara:Merino:Drunk_Grin
+"...Wait, hey, Onii-san? Isn't your breathing getting kinda heavy?<sprite=0>"
+@Img:Center:Chara:Merino:Drunk_Open
+"Could it be that my body heat...<sprite=0> and my juuust slightly sweaty smell are getting to you,<>and your heart's racing...?<sprite=0>"
+@Img:Center:Chara:Merino:Drunk_Open
+"Ehh~<sprite=0> No way, that's a problem~<sprite=0><>I didn't mean anything like that at aaall<sprite=0> I'm only snuggling up a little~<sprite=0>"
+@Name:Delete
+Merino wriggled her body almost theatrically, pressing in even closer.<>At the feel of it, my crotch responded in spite of myself.
+@Name:Merino
+@Img:Center:Chara:Merino:Drunk_Grin
+"...Whoa...<sprite=0> You're hard...<sprite=0><>Something hard and super hot keeps pushing into my thigh, y'know...?<sprite=0>"
+@Img:Center:Chara:Merino:Drunk_Open
+"Did your cock get all horny just from a girl lying next to you~?<sprite=0><>Ewww...<sprite=0> I'm totally grossed out<sprite=0> You wanna use me as jerk-off material, don't you~<sprite=0>"
+@Img:Center:Chara:Merino:Drunk_Open
+"I can even feel your balls bubbling away against my thigh<sprite=0><>What are you gonna do, packing them full to bursting with thick, gooey sperm~?<sprite=0>"
+@Img:Center:Chara:Merino:Drunk_Grin
+"...Aww<sprite=0> I only meant to test how comfy the bed was, you know~<sprite=0><>But if you're gonna show me a rock-hard cock that's raring to go like that... I guess it can't be helped~<sprite=0>"

@@ -1,0 +1,47 @@
+@BGM:Stop
+@SE:Stop
+@BGM:BGM_Intro_SnowyVillage
+@Img:Left:Delete
+@Img:Right:Delete
+@Img:Center:Delete
+@Name:Delete
+@Event:FadeOut
+@Img:Back:BG:Bedroom_Evening
+@Event:SwitchMesageBox_Intro
+@Event:FadeIn:WaitSys
+@Img:Center:Chara:Merino:Normal_Open
+@Name:Delete
+After we'd both cleaned ourselves up and straightened our clothes, we faced each other once more.
+@Name:Merino
+@Img:Center:Chara:Merino:Normal_Open
+"...Wow... I know I'm not one to talk, but, Onii-san..."
+@Name:Merino
+@Img:Center:Chara:Merino:Forced_Smile
+"You're a masochist to the core!"
+@Name:Merino
+@Img:Center:Chara:Merino:Drunk_Open
+"I mean, come on, you could've stuck it in any time you wanted,<>but you just kept grinding the whole time till you came...<sprite=0><sprite=0>"
+@Name:Merino
+@Img:Center:Chara:Merino:Drunk_Grin
+"And you didn't even take your pants off until I told you to—you just waited...<sprite=0><>I never imagined you'd go that far...<sprite=0><sprite=0>"
+@Name:Merino
+@Img:Center:Chara:Merino:Normal_Open_S
+"Huh? Are you feeling down?
+@Img:Center:Chara:Merino:Normal_Grin
+...Fufu<sprite=0> Onii-san, there's just one thing I want you to know...<sprite=0>"
+@Name:Merino
+@Img:Center:Chara:Merino:Smile_Closed
+"I really love that side of you, Onii-san<sprite=0>"
+@Name:Merino
+@Img:Center:Chara:Merino:Forced_Smile
+"Well, it's not like I don't maybe kinda think you're a little too weak? Or anything?"
+@Name:Merino
+@Img:Center:Chara:Merino:Drunk_Open
+"...If that's how you want to be tormented, Onii-san...<sprite=0><>I'll torment you sooo much, any time you like<sprite=0>"
+@Name:Merino
+@Img:Center:Chara:Merino:Normal_Closed
+"Or... if you'd rather cure yourself of being like that...<>there's a good method I know. What do you say?<sprite=0><sprite=0>"
+@Name:Delete
+Merino smiled gently.
+@Name:Delete
+I was more than a little aware of the lewd scheme lurking behind that smile,<>but I found myself nodding eagerly all the same.

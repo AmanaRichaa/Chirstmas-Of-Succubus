@@ -1,0 +1,992 @@
+# type	japanese	english (escaped)
+CharacterSpriteDatabase	 / 登録名: 	 / Registered names: 
+CharacterSpriteDatabase	[CharacterSpriteDatabase.GetSprite] スプライト情報が見つかりません: 	[CharacterSpriteDatabase.GetSprite] Sprite info not found: 
+CommonUIDebugController	今後、この確認を表示しない	Don't show this again
+CommonUIDebugController	共通会話メッセージの\n表示テストです。	This is a display test of the\ncommon dialogue message.
+CommonUIDebugController	共通確認ポップアップの表示テストです。	This is a display test of the common confirmation popup.
+CommonUIDebugController	共通通知ポップアップの表示テストです。	This is a display test of the common notification popup.
+CommonUIDebugController	戻る	Back
+CommonUIDebugController	決定	Confirm
+CommonUIDebugController	確 認	Confirm
+CommonUIDebugController	通 知	Notice
+CommonUIDebugController	閉じる	Close
+ForestAreaBoundaryView	で解放	 needed to unlock
+ForestAreaBoundaryView	を解放しました	 unlocked
+ForestAreaBoundaryView	エリア	Area 
+ForestAreaBoundaryView	ランク	Rank
+ForestAutopilotController	 マス	 tiles left
+ForestAutopilotController	)　残り 	)   
+ForestAutopilotController	作業地点へ戻る <color=#E5AF0E>[J]</color>	Back to Work Spot <color=#E5AF0E>[J]</color>
+ForestAutopilotController	倉庫へ戻る <color=#E5AF0E>[J]</color>	Back to Warehouse <color=#E5AF0E>[J]</color>
+ForestAutopilotController	出発予約を取消 <color=#E5AF0E>[J]</color>	Cancel Departure <color=#E5AF0E>[J]</color>
+ForestAutopilotController	右クリックでも目的地を指定できます。	You can also right-click to set a destination.
+ForestAutopilotController	指定を取消 <color=#E5AF0E>[G]</color>	Cancel Destination <color=#E5AF0E>[G]</color>
+ForestAutopilotController	既知の通路をクリック。取消：G / X / Esc	Click an explored passage. Cancel: G / X / Esc
+ForestAutopilotController	目的地 (	Destination (
+ForestAutopilotController	目的地指定 <color=#E5AF0E>[G]</color>	Set Destination <color=#E5AF0E>[G]</color>
+ForestAutopilotController	移動経路を確認し直してください。	Please check the travel route again.
+ForestAutopilotController	荷下ろし完了後に、作業地点へ出発します。	Will head to the work spot once unloading is done.
+ForestBagItemsView	袋は空です	Sack is empty
+ForestChestRewardService	の番号・位置・所属・保証区分・個数が不正です。	 has an invalid number, position, area, guarantee type or count.
+ForestChestRewardService	までの宝箱保証分が、費用と制作材料の必要量を満たしていません。	: guaranteed Treasure Chest rewards up to this Rank don't cover the costs and crafting Ingredients required.
+ForestChestRewardService	ランク	Rank
+ForestChestRewardService	保証報酬の全体数が、費用と制作材料の必要量と一致していません。	The total guaranteed rewards don't match the required costs and crafting Ingredients.
+ForestChestRewardService	宝箱	Treasure Chest
+ForestChestRewardService	宝箱には指定のレア素材３種類だけを割り当ててください。	Assign only the 3 specified Rare Materials to Treasure Chests.
+ForestChestRewardService	宝箱報酬の件数を生成した宝箱枠と一致させてください。	Make the number of Treasure Chest rewards match the generated chest slots.
+ForestChestRewardService	宝箱報酬の版・森のシード・一覧を確認してください。	Check the Treasure Chest reward version, forest seed and list.
+ForestChestService	の開封状態が不正です。	 has an invalid opened state.
+ForestChestService	宝箱	Treasure Chest
+ForestChestService	宝箱の件数または開封中の箱番号が不正です。	The Treasure Chest count or the number of the chest being opened is invalid.
+ForestChestService	宝箱の確定報酬・開封状態を確認できません。	Can't verify the confirmed Treasure Chest rewards and opened states.
+ForestCompassChoiceRow	宝箱	Treasure Chest
+ForestCompassChoiceRow	対象を指定しない	No Target
+ForestCompassSaveService	コンパスの選択対象を確認できません。	Can't verify the compass's selected target.
+ForestCompassView	宝箱	Treasure Chest
+ForestCompassView	対象を指定しない	No Target
+ForestCompassView	未発見の対象なし	No undiscovered targets
+ForestCompassView	未開封の宝箱なし	No unopened Treasure Chests
+ForestCompassView	案内なし	No guidance
+ForestCompassView	案内中	Guiding
+ForestCompassView	現在の対象：	Current Target: 
+ForestCompassView	見た目確認：	Appearance check: 
+ForestCraftingService	お菓子	Sweets
+ForestCraftingService	すべて表示	Show All
+ForestCraftingService	保存した製作内容・確保材料・受付の往復を確認できません。	Can't verify the saved crafting details, reserved Ingredients and receptionist round trip.
+ForestCraftingService	倉庫へ材料を返せるまで依頼を保持します。	The Request is held until the Ingredients can be returned to the Warehouse.
+ForestCraftingService	取消する依頼がありません。	There's no Request to cancel.
+ForestCraftingService	小人がそばに来てから取り消せます。	You can cancel once a little person comes nearby.
+ForestCraftingService	小人がそばに来るまでお待ちください。	Please wait for a little person to come over.
+ForestCraftingService	料理	Dishes
+ForestCraftingService	現在の製作が終わるか、取消を依頼してから受け付けられます。	Can be accepted once the current crafting finishes or after you request a cancellation.
+ForestCraftingService	装飾品	Decorations
+ForestCraftingService	製作できる品目と個数を選んでください。	Choose an item you can craft and a quantity.
+ForestCraftingView	この内容で 	Request 
+ForestCraftingView	この分類のレシピはまだありません。	No recipes in this category yet.
+ForestCraftingView	ランク 	Rank 
+ForestCraftingView	レシピを選んでください	Choose a recipe
+ForestCraftingView	レシピ未設定	No recipe set
+ForestCraftingView	レシピ：	Recipes: 
+ForestCraftingView	依頼を受け付けました。届ける前なら取り消せます。	Request received. You can cancel it before it's delivered.
+ForestCraftingView	個	 pcs
+ForestCraftingView	個\n	 in stock.\n
+ForestCraftingView	個を依頼	 to be made
+ForestCraftingView	個・	, 
+ForestCraftingView	別の分類を選んでください。	Please choose a different category.
+ForestCraftingView	取消を受付済み	Cancellation received
+ForestCraftingView	取消待ち・残り 	Cancel pending - Left: 
+ForestCraftingView	完成個数を指定して依頼してください。	Set the quantity to make, then place your Request.
+ForestCraftingView	完成品の在庫：	You have 
+ForestCraftingView	小人がそばに来ると依頼できます。	You can make Requests when a little person is nearby.
+ForestCraftingView	届ける前の依頼を取り消す	Cancel Undelivered Request
+ForestCraftingView	帰還後に取消・返却します。同じ便の依頼も可能です。	Will cancel and return the Ingredients once they're back. You can still request on the same trip.
+ForestCraftingView	新しい依頼を取り消す	Cancel New Request
+ForestCraftingView	材料未登録	Ingredients not registered
+ForestCraftingView	材料設定エラー	Ingredient setup error
+ForestCraftingView	材料（必要 / 倉庫）\n	Ingredients (Needed / Warehouse)\n
+ForestCraftingView	格納待ち・	Awaiting storage: 
+ForestCraftingView	残り 	Left: 
+ForestCraftingView	秒	s
+ForestCraftingView	秒・合計 	s · Total: 
+ForestCraftingView	製作	Crafting
+ForestCraftingView	製作中です。進行状況は小人の頭上で確認できます。	Crafting in progress. You can check the progress above the little person's head.
+ForestCraftingView	進行中の製作をキャンセル	Cancel Current Crafting
+ForestCraftingView	開始待ち・残り 	Waiting to start - Left: 
+ForestCraftingView	１個 	Per item: 
+ForestExpeditionReportService	保存した探索報告または成果の一覧がありません。	There are no saved Expedition Reports or results list.
+ForestExpeditionReportService	成果がない探索報告を開示済みまたは受取済みとして復元できません。	Can't restore an Expedition Report with no results as revealed or received.
+ForestExpeditionReportService	探索報告の帰還・開示・受取の状態が整合しません。	The Expedition Report's return, reveal and receipt states don't match.
+ForestExpeditionReportService	探索報告の成果に不正な素材、数量、または合計数があります。	The Expedition Report results contain an invalid material, quantity or total.
+ForestExpeditionReportSlotView	以前の探索報告	Earlier Report
+ForestExpeditionReportSlotView	探索	Expedition 
+ForestExpeditionReportView	\n成果を拠点倉庫に入れますか？	\nPut the results in the Base Warehouse?
+ForestExpeditionReportView	この報告の成果は受け取り済みです。	This report's results have already been received.
+ForestExpeditionReportView	個	 pcs
+ForestExpeditionReportView	個\n報告の中身を確認しますか？	\nView the report's contents?
+ForestExpeditionReportView	受け取る	Receive
+ForestExpeditionReportView	受取場所で報告を開き直してください。	Please reopen the report at the receiving spot.
+ForestExpeditionReportView	報告を見る	View Report
+ForestExpeditionReportView	小人から探索の報告を聞いています。	Listening to the little person's Expedition Report.
+ForestExpeditionReportView	成果を倉庫へ受け取りました。	Results received into the Warehouse.
+ForestExpeditionReportView	成果を受け取れませんでした。\n受取場所と倉庫の空きを確認してください。	Couldn't receive the results.\nCheck the receiving spot and Warehouse space.
+ForestExpeditionReportView	成果を拠点倉庫に入れました。	Results stored in the Base Warehouse.
+ForestExpeditionReportView	成果を確認し、受け取ってください。	Check the results and receive them.
+ForestExpeditionReportView	持ち帰った成果 	Results brought back: 
+ForestExpeditionReportView	未登録の素材	Unregistered material
+ForestExpeditionReportView	閉じる	Close
+ForestExpeditionRowView	・呼び戻し受付済み	 · Recall accepted
+ForestExpeditionRowView	以前の探索報告	Earlier Report
+ForestExpeditionRowView	個	 pcs
+ForestExpeditionRowView	出発中	Departing
+ForestExpeditionRowView	呼び戻す	Recall
+ForestExpeditionRowView	報告	Report
+ForestExpeditionRowView	報告待ち	Awaiting Report
+ForestExpeditionRowView	報告済み・未受取	Reported, not received
+ForestExpeditionRowView	帰還中	Returning
+ForestExpeditionRowView	探索	Expedition 
+ForestExpeditionRowView	探索中	Exploring
+ForestExpeditionRowView	／	/
+ForestExpeditionService	人を探索へ派遣しました。	 sent out on an Expedition.
+ForestExpeditionService	探索と採集・運搬の合計人数、または探索の購入記録が一致しません。	The total of Expedition, Gathering and Hauling staff, or the Expedition purchase record, doesn't match.
+ForestExpeditionService	探索を解放し、配置できる小人の人数を指定してください。	Unlock Expeditions, then set how many available little people to send.
+ForestExpeditionService	探索派遣の保存項目を確認してください。	Check the Expedition save data.
+ForestExpeditionService	探索派遣の番号・積載量・時間・見た目が不正です。	An Expedition's number, Carrying Capacity, time or appearance is invalid.
+ForestExpeditionView	人	​
+ForestExpeditionView	人\n探索中 	\nExploring: 
+ForestExpeditionView	人　報告待ち 	   Awaiting Report: 
+ForestExpeditionView	人　未配置 	   Unassigned: 
+ForestExpeditionView	受付済み。受付役が拠点に戻ってから実行します。	Order received. It'll be carried out once the Receptionist returns to the Base.
+ForestExpeditionView	報告待ちの成果がありません。	There are no results awaiting a report.
+ForestExpeditionView	小人がそばに来ると依頼できます。	You can make Requests when a little person is nearby.
+ForestExpeditionView	帰還した小人の報告と受取は、どこでも行えます。	Returned little people can give reports and hand over results anywhere.
+ForestExpeditionView	雇用 	Hired: 
+ForestGameStateController	ログハウスを解放すると雇用できます。	Unlock the Log Cabin to hire.
+ForestGameStateController	倉庫の冬蜜のキャンディが足りません。	Not enough Winterberry Candy in the Warehouse.
+ForestGameStateController	雇用人数または費用が保存できる数値範囲を超えています。	The hire count or cost exceeds the range that can be saved.
+ForestGatheringRestoreService	既存の通路と作業を保って継続採集地点を追加できません。	Can't add a Renewable Gathering Site while keeping the existing passages and jobs.
+ForestGatheringRestoreService	既存の通路と作業を保って羊の地点を追加できません。	Can't add a sheep site while keeping the existing passages and jobs.
+ForestGatheringRestoreService	継続採集地点の保存状態を確認できません。	Can't verify the save state of Renewable Gathering Sites.
+ForestGatheringService	)。森の入口は (	). Forest entrance: (
+ForestGatheringService	の採集地点を追加しました。マス (	 Gathering Site added. Tile (
+ForestGatheringService	ログハウス解放後、発見済みの地点へ割り当てられます。	Once the Log Cabin is unlocked, they can be assigned to discovered sites.
+ForestGatheringService	工程５：	Step 5: 
+ForestGatheringService	配置できる小人がいません。雇用するか、別地点の担当を待機へ戻してください。	No little people available to assign. Hire more, or return another site's Gatherer to Idle.
+ForestGatheringService	風船での移動が終わってから変更できます。	Can be changed once the balloon trip is over.
+ForestGeneratedWorldAdapter	29 木の５段階と耐久を接続、で通常木１～５の外観を接続してください。	Use "29 Connect tree stages & durability" to connect the appearance of normal trees 1-5.
+ForestGeneratedWorldAdapter	新しい森の生成設定を接続してください。	Connect the new forest generation settings.
+ForestGeneratedWorldAdapter	生成設定と表示設定の進行マスタ・寸法・拠点行数・中央入口を一致させてください。	Make the progression master, dimensions, base row count and Central Entrance match between the generation and display settings.
+ForestGenerationResourceData	33を再実行して動物Animationの描画データを同期してください。	Re-run 33 to sync the animal Animation draw data.
+ForestGenerationResourceData	の下限・上限、または初登場地域を確認してください。	 - check its min/max or first-appearance region.
+ForestGenerationResourceData	：上下限の合計範囲に、森全体の配置総数が収まっていません。	: The forest-wide placement total doesn't fit within the summed min-max range.
+ForestGenerationResourceData	：初登場地域に継続地点を１か所以上確保してください。	: Secure at least 1 renewable site in the first-appearance region.
+ForestGenerationResourceData	：初登場地域の最低割合と、単独・小・大の群生を確保できる下限にしてください。	: Set the minimum high enough to secure the first-appearance region's minimum ratio and single/small/large clusters.
+ForestGenerationResourceData	：地域	: Region 
+ForestGenerationResourceData	：手回収・継続地点の上下限は、両方とも地域１～５の５件を入力してください。	: Enter 5 entries (Regions 1-5) for both the min and max of manual-collection and renewable sites.
+ForestGenerationResourceData	：群生サイズは単独１・小２～４・大６～16の３件を指定してください。	: Specify 3 cluster sizes: single 1, small 2-4, large 6-16.
+ForestGenerationSettingsData	31 素材の絵と採取動作を接続、で全15種類の絵と担当の姿を接続してください。	Use "31 Connect material art & gathering motions" to connect the art and worker looks for all 15 kinds.
+ForestGenerationSettingsData	境界のずれを０～２マス、半周期を６～16列、初登場エリアの配置割合を70～100％にしてください。	Set the boundary offset to 0-2 tiles, the half-period to 6-16 columns and the first-appearance area placement ratio to 70-100%.
+ForestGenerationSettingsData	採取動作の画像に未接続のコマがあります。	Some frames in the gathering motion images aren't connected.
+ForestGenerationSettingsData	木の混在率は前ランク０～30％、次ランク０～５％にしてください。	Set the tree mix rate to 0-30% for the previous Rank and 0-5% for the next Rank.
+ForestGenerationSettingsData	横32～128マス・森の深さ40～128マス・拠点２～16行を指定してください。	Specify a width of 32-128 tiles, a forest depth of 40-128 tiles and 2-16 base rows.
+ForestGenerationSettingsData	通常素材の生成設定を15種類登録してください。	Register generation settings for 15 kinds of Common Materials.
+ForestGenerationSettingsData	５エリアの宝箱を設定し、保証分と余剰分を合わせて25箱になるようにしてください。	Set up Treasure Chests in the 5 areas so guaranteed and surplus chests total 25.
+ForestGenerationSettingsData	５エリアの深さを各８マス以上、合計を森の深さと一致させてください。	Make each of the 5 areas at least 8 tiles deep, with the total matching the forest depth.
+ForestLittlePeopleView	\n帰還中：	\nReturning: 
+ForestLittlePeopleView	\n探索予約：	\nExpedition: 
+ForestLittlePeopleView	\n運搬担当：	\nHaulers: 
+ForestLittlePeopleView	　引継ぎの木：	   Carried-over Wood: 
+ForestLittlePeopleView	　探索予約：	   Expedition: 
+ForestLittlePeopleView	　運搬担当：	   Haulers: 
+ForestLittlePeopleView	の採集地点	 Gathering Site
+ForestLittlePeopleView	ログハウスが建ち、１人目の小人を雇いました。	The log cabin is up, and your first little person has been hired.
+ForestLittlePeopleView	ログハウスを建て、最初の小人を１人雇います。\n費用は倉庫から支払います。	Build the log cabin and hire your first little person.\nThe cost is paid from the Warehouse.
+ForestLittlePeopleView	ログハウスを解放する	Unlock Log Cabin
+ForestLittlePeopleView	ログハウス解放（J1-01）	Unlock Log Cabin (J1-01)
+ForestLittlePeopleView	中央入口から拠点へ戻り、止まってから利用してください。	Return to the Base through the Central Entrance and stand still before using this.
+ForestLittlePeopleView	人	​
+ForestLittlePeopleView	人\n採集担当：	\nGatherers: 
+ForestLittlePeopleView	人\n配置できる小人：	\nAvailable: 
+ForestLittlePeopleView	人　雇用総数：	   Total Hired: 
+ForestLittlePeopleView	人（着地後に配置可）	 (assignable after landing)
+ForestLittlePeopleView	仕事の管理	Job Management
+ForestLittlePeopleView	保管上限のため停止中	Stopped: Storage Limit reached
+ForestLittlePeopleView	保管中：	Storage: 
+ForestLittlePeopleView	個	 pcs
+ForestLittlePeopleView	個\n倉庫：木 	\nWarehouse: Wood 
+ForestLittlePeopleView	個　倉庫：	   Warehouse: 
+ForestLittlePeopleView	個、キャンディ 	, Candy 
+ForestLittlePeopleView	冬蜜の果樹	Winterberry Tree
+ForestLittlePeopleView	前へ	Prev
+ForestLittlePeopleView	受け取りを中止	Stop Receiving
+ForestLittlePeopleView	受け取りを中止しました。	Stopped receiving.
+ForestLittlePeopleView	受け取る	Receive
+ForestLittlePeopleView	受付済み。受付役が拠点に戻ってから実行します。	Order received. It'll be carried out once the Receptionist returns to the Base.
+ForestLittlePeopleView	地点	 sites
+ForestLittlePeopleView	地点の隣で止まり、在庫と袋の空きを確認してください。	Stop next to the site and check its stock and your Sack's free space.
+ForestLittlePeopleView	小人がそばに来ると依頼できます。	You can make Requests when a little person is nearby.
+ForestLittlePeopleView	小人を１人雇う（拠点で受付）	Hire 1 Little Person (Base Reception)
+ForestLittlePeopleView	待機へ戻す	Return to Idle
+ForestLittlePeopleView	必要：木 	Cost: Wood 
+ForestLittlePeopleView	担当：０人／１人	Assigned: 0/1
+ForestLittlePeopleView	担当：０人／１人（帰還中）	Assigned: 0/1 (returning)
+ForestLittlePeopleView	担当：１人／１人	Assigned: 1/1
+ForestLittlePeopleView	担当：１人／１人（配属先へ移動中）	Assigned: 1/1 (heading to site)
+ForestLittlePeopleView	採集を割り当てる	Assign Gatherer
+ForestLittlePeopleView	採集地点	Gathering Site
+ForestLittlePeopleView	採集待機　あと	Waiting to gather: 
+ForestLittlePeopleView	木材の大木	Great Timber Tree
+ForestLittlePeopleView	次の雇用：キャンディ 	Next Hire: Candy 
+ForestLittlePeopleView	次の１個まで：	Next item in: 
+ForestLittlePeopleView	次へ	Next
+ForestLittlePeopleView	発見済みの採集地点はありません。\n森を探索すると表示されます。	No Gathering Sites discovered yet.\nExplore the forest to find them.
+ForestLittlePeopleView	秒	s
+ForestLittlePeopleView	羊（羊毛）	Sheep (Wool)
+ForestLittlePeopleView	運搬の仕事へ	To Hauling Jobs
+ForestLittlePeopleView	配置できる小人：	Available: 
+ForestLittlePeopleView	閉じる	Close
+ForestLittlePeopleView	隣で止まって１回押すと受け取りを続けます。	Stop next to the site and press once to receive continuously.
+ForestLittlePeopleView	雇用総数：	Total Hired: 
+ForestLittlePeopleView	／	/
+ForestLittlePeopleView	０地点	0 sites
+ForestLittlePeopleView	～	-
+ForestNavigationSaveService	主人公の往復記録が不正です。	The Player's round-trip record is invalid.
+ForestPathEndpointService	まず、丸印から始点を選んでください。	First, select a start from the circles.
+ForestPathEndpointService	両端を選びました。始点から、曲がるマスまたは終点へ直線でつないでください。	Both ends selected. From the start, connect straight lines to each turning tile or to the end.
+ForestPathEndpointService	丸印のある積み込み口と荷下ろし場を選んでください。灰色の候補はまだ小道がつながっていません。	Select a circled Loading Point and Unloading Dock. Gray ones aren't connected by a Path yet.
+ForestPathEndpointService	仮経路を変更しました。終点までつないで登録してください。	Draft Route updated. Connect it to the end to register it.
+ForestPathEndpointService	区間に未接続・建設中・経路の重複があります。線の切れ目を確認してください。	This section is unconnected, under construction, or overlaps the Route. Check for breaks in the line.
+ForestPathEndpointService	始点を選びました。二重丸の付いた反対側の終点を選んでください。	Start selected. Now select the end on the other side, marked with a double circle.
+ForestPathEndpointService	始点を選びました。完成した小道をクリック／ドラッグして経路を描いてください。	Start selected. Click or drag along finished Paths to draw the Route.
+ForestPathEndpointService	末尾を戻せる経路がありません。始点と登録済み経路は残しています。	There's no Route to step back. The start and registered Routes are kept.
+ForestPathEndpointService	終点に到着しました。［経路を登録］できます。	Reached the end. You can now [Register Route].
+ForestPathEndpointService	経路の末尾が終点に届いていません。反対側の積み込み口か荷下ろし場までつないでください。	The Route doesn't reach the end yet. Connect it to the Loading Point or Unloading Dock on the other side.
+ForestPathEndpointService	経路の末尾と同じ行か列の、完成した小道を選んでください。	Select a finished Path in the same row or column as the end of the Route.
+ForestPathEndpointService	経路の末尾を１マス戻しました。登録済みの経路は変更していません。	Stepped the end of the Route back 1 tile. Registered Routes were not changed.
+ForestPathEndpointService	自動経路を表示しました。内容を確認し、［確定］で依頼できます。	Auto Route shown. Check it, then send the Request with [Confirm].
+ForestPathEndpointService	選んだマスまで経路の末尾を戻しました。	Rolled the end of the Route back to the selected tile.
+ForestPathRestoreService	完成した小道の位置・費用・接続を確認できません。	Can't verify the positions, costs, or connections of finished Paths.
+ForestPathRestoreService	小道と登録経路の保存状態を確認できません。	Can't verify the saved state of Paths and registered Routes.
+ForestPathRestoreService	小道の未確定予定または登録経路を確認できません。	Can't verify unconfirmed Path plans or registered Routes.
+ForestPathSearchService	両端まで続く小道または開通済みの地面がありません。	No Path or opened-up ground runs all the way between the two ends.
+ForestPathSearchService	先に宝箱を開けると、ここに小道を敷けます	Open the Treasure Chest first to lay a Path here.
+ForestPathService	かぼちゃの採集地点	Pumpkin Gathering Site
+ForestPathService	きのこの採集地点	Mushroom Gathering Site
+ForestPathService	この候補はすでに敷設・接続済みです。	This proposal is already laid and connected.
+ForestPathService	つながっている採集地点と荷下ろし場の組み合わせは、すでに登録されています。	That connected Gathering Site and Unloading Dock pair is already registered.
+ForestPathService	までつながりません。	.
+ForestPathService	マスの新設取消・撤去を予定しました。返却は［予定を確定］時です。	 tile(s) marked to cancel or remove. The Wood is refunded on [Confirm Plan].
+ForestPathService	今回敷く小道を通る運搬経路が見つかりません。	No Hauling Route uses the Paths you're laying now.
+ForestPathService	使用中の小道です。安全帰還待ちの確定受付を使用してください。	This Path is in use. Submit the change so it waits for the workers to return safely.
+ForestPathService	使用中の経路です。荷下ろし後の変更受付を使用してください。	This Route is in use. Submit the change so it applies after unloading.
+ForestPathService	倉庫の木が足りないか、撤去返却を受け取れません。	There isn't enough Wood in the Warehouse, or it can't take the removal refund.
+ForestPathService	候補に必要な木材数を計算できませんでした。	Couldn't calculate the Wood needed for the proposal.
+ForestPathService	先に宝箱を開けると、ここに小道を敷けます	Open the Treasure Chest first to lay a Path here.
+ForestPathService	冬蜜の果樹	Winterberry Tree
+ForestPathService	卵の採集地点	Egg Gathering Site
+ForestPathService	右	Right 
+ForestPathService	右荷下ろし場	Right Unloading Dock
+ForestPathService	地図の中で右ボタンを離してください。予定は変更していません。	Release the right button inside the map. The plan wasn't changed.
+ForestPathService	始点か終点に採集地点の積み込み口を選ぶと、経路も登録できます。	Pick a Gathering Site's Loading Point as the start or end to register a Route as well.
+ForestPathService	始点と終点を選んでください。	Select a start and an end.
+ForestPathService	対象の小道・新設予定はありません。	No Path or planned Path here.
+ForestPathService	小道の撤去予定を取り消しました。	Canceled the planned Path removal.
+ForestPathService	小道の編集中に、完成を待ってから撤去範囲を選んでください。	While editing Paths, wait for construction to finish before selecting an area to remove.
+ForestPathService	小道の費用と撤去予定を確認してください。	Check the Path costs and planned removals.
+ForestPathService	小道を撤去予定へ追加しました。［予定を確定］で撤去・返却します。	Path added to the removal plan. [Confirm Plan] removes it and refunds the Wood.
+ForestPathService	小道を敷く予定へ追加しました。［予定を確定］で支払います。	Added to the Path-laying plan. Pay with [Confirm Plan].
+ForestPathService	左	Left 
+ForestPathService	左荷下ろし場	Left Unloading Dock
+ForestPathService	手動編集で、完成を待ってから小道を敷いてください。	Wait for construction to finish, then lay Paths with Manual Edit.
+ForestPathService	採集地点	Gathering Site
+ForestPathService	採集地点と荷下ろし場を選び、完成した小道でつないでください。	Select a Gathering Site and an Unloading Dock, and connect them with finished Paths.
+ForestPathService	採集地点の積み込み口から、左右どちらの荷下ろし場にもつながりません。	The Gathering Site's Loading Point doesn't connect to either Unloading Dock.
+ForestPathService	採集地点の積み込み口から、指定した	The Gathering Site's Loading Point doesn't connect to the selected 
+ForestPathService	採集地点未選択	No Gathering Site selected
+ForestPathService	搬入口の初期区間は切断できません。	The first section at the Delivery Entrance can't be disconnected.
+ForestPathService	敷く直線の終点は、始点と同じ行か列へそろえてください。	The end of a straight line must be in the same row or column as its start.
+ForestPathService	敷設後の運搬経路を確認できませんでした。	Couldn't verify the Hauling Route after laying.
+ForestPathService	新設予定の小道を取り消しました。	Canceled the planned new Path.
+ForestPathService	木材の大木	Great Timber Tree
+ForestPathService	極光ガラスの採集地点	Aurora Glass Gathering Site
+ForestPathService	牛乳の採集地点	Milk Gathering Site
+ForestPathService	登録経路がありません	No registered Routes
+ForestPathService	登録経路の上限に達しています。不要な登録を削除してください。	Registered Route limit reached. Delete any Routes you don't need.
+ForestPathService	範囲内に追加で取り消す新設予定・撤去する小道はありません。	There are no more planned Paths to cancel or Paths to remove in this area.
+ForestPathService	経路名は１～40文字で入力してください。	Route names must be 1-40 characters.
+ForestPathService	経路名を変更しました。	Route renamed.
+ForestPathService	羊（羊毛）	Sheep (Wool)
+ForestPathService	聖夜の結晶の採集地点	Holy Night Crystal Gathering Site
+ForestPathService	荷下ろし場	Unloading Dock
+ForestPathService	荷下ろし場の固定床は撤去対象から除外します。	The Unloading Dock's fixed floor is excluded from removal.
+ForestPathService	蜂蜜の採集地点	Honey Gathering Site
+ForestPathService	赤い宝石の採集地点	Red Gem Gathering Site
+ForestPathService	赤い実の採集地点	Red Berry Gathering Site
+ForestPathService	足元まで見える、回収済みの地面を選んでください。	Select ground that's fully visible and already cleared.
+ForestPathService	運搬経路の登録数が上限に達しています。	You've reached the limit of registered Hauling Routes.
+ForestPathService	金鉱石の採集地点	Gold Ore Gathering Site
+ForestPathService	銀鈴花の採集地点	Silver Bell Flower Gathering Site
+ForestPathService	開通済みで、はっきり見える地面を選んでください。	Select ground that's opened up and clearly visible.
+ForestPathService	隣接する小道２マスを選んでください。	Select 2 adjacent Path tiles.
+ForestPathService	雪麦の群生	Snow Wheat Patch
+ForestPathService	飾り葉の採集地点	Decorative Leaves Gathering Site
+ForestPathService	鳥の群れ（鶏肉）	Bird Flock (Chicken Meat)
+ForestPathView	\nこの登録経路を削除しますか？	\nDelete this registered Route?
+ForestPathView	\n地図：ホイール上下／Shift＋ホイール左右	\nMap: Wheel = up/down, Shift+Wheel = left/right
+ForestPathView	\n小道のみ敷設します\n	\nLays Paths only\n
+ForestPathView	\n撤去 	\nRemove: 
+ForestPathView	\n積み込み口	\nLoading Point
+ForestPathView	\n経路も登録　	\nAlso registers Route: 
+ForestPathView	\n配送先：	\nDestination: 
+ForestPathView	 始点は選択済みです。終点を選び直してください。	 The start is already set. Select the end again.
+ForestPathView	← 経路一覧へ	← Route List
+ForestPathView	ここを確認してください	Check This
+ForestPathView	すべて	All
+ForestPathView	まず、始点の丸印を選んでください。	First, select the start circle.
+ForestPathView	クリックで１マス、ドラッグで範囲を撤去予定へ。右クリックで予定を切替。確定まで資材は動きません。	Click for 1 tile or drag an area to plan removal. Right-click toggles the plan. No Wood is spent or refunded until you confirm.
+ForestPathView	クリック／ドラッグで直線を追加。右クリックで末尾を１マス戻します。	Click or drag to add straight lines. Right-click steps the end back 1 tile.
+ForestPathView	プルダウンで経路を選択。新規作成・選択を編集から地図上で経路を作ります。	Choose a Route from the dropdown. Use [New] or [Edit Selected] to build Routes on the map.
+ForestPathView	マス	 tiles
+ForestPathView	マス\n必要な木材：	 tiles\nWood Needed: 
+ForestPathView	マス\n追加費用：木 	 tiles\nExtra Cost: Wood 
+ForestPathView	マスの撤去・新設取消を予定しました。	 tile(s) marked to remove or cancel.
+ForestPathView	マス／必要 木	 tiles / Cost: Wood 
+ForestPathView	マス／採集地点 → 拠点	 tiles / Gathering Site → Base
+ForestPathView	マス／返却 木	 tiles / Refund: Wood 
+ForestPathView	下書きの修正	Fix the Draft
+ForestPathView	下書きは残しています。反対側の終点の丸印を選んでください。	Your draft is kept. Select the end circle on the other side.
+ForestPathView	下書きは残しています。末尾から反対側の丸印まで続けてください。	Your draft is kept. Continue from its end to the circle on the other side.
+ForestPathView	下書きは残しています。途中の線の切れ目を確認してください。	Your draft is kept. Check for gaps along the line.
+ForestPathView	下書きを消しました。丸印から両端を選び直してください。	Draft cleared. Select both ends from the circles again.
+ForestPathView	下書きを消しました。始点の丸印から描き直してください。	Draft cleared. Redraw from the start circle.
+ForestPathView	下書きを消す	Clear Draft
+ForestPathView	下書き：	Draft: 
+ForestPathView	丸印の積み込み口と荷下ろし場を２点選択。どちら側からでも選べます。灰色は未接続です。	Select 2 circled points: a Loading Point and an Unloading Dock, in either order. Gray means not connected.
+ForestPathView	予定の有無と、倉庫の木・返却の受け入れを確認してください。	Check that there's a plan, and that the Warehouse has the Wood and room for refunds.
+ForestPathView	予定の費用が表示可能な範囲を超えています。範囲を小さくしてください。	The plan's cost is too large to display. Make the area smaller.
+ForestPathView	予定を取消	Cancel Plan
+ForestPathView	予定を確定	Confirm Plan
+ForestPathView	件	 registered
+ForestPathView	保存していた経路の編集を再開しました。	Resumed editing the saved Route.
+ForestPathView	倉庫：木 	Warehouse: Wood 
+ForestPathView	個	 pcs
+ForestPathView	個\n新設 	\nNew: 
+ForestPathView	候補と必要な木を確認し、［確定］で依頼してください。	Check the proposal and the Wood needed, then send the Request with [Confirm].
+ForestPathView	候補を予定へ追加	Add to Plan
+ForestPathView	候補を予定へ追加しました。［予定を確定］で支払います。	Proposal added to the plan. Pay with [Confirm Plan].
+ForestPathView	候補を取消	Cancel Proposal
+ForestPathView	候補を確認してください	Check the proposal
+ForestPathView	候補を確認して［確定］	Check the proposal, then [Confirm]
+ForestPathView	候補を表示しました。［候補を予定へ］で追加し、［予定を確定］で支払います。	Proposal shown. Add it with [Add to Plan], then pay with [Confirm Plan].
+ForestPathView	候補：	Proposal: 
+ForestPathView	先に手動予定を確定してください	Confirm the manual plan first
+ForestPathView	先に線・範囲の終点を決め、候補は予定へ追加してください。	First set the end of the line or area, and add proposals to the plan.
+ForestPathView	切断する	Unlink
+ForestPathView	削除する	Delete
+ForestPathView	前の候補は残しています。始点を変えるときは、敷設できるマスを選んでください。	The previous proposal is kept. To change the start, select a tile you can lay on.
+ForestPathView	反対側の終点の丸印を選んでください	Select the end circle on the other side
+ForestPathView	取消	Cancel
+ForestPathView	受付済み。受付役が拠点に戻ってから実行します。	Order received. It'll be carried out once the Receptionist returns to the Base.
+ForestPathView	受付済みの依頼の反映を待っています	Waiting for the received Request to take effect
+ForestPathView	右	Right 
+ForestPathView	同じマスまたは接続区間に手動予定があります。	There's a manual plan on the same tiles or a connecting section.
+ForestPathView	地図で始点と終点を選んでください。	Select a start and end on the map.
+ForestPathView	地図の外で離したため、ドラッグの予定は追加していません。	Released outside the map, so the drag wasn't added to the plan.
+ForestPathView	地図：方向・決定／Tabで操作欄	Map: Arrows, Confirm / Tab: Panel
+ForestPathView	地面を選ぶと候補を表示します。	Select ground to show a proposal.
+ForestPathView	始点	Start
+ForestPathView	始点と同じ行か列のマスを選んでください。	Select a tile in the same row or column as the start.
+ForestPathView	始点と終点を選び、候補と必要な木を確認して確定します。	Pick a start and end, check the proposal and the Wood needed, then confirm.
+ForestPathView	始点の丸印から、クリック／ドラッグで完成小道をたどります。反対側の丸印へ着いたら登録できます。	From the start circle, click or drag to trace finished Paths. Reach the circle on the other side to register.
+ForestPathView	始点の丸印を選んでください	Select the start circle
+ForestPathView	始点は選択済みです。終点を選び直してください	The start is already set. Select the end again
+ForestPathView	始点を選びました。終点を選んでください	Start selected. Now select the end
+ForestPathView	始点・終点を選択し、最短距離案／最少費用案を比較。候補を予定へ加えてから確定します。	Pick a start and end, compare Shortest Path / Cheapest Path, add the proposal to the plan, then confirm.
+ForestPathView	始点：	Start: 
+ForestPathView	完成した小道か、新設予定の小道を選んでください。	Select a finished Path or a planned new Path.
+ForestPathView	小人がそばに来ると依頼できます。	You can make Requests when a little person is nearby.
+ForestPathView	小道が完成	Path complete
+ForestPathView	小道どうしの接続	Path Connections
+ForestPathView	小道に沿って描き、反対側の丸印へ	Draw along the Paths to the circle on the other side
+ForestPathView	小道に沿って経路を描いてください	Draw the Route along the Paths
+ForestPathView	小道のみ敷設します	Lays Paths only
+ForestPathView	小道の未配達の依頼を取り消しました。	Canceled the undelivered Path Request.
+ForestPathView	小道の編集	Path Editing
+ForestPathView	小道の編集方法	How to Edit Paths
+ForestPathView	小道を敷いています	Laying Paths
+ForestPathView	小道を編集	Edit Paths
+ForestPathView	小道・経路編集 [P]	Paths & Routes [P]
+ForestPathView	左	Left 
+ForestPathView	左クリック：１マス敷く\n左ドラッグ：直線を敷く\n右クリック：１マス取消・撤去\n右ドラッグ：直線・四角い範囲を撤去	Left-click: Lay 1 tile\nLeft-drag: Lay a straight line\nRight-click: Cancel/remove 1 tile\nRight-drag: Remove a line or rectangle
+ForestPathView	左：クリック１マス／ドラッグ直線。右：クリック取消・撤去／ドラッグ範囲。キーは２点指定。	Left: click 1 tile / drag a line. Right: click to cancel/remove / drag an area. Keys: pick 2 points.
+ForestPathView	帰還待ち予約を取消	Cancel Reservation
+ForestPathView	建設が完了しました。線表示で編集を続けられます。	Construction finished. You can keep editing in the line view.
+ForestPathView	建設表示が終わるまでお待ちください。	Please wait for the construction animation to finish.
+ForestPathView	必要な木材：	Wood Needed: 
+ForestPathView	手動予定と重なっています。先に手動予定を確定してください。	This overlaps a manual plan. Confirm the manual plan first.
+ForestPathView	手動経路	Manual
+ForestPathView	手動編集	Manual Edit
+ForestPathView	手動編集の操作	Manual Edit Controls
+ForestPathView	手順１：丸印から始点を選択	Step 1: Select the start from the circles
+ForestPathView	手順２：二重丸から終点を選択	Step 2: Select the end from the double circles
+ForestPathView	拠点に近い順に木板を敷いています。完成後は線表示へ戻ります。	Laying planks, nearest to the Base first. The line view returns when they're done.
+ForestPathView	採集地点：	Gathering Site: 
+ForestPathView	採集物　	Resource: 
+ForestPathView	採集物不明	Unknown Resource
+ForestPathView	接続OK	Connected
+ForestPathView	接続する	Connect
+ForestPathView	接続切れ・建設中	Disconnected or under construction
+ForestPathView	撤去	Remove
+ForestPathView	撤去範囲の始点	Remove from here
+ForestPathView	操作する予定・登録・終点までつないだ下書きを確認してください。	Check the plan, registration, or end-connected draft you want to act on.
+ForestPathView	操作欄：方向・決定／Tabで地図	Panel: Arrows, Confirm / Tab: Map
+ForestPathView	敷設できる始点を選んでください	Select a start you can lay from
+ForestPathView	敷設を始めるマスを選んでください	Select a tile to start laying from
+ForestPathView	新規作成	New
+ForestPathView	新規登録	Register as New
+ForestPathView	更新　	Update: 
+ForestPathView	最少費用案	Cheapest Path
+ForestPathView	最短距離案	Shortest Path
+ForestPathView	木板を敷いています。完成までお待ちください	Laying planks. Please wait until they're done
+ForestPathView	未確定の小道予定を取り消しました。	Unconfirmed Path plans canceled.
+ForestPathView	未選択	Not selected
+ForestPathView	末尾を１マス戻す	Undo Last Tile
+ForestPathView	欄内：方向・決定・ホイール／Tabで地図	In list: Arrows, Confirm, Wheel / Tab: Map
+ForestPathView	次にすること	Next Step
+ForestPathView	歩	 steps
+ForestPathView	歩／新設	 steps / New: 
+ForestPathView	歩／新設 	 steps / New: 
+ForestPathView	登録の操作	Registration Actions
+ForestPathView	登録済みの経路はありません。\n［新規作成］から自動／手動を選んで作成します。	No registered Routes.\nCreate one with [New], choosing Auto or Manual.
+ForestPathView	登録経路	Registered Routes
+ForestPathView	登録経路を選択	Select a Route
+ForestPathView	確 認	Confirm
+ForestPathView	確定	Confirm
+ForestPathView	積み込み口と荷下ろし場を選ぶと、完成小道の経路を自動で探します。	Select a Loading Point and an Unloading Dock to auto-find a Route over finished Paths.
+ForestPathView	積み込み口・荷下ろし場のどちらからでも始められます。	You can start from either a Loading Point or an Unloading Dock.
+ForestPathView	積み込み口・荷下ろし場の丸印を選んでください。	Select a Loading Point or Unloading Dock circle.
+ForestPathView	終点	End
+ForestPathView	終点に到着しました。登録できます	Reached the end. Ready to register
+ForestPathView	終点を選んでください。同じマスなら１マスを指定します。	Select the end. Picking the same tile selects just that 1 tile.
+ForestPathView	終点：	End: 
+ForestPathView	経路の作り方	How to Make a Route
+ForestPathView	経路の編集を取り消しました。登録済みの経路は保持しています。	Route editing canceled. Registered Routes were kept.
+ForestPathView	経路も登録できます	Can also register a Route
+ForestPathView	経路を登録	Register Route
+ForestPathView	経路を管理	Manage Routes
+ForestPathView	経路を選ぶと地図で確認できます。	Select a Route to view it on the map.
+ForestPathView	線の切れ目を小道編集で修正するか、経路を描き直してください。	Fix the gaps in Path editing, or redraw the Route.
+ForestPathView	編集を取消	Cancel Edit
+ForestPathView	編集中の経路があります。専用ボタンで再開できます。登録済み経路はプルダウンから選びます。	A Route is being edited; its own button resumes it. Pick registered Routes from the dropdown.
+ForestPathView	編集中の経路があります。［編集中の経路を再開］から登録または編集取消を選んでください。	A Route is being edited. Use [Resume Editing] to register it or cancel the edit.
+ForestPathView	編集中の経路を再開	Resume Editing
+ForestPathView	編集中の経路を再開して登録するか、［編集を取消］で終了してください。	Resume the Route being edited and register it, or quit with [Cancel Edit].
+ForestPathView	自動敷設	Auto Lay
+ForestPathView	自動敷設の候補	Auto Lay Proposals
+ForestPathView	自動敷設の候補を取り消しました。	Auto Lay proposal canceled.
+ForestPathView	自動敷設の始点と終点を選んでください。	Select the start and end for Auto Lay.
+ForestPathView	自動経路	Auto
+ForestPathView	荷下ろし場	Unloading Dock
+ForestPathView	荷下ろし場\n	Unloading Dock\n
+ForestPathView	荷下ろし完了後に変更を反映します	Changes apply once unloading is done
+ForestPathView	表示中の候補は残しています	The current proposal is kept
+ForestPathView	足元まで見えている、回収済みの地面から始められます。	You can start from ground that's fully visible and already cleared.
+ForestPathView	途中の小道の接続を確認してください	Check the Path connections along the way
+ForestPathView	運搬経路	Hauling Routes
+ForestPathView	選択を編集	Edit Selected
+ForestPathView	選択中の経路を削除	Delete Selected
+ForestPathView	閉じる ×	Close ×
+ForestPathView	開通済みで、はっきり見える地面から始めてください。	Start from ground that's opened up and clearly visible.
+ForestPathView	隣接する小道２マスを選択。予定反映後のつながりを線で確認できます。	Select 2 adjacent Path tiles. Lines show how they'll connect once the plan applies.
+ForestPathView	／登録 	 / 
+ForestPathView	［確定］で受付へ渡します。手動経路では右クリックで末尾を１マス戻せます。	[Confirm] hands it to the Receptionist. On a Manual Route, right-click steps the end back 1 tile.
+ForestPathView	［編集中の経路を再開］で編集を続けられます。	Use [Resume Editing] to keep editing.
+ForestProgressionMasterData	 ＋ 	 + 
+ForestProgressionMasterData	個	 pcs
+ForestProgressionMasterData	品目未登録	Item not registered
+ForestProgressionMasterData	費用未設定	Cost not set
+ForestProgressionMasterData	費用設定エラー	Cost setting error
+ForestProgressionService	拠点の固定地点と森側の設置・撤去・転移・全体保存を接続済み。追加の設置・撤去・再設置は無料。	Fixed point at the Base and forest-side placement, removal, teleport, and full save are hooked up. Extra placement, removal, and re-placement are free.
+ForestProgressionService	購入・解放保存・紙吹雪・クリア判定・設定画面の透過切替を接続済み。EDと、シナリオ終了後に継続プレイ画面へ戻ってからの結果通知ポップアップは工程８で接続。購入前にクリア・透過解放を案内しない。	Purchase, unlock saving, confetti, clear check, and the transparency toggle in Settings are hooked up. The ending, and the result popup shown after returning to continued play once the story ends, get hooked up in Phase 8. Don't mention the clear or the transparency unlock before purchase.
+ForestProgressionService	開閉パネル・主人公周囲の八方向表示・対象保存を接続済み。工程６の宝箱・生成地域と、後工程の主人公カメラ復帰共通処理の接続待ち。	Open/close panel, eight-direction display around the Player, and target saving are hooked up. Awaiting hookup of Phase 6 Treasure Chests and generated areas, and the shared Player-camera return logic from a later phase.
+ForestProgressionValidation	 のIDまたは資源種類が重複しています。	 has a duplicate ID or resource type.
+ForestProgressionValidation	 の初登場エリアまたはレア素材区分を確認してください。	 needs its first-appearance area or Rare Materials category checked.
+ForestProgressionValidation	 の名称（DisplayName）が空です。	 has an empty name (DisplayName).
+ForestProgressionValidation	 の品目IDが空です。	 has an empty item ID.
+ForestProgressionValidation	 の画像参照（Icon）が空です。	 has an empty image reference (Icon).
+ForestProgressionValidation	 の資源種類が不正です。値 = 	 has an invalid resource type. Value = 
+ForestProgressionValidation	candy：既存の完成品ID・R1自動解放を維持してください。	candy: keep the existing product ID and the R1 auto-unlock.
+ForestProgressionValidation	アイコン種類のキー・重複・合成Prefabまたは主画像を確認してください。	Check icon type keys, duplicates, and composite Prefabs or main images.
+ForestProgressionValidation	ノードのID・区画・ランク・最大Lv・段階数を確認してください。	Check node IDs, sections, Ranks, max Lv, and level counts.
+ForestProgressionValidation	レシピのID・重複・数量・時間・材料・ランクを確認してください。	Check recipe IDs, duplicates, quantities, times, Ingredients, and Ranks.
+ForestProgressionValidation	品目・ノード・レシピ・効果・画像の配列を設定してください。	Set the item, node, recipe, effect, and image arrays.
+ForestProgressionValidation	工程５進行マスタを接続してください。	Connect the Phase 5 progression master.
+ForestProgressionValidation	数値効果のキー・重複・加算値・下限を確認してください。	Check numeric effect keys, duplicates, increments, and minimums.
+ForestProgressionValidation	通常素材からレア素材への変換必要数を１以上にしてください。	Set the Common-to-Rare Materials conversion cost to 1 or more.
+ForestProgressionValidation	（	 (
+ForestProgressionValidation	）	)
+ForestProgressionValidation	：Lvの欠落・重複・範囲または費用が不正です。	: Lv entries are missing, duplicated, out of range, or have invalid costs.
+ForestProgressionValidation	：ランクIDはR1～R5に固定してください。	: Rank IDs must stay fixed at R1-R5.
+ForestProgressionValidation	：保存互換性のためID・所属ランク・最大Lvを維持してください。	: keep the ID, Rank, and max Lv unchanged for save compatibility.
+ForestProgressionValidation	：制作物のレシピがありません。	: this crafted item has no recipe.
+ForestProgressionValidation	：前提ID・最低Lv・重複を確認してください。	: check prerequisite IDs, minimum Lv, and duplicates.
+ForestProgressionValidation	：効果キーまたは画像キーが見つかりません。	: effect key or image key not found.
+ForestProgressionValidation	：完成品またはレシピ解放元が不正です。	: invalid product or recipe unlock source.
+ForestProgressionValidation	：強化アイコンの合成PrefabとForestUpgradeIconViewを確認してください。	: check the Upgrade icon's composite Prefab and ForestUpgradeIconView.
+ForestProgressionValidation	：循環前提または必要レシピの未解放で到達できません。	: unreachable due to circular prerequisites or a required recipe still locked.
+ForestProgressionValidation	：既存の共通ランクとの対応を変更できません。	: its mapping to the existing shared Rank can't be changed.
+ForestProgressionValidation	：材料または解放条件の循環で制作できません。	: can't be crafted because its Ingredients or unlock conditions loop.
+ForestProgressionValidation	：解放ランク内の素材で制作できないか、材料が循環しています。	: can't be crafted with Materials within its unlock Rank, or its Ingredients loop.
+ForestProgressionValidation	：購入前のエリア・レシピで費用を用意できないか、禁止されたレア素材を使っています。	: the cost can't be covered with the areas and recipes available before purchase, or it uses a forbidden Rare Material.
+ForestPrototypeSettingsData	BaseFencePostSpriteへ、横板ではなく細い柱の画像を設定してください。	Set BaseFencePostSprite to a thin post image, not a horizontal plank.
+ForestPrototypeSettingsData	キャンディ制作時間と設備・担当者・炎・完成品画像を確認してください。	Check the candy crafting time and the facility, worker, flame and finished-product images.
+ForestPrototypeSettingsData	マップ寸法と拠点の行数を確認してください。	Check the map dimensions and the number of Base rows.
+ForestPrototypeSettingsData	ログハウスの画像と費用を確認してください。	Check the log cabin image and cost.
+ForestPrototypeSettingsData	ログハウスを拠点内へ配置し、表示横幅を0.1～8マスにしてください。	Place the log cabin inside the Base and set its display width to 0.1 to 8 tiles.
+ForestPrototypeSettingsData	主人公と巨大ツリーの画像を設定してください。	Set the images for the Player and the giant tree.
+ForestPrototypeSettingsData	主人公の足元を画像内に設定してください。	Set the Player's foot point inside the image.
+ForestPrototypeSettingsData	主人公を中央入口の森１行目、巨大ツリーの根元を拠点内に配置してください。	Place the Player in the first forest row at the Central Entrance, and the base of the giant tree inside the Base.
+ForestPrototypeSettingsData	倉庫の幅を調整し、入口隣の搬出箱と将来の右小人入口に建物が重ならないようにしてください。	Adjust the Warehouse width so the building doesn't overlap the outgoing box next to the Entrance or the future right-side little people entrance.
+ForestPrototypeSettingsData	倉庫の預け入れ時間を0.01秒以上の有限値にし、建物の表示幅を有限の正数にしてください。	Set the Warehouse deposit time to a finite value of 0.01 s or more, and the building display width to a finite positive number.
+ForestPrototypeSettingsData	倉庫を入口の右側のマップ内へ配置してください。WarehouseColumnOffsetを確認してください。	Place the Warehouse inside the map, to the right of the Entrance. Check WarehouseColumnOffset.
+ForestPrototypeSettingsData	入口の５＋３マスと将来の荷下ろし場が収まるよう、中央の初期列とLittlePersonEntranceOffsetを確認してください。	Check the central starting column and LittlePersonEntranceOffset so the Entrance's 5+3 tiles and the future Unloading Dock fit.
+ForestPrototypeSettingsData	冬蜜の実30株の６群が収まるよう、入口の左右に７マス以上確保してください。	Leave at least 7 tiles on each side of the Entrance so that 6 clusters of 30 Winterberry bushes fit.
+ForestPrototypeSettingsData	冬蜜の実の取得数を袋に収まる正数、採取時間を0.01秒以上の有限値にしてください。	Set the Winterberry yield to a positive number that fits in the Sack, and the harvest time to a finite value of 0.01 s or more.
+ForestPrototypeSettingsData	回収力と普通の木の耐久を１以上、１打の時間を0.01秒以上の有限値にしてください。	Set Collecting Power and normal tree durability to 1 or more, and Time per Swing to a finite value of 0.01 s or more.
+ForestPrototypeSettingsData	寸法を有限の正数にし、１マス256以下、徒歩速度20以下にしてください。	Set the dimensions to finite positive numbers, with 1 tile at 256 or less and walking speed at 20 or less.
+ForestPrototypeSettingsData	工程２の「ランク１・キャンディ制作を接続」を実行し、制作設定と画像を接続してください。	Run "Connect Rank 1 / Candy Crafting" in Step 2, then connect the crafting settings and images.
+ForestPrototypeSettingsData	工程２の「入口・倉庫・柵の配置を反映」を実行し、建物・柵・固定小物の画像を設定してください。	Run "Apply Entrance/Warehouse/Fence Layout" in Step 2, then set the images for buildings, fences and fixed props.
+ForestPrototypeSettingsData	工程２の「星のかけら・回収耐久を接続」を実行し、茂み・岩塊・母岩・素材アイコンを設定してください。	Run "Connect Star Fragment / Collect Durability" in Step 2, then set the bush, boulder, host rock and Material icons.
+ForestPrototypeSettingsData	木の候補を１件以上設定し、各画像と幅・高さを確認してください。	Set at least one tree candidate and check each image, width and height.
+ForestPrototypeSettingsData	継続採集の時間・上限・風船の区間時間を確認してください。	Check the renewable gathering time, limit, and balloon interval times.
+ForestPrototypeSettingsData	羊毛の表示画像を接続してください。工程３の継続採集接続メニューで設定できます。	Connect the display image for Wool. You can set it in the renewable gathering connection menu in Step 3.
+ForestPrototypeSettingsData	茂み・岩塊の耐久を１以上、星のかけらの取得数を袋に収まる正数にしてください。	Set bush and boulder durability to 1 or more, and the Star Fragment yield to a positive number that fits in the Sack.
+ForestPrototypeSettingsData	袋の容量と木の取得数を１以上にし、木１本分が袋に収まるようにしてください。	Set the Sack capacity and Wood yield to 1 or more, and make sure one tree's worth of Wood fits in the Sack.
+ForestPrototypeSettingsData	視界の外周距離を１より大きい有限の値にしてください。	Set the outer view distance to a finite value greater than 1.
+ForestRareConversionService	ランク５で利用できます。	Available at Rank 5.
+ForestRareConversionService	レア素材変換の依頼・確保材料・風船の保存状態を確認できません。	Can't verify the saved state of the Rare Materials conversion Request, its reserved Ingredients, or the balloon.
+ForestRareConversionService	変換元とレア素材の変換先、変換できる個数を選んでください。	Choose a source, a Rare Material to convert into, and an amount you can convert.
+ForestRareConversionService	小人がそばに来るまでお待ちください。	Please wait for a little person to come over.
+ForestRareConversionService	現在の変換が終わってから依頼できます。	You can make a Request once the current conversion finishes.
+ForestRareConversionView	</nobr>\n<nobr>倉庫：	</nobr>\n<nobr>Warehouse: 
+ForestRareConversionView	<nobr>変換元（	<nobr>Source (x
+ForestRareConversionView	<nobr>変換方法：	<nobr>Method: 
+ForestRareConversionView	この内容で依頼	Submit Request
+ForestRareConversionView	レア素材から変換	From Rare Materials
+ForestRareConversionView	依頼した内容で変換しています。\n進行状況は小人の頭上に表示します。	Converting as requested.\nProgress is shown above the little person's head.
+ForestRareConversionView	依頼をキャンセルしました。\n未完成分の材料を倉庫へ返しました。	Request canceled.\nIngredients for the unfinished items were returned to the Warehouse.
+ForestRareConversionView	依頼を受け付けました。\nこの画面を閉じると拠点へ届けます。\n到着後に変換を始めます。	Request received.\nClose this screen to have it delivered to the Base.\nConversion starts on arrival.
+ForestRareConversionView	依頼受付済み	Request Received
+ForestRareConversionView	個	 pcs
+ForestRareConversionView	個\n完成予定：	\nTo Make: 
+ForestRareConversionView	個\n完成：	\nMakes: 
+ForestRareConversionView	個</nobr>	</nobr>
+ForestRareConversionView	個・	, 
+ForestRareConversionView	個）</nobr>	)</nobr>
+ForestRareConversionView	取消待ち・残り 	Cancel pending - Left: 
+ForestRareConversionView	変換元・変換先と完成個数を選んでください。\n１個 	Choose the source, the target, and how many to make.\nTime per item: 
+ForestRareConversionView	小人がそばに来ると依頼できます。	You can make Requests when a little person is nearby.
+ForestRareConversionView	届ける前の依頼を取り消す	Cancel Undelivered Request
+ForestRareConversionView	拠点に到着したら、取消・返却の後で\n新しい依頼を始めます。\n新しい依頼は届ける前なら取り消せます。	On arrival at the Base, after canceling and returning items,\nthe new Request will start.\nThe new Request can be canceled until it's delivered.
+ForestRareConversionView	拠点への帰還までは、今の変換が続きます。\n到着時に取り消し、未使用の材料を返します。\n同じ便で新しい依頼も受け付けられます。	The current conversion continues until the return to the Base.\nOn arrival it's canceled and unused Ingredients are returned.\nA new Request can ride along on the same trip.
+ForestRareConversionView	新しい依頼は拠点に到着してから始めます。\n届ける前なら、この依頼を取り消せます。	The new Request starts once it reaches the Base.\nYou can cancel this Request until it's delivered.
+ForestRareConversionView	新しい依頼を取り消す	Cancel New Request
+ForestRareConversionView	材料：	Ingredients: 
+ForestRareConversionView	残り 	Left: 
+ForestRareConversionView	確保済み：	Reserved: 
+ForestRareConversionView	秒	s
+ForestRareConversionView	秒。依頼を届けると変換を始めます。	s. Conversion starts once the Request is delivered.
+ForestRareConversionView	通常素材から変換	From Common Materials
+ForestRareConversionView	進行中の依頼をキャンセル	Cancel Current Request
+ForestRareConversionView	進行中の取消を受付済み	Cancellation Received
+ForestRareConversionView	開始待ち・残り 	Waiting to start - Left: 
+ForestRoundTripStateData	帰還前の作業地点がまだ記録されていません。\n森で「倉庫へ戻る」を使うと記録されます。	Your work spot from before returning hasn't been recorded yet.\nIt's recorded when you use "Back to Warehouse" in the forest.
+ForestRouteSearchService	マップの大きさに対応する移動経路を準備できません。	Can't prepare a travel route for this map size.
+ForestRouteSearchService	出発地点が既知の通路または倉庫入口ではありません。	The starting point isn't a known passage or the Warehouse entrance.
+ForestRouteSearchService	目的地は既知の通路または倉庫入口を指定してください。	Set the destination to a known passage or the Warehouse entrance.
+ForestRouteSearchService	目的地まで既知の通路がつながっていません。	No known passage leads to the destination.
+ForestRouteSearchService	移動経路を組み立てられませんでした。	Couldn't build a travel route.
+ForestRouteSearchService	移動経路を調べる森マップがありません。	There's no forest map to search for a travel route.
+ForestRouteStateData	予定していた次のマスへの到着ではありません。	This isn't the arrival at the planned next tile.
+ForestRouteStateData	到着待ちの移動経路がありません。	No travel route is awaiting arrival.
+ForestRouteStateData	次に進む移動経路がありません。	There's no next step on the travel route.
+ForestRouteStateData	移動経路に上下左右１マスではない移動があります。	The travel route has a move that isn't 1 tile up, down, left, or right.
+ForestRouteStateData	移動経路に同じマスが繰り返されています。	The travel route repeats the same tile.
+ForestRouteStateData	移動経路の到着済み地点が現在地と一致しません。	The travel route's last reached point doesn't match the current position.
+ForestRouteStateData	移動経路の始点がありません。	The travel route has no starting point.
+ForestRouteStateData	移動経路の始点が現在地と一致しません。	The travel route's start doesn't match the current position.
+ForestSaveController	\nランク：	\nRank: 
+ForestSaveController	ms／JSON・検証値 	ms / JSON + checksum 
+ForestSaveController	ms／ディスク 	ms / disk 
+ForestSaveController	ms／主スレッド１段階最大 	ms / max main-thread step 
+ForestSaveController	ms／全体検証 	ms / full validation 
+ForestSaveController	　保存番号：	   Save No.: 
+ForestSaveController	しました 	 complete 
+ForestSaveController	ゲームを開始できませんでした。	Couldn't start the game.
+ForestSaveController	中…	 in progress...
+ForestSaveController	保存する森を開始していません。	No forest has been started to save.
+ForestSaveController	保存できなかったため、移動・終了を中止しました。\n保存先を確認し、もう一度お試しください。	Saving failed, so moving/quitting was canceled.\nCheck the save location and try again.
+ForestSaveController	保存できませんでした。再試行してください。	Couldn't save. Please try again.
+ForestSaveController	保存の再開を実行できません。	Can't resume from the save.
+ForestSaveController	保存の計測待ちです。	Waiting for save timing data.
+ForestSaveController	保存日時：	Saved: 
+ForestSaveController	同時点コピー 	Snapshot copy 
+ForestSaveController	失敗	Failed
+ForestSaveController	成功	Succeeded
+ForestSaveController	戻る	Back
+ForestSaveController	新規開始を実行できません。	Can't start a new game.
+ForestSaveController	森の保存が完了していません。	The forest save hasn't finished.
+ForestSaveController	森の保存接続を確認してください。	Check the forest save connection.
+ForestSaveController	森の保存計測：	Forest save timing: 
+ForestSaveController	森の書き込みが完了していません。	The forest write hasn't finished.
+ForestSaveController	森を開始しました。保存番号：	Forest started. Save No.: 
+ForestSaveController	確 認	Confirm
+ForestSaveController	確認	Confirm
+ForestSaveController	自動保存	Autosave
+ForestSaveController	通常終了前保存	Pre-exit save
+ForestSaveController	閉じる	Close
+ForestSaveController	開始方法を確認できませんでした。	Couldn't confirm how to start.
+ForestSaveController	開始方法を選んでください。	Choose how to start.
+ForestSaveController	／	/
+ForestSaveFileService	同じ保存先への書き込みが進行中です。	A write to the same save location is already in progress.
+ForestSaveFileService	森の保存がありません。	No forest save found.
+ForestSaveFileService	森の保存が完了していません。	The forest save hasn't finished.
+ForestSaveFileService	森の保存を読み込めませんでした。	Couldn't load the forest save.
+ForestSaveFileService	森の保存サイズが上限を超えています。	The forest save is over the size limit.
+ForestSaveFileService	森の保存サイズが不正です。	The forest save size is invalid.
+ForestSaveFileService	森の保存形式・識別情報・検証値を確認できません。	Can't verify the forest save's format, ID info, or checksum.
+ForestSaveFileService	森の状態本体を確認できません。	Can't verify the main forest state data.
+ForestSaveFileService	森を保存できませんでした。	Couldn't save the forest.
+ForestSaveFileService	現在の保存本体を確認できないため、上書きを保留しました。	Couldn't verify the current save data, so overwriting was put on hold.
+ForestSaveView	保存	Save
+ForestSaveView	保存 [F5]	Save [F5]
+ForestSaveView	保存状態を再確認	Recheck Save Status
+ForestSaveView	初めから	New Game
+ForestSaveView	前回の正常な保存から再開します。\n現在の本体より前の状態へ戻る場合があります。	Resume from the last good save.\nThis may take you back to a state earlier than the current save.
+ForestSaveView	前回の正常な保存から復旧	Restore from Last Good Save
+ForestSaveView	復旧する	Restore
+ForestSaveView	戻る	Back
+ForestSaveView	森からはじまるクリスマス	A Christmas That Begins in the Forest
+ForestSaveView	森を初めから始めます。\n現在の森の保存本体を置き換えてよいですか？	Start the forest over from the beginning.\nOverwrite the current forest save?
+ForestSaveView	確認	Confirm
+ForestSaveView	続きから	Continue
+ForestSnapshotService	アップグレードのランク・ノードID・購入段階を確認できません。	Can't verify Upgrade Ranks, node IDs, or purchased levels.
+ForestSnapshotService	ログハウス購入状態と雇用人数が一致しません。	The log cabin purchase status doesn't match the number hired.
+ForestSnapshotService	保存した主人公の作業と森・袋が整合しません。	The saved Player action doesn't match the forest or Sack.
+ForestSnapshotService	保存した主人公または動作先が未解放エリアにあります。	The saved Player or action target is in a locked area.
+ForestSnapshotService	保存した主人公位置へ立てません。	The Player can't stand at the saved position.
+ForestSnapshotService	保存した森の初期配置番号に対応していません。	The saved forest's initial layout number isn't supported.
+ForestSnapshotService	保存形式と森の初期配置番号が一致しません。	The save format and the forest's initial layout number don't match.
+ForestSnapshotService	増量配置の冬蜜の実５個を受け取れる袋の容量がありません。	The Sack doesn't have room for the 5 bonus Winterberries.
+ForestSnapshotService	旧固定配置の保存に、新しい森の生成内容が含まれています。	A save from the old fixed layout contains newly generated forest data.
+ForestSnapshotService	森の保存形式または寸法が現在の設定に対応していません。	The forest save format or dimensions don't match the current settings.
+ForestSnapshotService	森の全体検証が完了していません。	Full validation of the forest hasn't finished.
+ForestSnapshotService	森の対象・耐久・外観が現在の配置と整合しません。	Forest objects, durability, or appearance don't match the current layout.
+ForestSnapshotService	森の視界記憶を確認できません。	Can't verify the forest's explored-area memory.
+ForestSnapshotService	袋または倉庫の容量・素材数を確認できません。	Can't verify the Sack or Warehouse capacity or Material counts.
+ForestTransportRestoreService	運搬担当・積荷・帰還待ち予約の保存状態を確認できません。	Can't verify the saved state of Haulers, cargo, or reservations awaiting return.
+ForestTransportService	人。旧小道を保持しています。予約は取り消せます。	. The old Path is kept in place. You can still cancel the reservation.
+ForestTransportService	倉庫に木を戻せるようになってから、もう一度取り消してください。	Try canceling again once Wood can be returned to the Warehouse.
+ForestTransportService	地点の在庫補充待ち	Waiting for site restock
+ForestTransportService	変更する登録がありません。	There's no registration to change.
+ForestTransportService	変更のため帰還・荷下ろし中	Returning to unload (change)
+ForestTransportService	変更を予約しました。新規の積み込みを止め、旧経路で荷下ろししてから反映します。	Change reserved. Haulers will stop taking new loads, unload on the old Route, and then the change will apply.
+ForestTransportService	変更予約を取り消しました。帰還中の担当は、荷下ろし後に元の仕事を再開します。	Reservation canceled. Returning Haulers will resume their original jobs after unloading.
+ForestTransportService	変更先の経路が使えないため、切替を取り消しました。	The new Route can't be used, so the switch was canceled.
+ForestTransportService	安全帰還待ち：	Awaiting safe return: 
+ForestTransportService	小道が完成し、運搬経路を登録しました。	Path complete, and the Hauling Route has been registered.
+ForestTransportService	小道が完成しました。運搬経路は登録条件を満たさなかったため、小道のみ反映しました。	Path complete. The Hauling Route didn't meet the registration requirements, so only the Path was applied.
+ForestTransportService	小道と運搬担当の解放後、配置できる小人を登録経路へ割り当てられます。	Once Paths and Haulers are unlocked, you can assign available little people to registered Routes.
+ForestTransportService	小道の予定を反映しました。支払い・撤去返却も完了しました。	Path plan applied. Payment and refunds for removed Paths are complete.
+ForestTransportService	帰還完了・変更反映待ち	Returned, awaiting change
+ForestTransportService	帰還待ちの変更があります。反映を待つか予約を取り消してください。	A change is pending. Wait for it to apply, or cancel the reservation.
+ForestTransportService	帰還待ちの変更が反映されてから配置してください。	Wait until the pending change has been applied before assigning.
+ForestTransportService	帰還待ち変更の内容を確認してください。	Check the details of the pending change.
+ForestTransportService	帰還後に変更を確定できませんでした。予定は残しています。	Couldn't finalize the change after the return. The plan has been kept. 
+ForestTransportService	拠点で出発・接続待ち	Waiting at Base to depart/connect
+ForestTransportService	拠点へ運搬中	Hauling to Base
+ForestTransportService	採集地点へ移動中	Heading to Gathering Site
+ForestTransportService	新しい積み込みを止め、荷下ろし後に待機へ戻します。	They'll stop taking new loads and return to Idle after unloading.
+ForestTransportService	木の費用・返却先と予定を確認してください。	Check the Wood cost, where refunded Wood will go, and the plan.
+ForestTransportService	登録経路を削除しました。対象の運搬担当は待機へ戻ります。	Route deleted. Its Haulers will return to Idle.
+ForestTransportService	登録経路を更新しました。担当は次の往復から新しい道を使います。	Route updated. Haulers will use the new Path starting with their next round trip.
+ForestTransportService	積み込み中	Loading
+ForestTransportService	経路切替のため帰還・荷下ろし中	Returning to unload (Route switch)
+ForestTransportService	荷下ろしが終わり、新しい登録経路へ担当を切り替えました。	Unloading finished. The Hauler has switched to the new Route.
+ForestTransportService	荷下ろし中	Unloading
+ForestTransportService	荷下ろし後、選択した登録経路へ切り替えます。	They'll switch to the selected Route after unloading.
+ForestTransportService	解除する運搬担当を選んでください。	Select a Hauler to release.
+ForestTransportService	解除のため帰還・荷下ろし中	Returning to unload (release)
+ForestTransportService	運搬担当と、変更先の登録経路を選んでください。	Select a Hauler and the registered Route to switch to.
+ForestTransportService	運搬担当を待機へ戻しました。	Hauler returned to Idle.
+ForestTransportService	運搬担当を１人配置しました。荷下ろし場から完成した小道を往復します。	Assigned 1 Hauler. They'll shuttle along the finished Path from the Unloading Dock.
+ForestTransportService	運搬経路を登録しました。仕事管理で小人を配置できます。	Hauling Route registered. You can assign little people in Job Management.
+ForestTransportView	\n変更先：	\nSwitching to: 
+ForestTransportView	\n積荷：	\nCargo: 
+ForestTransportView	← 採集・雇用へ	← Gathering & Hiring
+ForestTransportView	かぼちゃ	Pumpkin
+ForestTransportView	きのこ	Mushroom
+ForestTransportView	この経路へ１人配置	Assign 1 to This Route
+ForestTransportView	人\n積載３個・毎秒２マス・積み下ろし１個0.4秒	\nCarries 3, moves 2 tiles/sec, Load/Unload 0.4 sec per item
+ForestTransportView	人\n運搬担当：	\nHaulers: 
+ForestTransportView	人／採集・帰還：	 / Gathering & returning: 
+ForestTransportView	個	 pcs
+ForestTransportView	冬蜜	Winterberry
+ForestTransportView	割り当て先の登録経路	Route to Assign To
+ForestTransportView	卵	Egg
+ForestTransportView	右	Right 
+ForestTransportView	変更・解除する運搬担当	Hauler to Switch/Release
+ForestTransportView	小道の経路管理で、先に運搬経路を登録してください。	First, register a Hauling Route in the Path screen's Route management.
+ForestTransportView	左	Left 
+ForestTransportView	帰還待ち予約を取消	Cancel Reservation
+ForestTransportView	待機へ戻った運搬担当	Hauler (returned to Idle)
+ForestTransportView	担当を解除	Release Hauler
+ForestTransportView	木材	Wood
+ForestTransportView	極光ガラス	Aurora Glass
+ForestTransportView	牛乳	Milk
+ForestTransportView	登録経路がありません	No registered Routes
+ForestTransportView	登録経路を選んで小人を配置してください。	Select a registered Route and assign little people.
+ForestTransportView	登録経路を選んで１人ずつ配置します。	Select a registered Route and assign Haulers one at a time.
+ForestTransportView	登録経路を選択	Select a Route
+ForestTransportView	素材	Materials
+ForestTransportView	経路切替・解除は荷下ろし後に反映します。	Route switches and releases take effect after unloading.
+ForestTransportView	羊毛	Wool
+ForestTransportView	聖夜の結晶	Holy Night Crystal
+ForestTransportView	荷下ろし場	Unloading Dock
+ForestTransportView	蜂蜜	Honey
+ForestTransportView	赤い宝石	Red Gem
+ForestTransportView	赤い実	Red Berry
+ForestTransportView	運搬の仕事	Hauling Jobs
+ForestTransportView	運搬担当 	Hauler 
+ForestTransportView	運搬担当はいません	No Haulers
+ForestTransportView	運搬担当を選択	Select Hauler
+ForestTransportView	選択対象が更新されました。一覧を開き直してください。	The selection has changed. Please reopen the list.
+ForestTransportView	選択経路へ変更	Switch to Selected Route
+ForestTransportView	配置できる小人：	Available: 
+ForestTransportView	配置済みの運搬担当はいません。	No Haulers are assigned.
+ForestTransportView	金鉱石	Gold Ore
+ForestTransportView	銀鈴花	Silver Bell Flower
+ForestTransportView	閉じる	Close
+ForestTransportView	雪麦	Snow Wheat
+ForestTransportView	飾り葉	Decorative Leaves
+ForestTransportView	鶏肉	Chicken Meat
+ForestTransportView	／	/
+ForestTransportView	：	: 
+ForestUpgradeView	　キャンディ 	  Candy 
+ForestUpgradeView	　星 	  Star Fragments 
+ForestUpgradeView	アップグレード [U]	Upgrade [U]
+ForestUpgradeView	アップグレード　ランク 	Upgrades - Rank 
+ForestUpgradeView	マスタ未接続	No master data
+ForestUpgradeView	倉庫から支払います。上下：選択　決定：購入	Paid from the Warehouse.  Up/Down: Select  Confirm: Buy
+ForestUpgradeView	倉庫：木 	Warehouse: Wood 
+ForestUpgradeView	費用未設定	Cost not set
+ForestUpgradeView	購入条件が変わりました。倉庫と現在位置を確認してください。	Purchase conditions have changed. Check the Warehouse and your current position.
+ForestUpgradeView	閉じる	Close
+ForestWarehouseInventoryService	個	 pcs
+ForestWarehouseInventoryService	個分の材料	 pcs - Ingredients:
+ForestWarehouseInventoryService	未入手の素材	Unobtained Material
+ForestWarehouseInventoryService	材料の設定を確認できません。	Couldn't verify the ingredient settings.
+ForestWarehouseInventoryView	\n小道の使用予定：木 	\nReserved for Paths: Wood 
+ForestWarehouseInventoryView	すべて	All
+ForestWarehouseInventoryView	レア素材	Rare Materials
+ForestWarehouseInventoryView	倉庫：合計 	Warehouse: Total 
+ForestWarehouseInventoryView	個	 pcs
+ForestWarehouseInventoryView	素材	Materials
+ForestWarehouseInventoryView	表示：	Show: 
+ForestWarehouseInventoryView	製作品	Crafted Goods
+ForestWarehouseItemRowView	個	 pcs
+ForestWarehouseItemRowView	素材	Materials
+ForestWarehouseItemRowView	製作品・材料を見る	Crafted (see ingredients)
+ForestWarehouseView	\n小道の使用予定：木 	\nReserved for Paths: Wood 
+ForestWarehouseView	倉庫：合計 	Warehouse: Total 
+ForestWarehouseView	個	 pcs
+ForestWarehouseView	空です	Empty
+ForestWorkManagementView	\n倉庫：	\nWarehouse: 
+ForestWorkManagementView	 人	 staff
+ForestWorkManagementView	 人　／　受渡 	  /  Handing off: 
+ForestWorkManagementView	 人　／　待機 	  /  Idle: 
+ForestWorkManagementView	 人　／　積荷 	  /  Cargo: 
+ForestWorkManagementView	 個	 pcs
+ForestWorkManagementView	<size=16>配置できる小人</size>\n	<size=16>Available Little People</size>\n
+ForestWorkManagementView	<size=16>雇用総数</size>\n	<size=16>Total Hired</size>\n
+ForestWorkManagementView	　探索予約 	  Expedition (reserved): 
+ForestWorkManagementView	　未配置	  Unassigned
+ForestWorkManagementView	　運搬 	  Hauling: 
+ForestWorkManagementView	【エリア	 [Area 
+ForestWorkManagementView	】	]
+ForestWorkManagementView	この採集先の登録経路はありません。\n小道の経路設定で登録してください。	There are no registered Routes for this Gathering Site.\nRegister one in the Path screen's Route settings.
+ForestWorkManagementView	すべてを表示	All Sites
+ForestWorkManagementView	人	​
+ForestWorkManagementView	人数	Count
+ForestWorkManagementView	仕事の管理	Job Management
+ForestWorkManagementView	件　一覧の上でホイール・バーを操作できます。	 entries  Use the mouse wheel or scrollbar over the list.
+ForestWorkManagementView	個	 pcs
+ForestWorkManagementView	取消	Cancel
+ForestWorkManagementView	受付済み。受付役が拠点に戻ってから実行します。	Order received. It'll be carried out once the Receptionist returns to the Base.
+ForestWorkManagementView	受付済みの依頼を取り消しました。	Canceled the received Requests.
+ForestWorkManagementView	受付済みの依頼を取り消す	Cancel Requests
+ForestWorkManagementView	地点在庫：	Site Stock: 
+ForestWorkManagementView	変更する	Change
+ForestWorkManagementView	変更できる運搬担当がいません。	No Haulers can be switched.
+ForestWorkManagementView	変更先の経路を選ぶ ▼	Choose New Route ▼
+ForestWorkManagementView	小人がそばに来ると依頼できます。	You can make Requests when a little person is nearby.
+ForestWorkManagementView	小人を１人雇う	Hire 1 Little Person
+ForestWorkManagementView	帰還待ち予約を取消	Cancel Reservation
+ForestWorkManagementView	必要数	Required
+ForestWorkManagementView	所持数	Owned
+ForestWorkManagementView	担当中：	Assigned: 
+ForestWorkManagementView	採集 	Gathering: 
+ForestWorkManagementView	採集の仕事	Gathering Jobs
+ForestWorkManagementView	採集場所：	Gathering Site: 
+ForestWorkManagementView	未予約の担当と、変更先の別経路が必要です。	Requires a Hauler with no pending reservation and a different Route to switch to.
+ForestWorkManagementView	次の雇用：	Next Hire: 
+ForestWorkManagementView	発見済みの採集地点はありません。	No Gathering Sites discovered yet.
+ForestWorkManagementView	確 認	Confirm
+ForestWorkManagementView	移動人数 	Moving: 
+ForestWorkManagementView	経路名を変更します（１～40文字）。\n	Rename the Route (1-40 characters).\n
+ForestWorkManagementView	表示：	Show: 
+ForestWorkManagementView	表示：すべてを表示 ▼	Show: All Sites ▼
+ForestWorkManagementView	運搬の仕事	Hauling Jobs
+ForestWorkManagementView	閉じる	Close
+ForestWorkManagementView	／	/
+ForestWorkManagementView	１人の担当を、荷下ろし後に変更します。\n	Switch one Hauler's assignment after unloading.\n
+ForestWorkRowView	 人	 staff
+ForestWorkRowView	 個	 pcs
+ForestWorkRowView	担当中：	Assigned: 
+ForestWorkRowView	採集物不明	Unknown Resource
+ForestWorkRowView	未配置	Unassigned
+ForestWorkRowView	経路名を変更	Rename Route
+ForestWorkRowView	１人の担当変更	Reassign 1
+ForestWorkRowView	１人戻す	Unassign 1
+ForestWorkRowView	１人配置	Assign 1
+ForestWorkerFeedbackView	受け取り中	Receiving
+ForestWorkerFeedbackView	袋がいっぱい	Sack full
+ForestWorkerSiteRowView	個	 pcs
+ForestWorkerSiteRowView	割り当てる	Assign
+ForestWorkerSiteRowView	帰還中	Returning
+ForestWorkerSiteRowView	待機へ戻す	Return to Idle
+ForestWorkerSiteRowView	採集中	Gathering
+ForestWorkerSiteRowView	未配置	Unassigned
+ForestWorkerSiteRowView	満杯で待機中	Full, waiting
+ForestWorkerSiteRowView	配属先へ移動中	Heading to site
+ForestWorkerSiteRowView	／	/
+ForestWorkerSiteRowView	０人／１人	0/1
+ForestWorkerSiteRowView	１人／１人	1/1
+ForestWorldGenerationService	、木の近場保証=	, near-wood guarantee=
+ForestWorldGenerationService	。広さと配置数を確認してください。	. Check the area size and placement counts.
+ForestWorldGenerationService	に	: can't place a 
+ForestWorldGenerationService	の所属または配置が不正です。	 has an invalid area assignment or placement.
+ForestWorldGenerationService	の配置先が不足しています。手前保証=	: not enough placement spots. Front guarantee=
+ForestWorldGenerationService	の配置数が設定した下限・上限から外れています。	's placement count is outside the configured min/max.
+ForestWorldGenerationService	エリア	Area 
+ForestWorldGenerationService	エリア境界の間隔または隣の列との連続性が不正です。	Invalid area boundary spacing or continuity with the adjacent column.
+ForestWorldGenerationService	エリア面積または宝箱枠数が設定と一致しません。	Area size or Treasure Chest slot count doesn't match the settings.
+ForestWorldGenerationService	マスの群生を置けません。広さと配置数を確認してください。	-tile cluster. Check the area size and placement counts.
+ForestWorldGenerationService	地域別配置を照合する森と生成設定がありません。	No forest or generation settings to check per-region placement against.
+ForestWorldGenerationService	宝箱の配置に未対応の版が指定されています。	An unsupported version was specified for Treasure Chest placement.
+ForestWorldGenerationService	生成マス	Generated tile 
+ForestWorldGenerationService	生成結果の寸法または配列を確認してください。	Check the dimensions or arrays of the generation result.
+ForestWorldGenerationService	素材の総数・初登場割合・継続地点数・手前保証が設定と一致しません。	Material totals, first-appearance ratio, renewable site count or front guarantee don't match the settings.
+ForestWorldGenerationService	継続地点または宝箱の番号に欠落があります。	Renewable site or Treasure Chest numbers are missing.
+ForestWorldGenerationService	：エリア	: Area 
+ForestWorldGenerationService	：地域	: Region 
+ForestWorldGenerationService	：設定した単独・小・大の群生がそろっていません。	: The configured single, small and large clusters aren't all present.
+ForestWorldView	\n伐採中：木（	\nChopping: Tree (
+ForestWorldView	\n採取中：	\nCollecting: 
+ForestWorldView	　袋がいっぱいです	  Sack is full
+ForestWorldView	倉庫	Warehouse
+ForestWorldView	個	 pcs
+ForestWorldView	方向キー / WASD長押し：徒歩・伐採・実の採取\n森の上でホイール：上下閲覧　Shift＋ホイール：左右閲覧\n袋の上でホイール：所持品を縦スクロール。中央入口で自動搬出。保存は画面上部の保存ボタン、またはF5。	Arrow keys / hold WASD: Walk, chop, collect berries\nWheel over forest: Scroll up/down  Shift+Wheel: Scroll left/right\nWheel over Sack: Scroll items. Auto-unload at the Central Entrance. Save with the Save button at the top of the screen or F5.
+ForestWorldView	森の試作：徒歩・伐採・採取　現在のマス（	Forest prototype: walk, chop, collect  Current tile (
+ForestWorldView	素材	Materials
+ForestWorldView	袋の残り：	Left in Sack: 
+ForestWorldView	袋：	Sack: 
+ForestWorldView	（	 (
+ForestWorldView	）	)
+ForestWorldView	）　残り耐久：	)  Durability left: 
+GameCloseBtn	通常終了前	Save before exit
+GameStoryController	お知らせ	Notice
+GameStoryController	ここまでプレイいただき、ありがとうございました！\nこのまま作業を続けることも可能です。\n\n設定画面から、\nおまけ機能「森の靄を非表示」が\n使用できるようになりました。	Thank you so much for playing this far!\nYou're free to keep working as you are.\n\nFrom the Settings screen,\nthe bonus feature "Hide Forest Mist"\nis now available.
+GameStoryController	ランク解放後保存	Save after Rank unlock
+GameStoryController	ランク解放時のCGの登録を特定できません。CGEventDataBaseのRankCGEventsと各CGのPurchaseNodeIdを確認してください。	Couldn't identify the CG registered for the Rank unlock. Check RankCGEvents in CGEventDataBase and each CG's PurchaseNodeId.
+GameStoryController	今見る	Watch Now
+GameStoryController	会話・CG再生終了時保存	Save at conversation/CG end
+GameStoryController	会話・CG再生開始時保存	Save at conversation/CG start
+GameStoryController	後で見る	Watch Later
+GameStoryController	新しいシーン回想が解放されました。\n\n回想一覧から確認することができます。	A new Scene Recollection has been unlocked.\n\nYou can view it from the Recollection list.
+GameStoryController	新しいシーン回想が解放されました。\n今すぐ確認しますか？	A new Scene Recollection has been unlocked.\nWould you like to view it now?
+GameStoryController	最終アップグレード購入後保存	Save after final Upgrade purchase
+GameStoryController	追加CG購入後保存	Save after bonus CG purchase
+GameStoryController	追加回想の解放案内確認後保存	Save after Bonus Recollection notice
+GameStoryController	透過表示の説明確認後保存	Save after transparency notice
+GameStoryController	閉じる	Close
+GameStoryProgressData	会話・CGの視聴進行または透過表示の説明の記録が不正です。	Invalid record of conversation/CG viewing progress or of the transparency notice.
+InitialExplanationController	このチュートリアルをスキップしますか？	Skip this tutorial?
+InitialExplanationController	スキップ	Skip
+InitialExplanationController	戻る	Back
+InitialExplanationController	確 認	Confirm
+InitialExplanationView	ページ{0}/{1}	Page {0}/{1}
+InteractiveTutorialController	この練習をスキップしますか？\nあとでもオプションから試せます。	Skip this practice?\nYou can try it later from Options.
+InteractiveTutorialController	に戻りますか？	?
+InteractiveTutorialController	オプション	Options
+InteractiveTutorialController	スキップ	Skip
+InteractiveTutorialController	体験型の完了	Tutorial completion
+InteractiveTutorialController	戻る	Back
+InteractiveTutorialController	本編	the main game
+InteractiveTutorialController	確 認	Confirm
+InteractiveTutorialController	練習をやめて、	Quit practice and return to 
+InteractiveTutorialController	練習をやめる	Quit Practice
+InteractiveTutorialController	練習案内	Practice invitation
+ManagementReception	小人がそばに来ると依頼できます。	You can make Requests when a little person is nearby.
+MemoryInfoView	回想を見る	Replay
+MemoryInfoView	未解放	Locked
+MenuSceneController	すべての回想が解放されました。	All Recollections have been unlocked.
+MenuSceneController	はじめから	New Game
+MenuSceneController	はじめから +	New Game+
+MenuSceneController	キャンセル	Cancel
+MenuSceneController	再開する	Resume
+MenuSceneController	決定	Confirm
+MenuSceneController	現在のセーブデータを読み込めません。\n前回の正常な保存から再開しますか？\n保存時点以降の進行は引き継がれません。	The current save data can't be loaded.\nResume from your last successful save?\nProgress made after that save will not carry over.
+MenuSceneController	画面の読み込みを開始できませんでした。	Couldn't start loading the screen.
+MenuSceneController	確 認	Confirm
+MenuSceneController	解 放	Unlock
+MenuSceneController	読み込めるセーブデータが見つかりませんでした。	No loadable save data was found.
+MenuSceneController	閉じる	Close
+OptionView	>文章は、こんな感じの速度で表示されるよ<sprite=0>	>This is how fast the text will appear<sprite=0>
+SceneTransitionButtonController	キャンセル	Cancel
+SceneTransitionButtonController	戻る	Back
+SceneTransitionButtonController	現在の画面を離れますか？	Leave the current screen?
+SceneTransitionButtonController	画面移動前	Save before screen change
+SceneTransitionButtonController	確 認	Confirm
+SeOneShotComparisonPlayer	ClipsにAudioClipを登録してください。	Register AudioClips in Clips.
+SeOneShotComparisonPlayer	SE聞き比べ	SE Comparison
+SeOneShotComparisonPlayer	もう一度再生	Play Again
+SeOneShotComparisonPlayer	前へ＋再生	Prev + Play
+SeOneShotComparisonPlayer	未設定	Not set
+SeOneShotComparisonPlayer	次へ＋再生	Next + Play
+SoundManager	BGMグループ	BGM group
+TreeOrnamentTooltipView	獲得条件	Condition
+TreeOrnamentTooltipView	達成済み	Achieved
+TreeOrnamentTooltipView	？	?
+UpgradePresentationData	追加Lv {0:N0}	Extra Lv {0:N0}
+UpgradeWishListView	倉庫 {0} / 必要 {1}（袋込み {2}）	Warehouse {0} / Need {1} (incl. Sack {2})
+ViewPositionControlsView	標準	Normal
+ViewPositionControlsView	近い	Near
+ViewPositionControlsView	遠い	Far
+WarpController	森側の魔法陣の上で撤去できます。	Stand on a magic circle in the forest to remove it.
+WarpController	現在の動作が終わるまで待ってください。	Please wait until the current action finishes.
+WarpController	転移先を確認してください。	Check the warp destination.
+WarpController	魔法陣の上で別の行き先を選んでください。	Stand on the magic circle and choose a different destination.
+WarpController	魔法陣までの通路を確認してください。	Make sure there's a clear way to the magic circle.
+WarpMenuView	　［エリア	  [Area 
+WarpMenuView	ワープ地点	Warp Point 
+WarpMenuView	拠点	Base
+WarpMenuView	拠点のワープ地点は撤去できません。	The Base's Warp Point can't be removed.
+WarpMenuView	撤去するワープ地点に乗ってください。	Stand on the Warp Point you want to remove.
+WarpMenuView	森のワープ地点：	Forest Warp Points: 
+WarpMenuView	転移するには魔法陣に乗ってください。	Step onto a magic circle to warp.
+WarpMenuView	］	]
+WarpService	ここには設置できません。	Can't be placed here.
+WarpService	これ以上設置できません。	Can't place any more.
+WarpService	ワープ地点の保存状態を確認できません。	Couldn't verify the Warp Point save state.
+WarpService	ワープ地点を購入してください。	Purchase a Warp Point first.
+WarpService	主人公の足元に設置します。	It will be placed at the Player's feet.
+WarpService	宝箱の場所には設置できません。	Can't be placed on a Treasure Chest spot.
+WarpService	小道が通る場所には設置できません。	Can't be placed where a Path runs.
+WarpService	森の空き地に設置できます。	Can be placed on open ground in the forest.
+WarpService	歩ける空きマスが必要です。	Needs an empty, walkable tile.
+WarpService	足元の霧が晴れていません。	The fog here hasn't cleared yet.
+WorkOrderService	この依頼は受付済みです。	This Request has already been received.
+WorkOrderService	この地点には採集担当を配置済みです。	A Gatherer is already assigned to this site.
+WorkOrderService	この地点に採集担当はいません。	No Gatherer is assigned to this site.
+WorkOrderService	この地点の担当変更は受付済みです。	A staffing change for this site has already been received.
+WorkOrderService	この小人はすでに帰還を始めています。	This little person has already started heading back.
+WorkOrderService	依頼内容を確認してください。	Check the Request details.
+WorkOrderService	倉庫の木と、撤去した木の返却先を確認してください。	Check the Wood in the Warehouse and where Wood from removed Paths will go.
+WorkOrderService	受付済み。受付役が拠点に戻ってから実行します。	Order received. It'll be carried out once the Receptionist returns to the Base.
+WorkOrderService	変更できる運搬担当がいません。	No Haulers can be switched.
+WorkOrderService	小道への依頼が反映されてから次の変更を依頼してください。	Wait for your Path Request to be applied before requesting the next change.
+WorkOrderService	小道・経路の変更が反映されてから依頼してください。	Make Requests after the Path/Route changes have been applied.
+WorkOrderService	担当人数を変更しました。	Staffing changed.
+WorkOrderService	未配達の依頼の保存内容が正しくありません。	The saved data for undelivered Requests is invalid.
+WorkOrderService	運搬担当が上限に達しています。	Hauler limit reached.
+WorkOrderService	配置できる小人がいません。	No little people are available to assign.

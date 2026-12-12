@@ -1,0 +1,91 @@
+@BGM:Stop
+@SE:Stop
+@BGM:BGM_Intro_SnowyVillage
+@Img:Left:Delete
+@Img:Right:Delete
+@Img:Center:Delete
+@Name:Delete
+@Event:FadeOut
+@Event:SwitchMesageBox_Intro
+@Img:Back:BG:Town
+@Event:FadeIn:WaitSys
+@Name:Delete
+The winter night wind cut right through me.
+@Name:Delete
+Those days I'd spent running all over that forest, getting ready for Christmas.<>I'd come back from there to the real world, yet my surroundings had stayed astonishingly "unchanged."
+@Name:Delete
+I'd been absent from work for quite a few days, but nobody seemed to find it suspicious.<>And my deadlines had all been pushed back by exactly as many days as I'd been gone.
+@Name:Delete
+In other words, the date had moved on, but everything else was exactly as it had been before I left.<>How awfully convenient, I thought, hurrying on my way home.
+@Name:Delete
+The weekly pop-up sweets shop by the station, the main street lined with chain stores, the convenience store nearby,<>and finally, home: my one-room apartment.
+@Name:Delete
+Nothing had changed.<>Even now, part of me wondered if it had all been a dream.
+@Name:Delete
+I turned the key and pushed the front door open.<>I'd step into the cold, dark room and drop my bag with a thud. That was how it always went.
+@Name:Delete
+But now, things were different.
+@Img:Back:BG:Room
+@Name:Merino
+@Img:Center:Chara:Merino:Normal_Open
+"Oh... welcome hooome, Onii-san!<sprite=0>"
+@Name:Delete
+A sweet, soft scent mingled with the air the heater had made nice and toasty.<>And its owner came pitter-pattering over to me.
+@Name:Merino
+"Thanks for all your hard work again today!<sprite=0> Oh, I'll take that coat off your hands~<sprite=0>"
+@Name:Delete
+Before I could even respond, Merino stripped the coat right off me.
+@Name:Delete
+That's right—Merino. She'd followed me back to my world and moved into my apartment.<>Before I knew it, my once-empty one-room had been redone to her taste, all neat and tidy.
+@Name:Merino
+@Img:Center:Chara:Merino:Normal_Closed
+"Mmm... you smell like the cold outside.<>Doesn't it feel even colder here than in the Christmas forest?"
+@Name:Merino
+@Img:Center:Chara:Merino:Smile_Ehe
+"My, my. After all that slaving away on the Christmas preparations,<>you come back, and it's still nothing but work, day after day...<>It's enough to wear you down, isn't it? Doesn't it wear you down?"
+@Name:Merino
+@Img:Center:Chara:Merino:Normal_Open
+"Oh, right, right! I've got a niiice warm dinner all ready for you, Onii-san!"
+@Name:Merino
+@Img:Center:Chara:Merino:Normal_Open_S
+"Huh...? 'Home cooking? That's impressive'...?"
+@Name:Merino
+@Img:Center:Chara:Merino:Smile_Ehe
+"Food deliv— uh, well... um, store-bought sides... ah...<>Ahem! I put all my skill into plating it, you know!<>If you're hungry, Onii-san, I'll heat it right back up for you!"
+@Name:Merino
+@Img:Center:Chara:Merino:Annoyed
+"Hmmm, what's with that face? I'd say just getting dinner ready is a job well done by my standards, you knooow?
+@Img:Center:Chara:Merino:Normal_Grin
+A-nd be-sides~, cooking isn't my most important job anyway, is it?<sprite=0>"
+@Name:Merino
+@Img:Center:Chara:Merino:
+"That's riiight<sprite=0> After all, I'm already 'a wonderful wife'—yours, Onii-san<sprite=0>"
+@Name:Merino
+@Img:Center:Chara:Merino:Smile_Closed
+"My most important job is welcoming my husband home from his battles out there,<>spoiling him absolutely rotten, and soothing all his cares away...<sprite=0><sprite=0>"
+@Name:Merino
+@Img:Center:Chara:Merino:Eager_Smile
+"Okay then, time for the classic routine!"
+@Name:Merino
+@Img:Center:Chara:Merino:Normal_Open
+"Onii-san, would you like dinner? Or would you like a bath first?<sprite=0>
+@Img:Center:Chara:Merino:Drunk_Open
+Or maaaybe... would you prefer the one that sucks aaall your exhaustion away—<>'your wife's mouth'...?<sprite=0><sprite=0>"
+@Name:Delete
+That sweet, gentle scent unique to Merino drifted over me.<>The same succubus pheromones as back in that log cabin.
+@Name:Delete
+Just breathing it in, I felt nerves strung tight by the day's tension start to unwind,<>and in their place, a hot ache stirring in my lower body.
+@Name:Merino
+@Img:Center:Chara:Merino:Drunk_Grin
+"...Fufuun<sprite=0> You're already totally in the mood, aren't you?<sprite=0><>Both your heart and your cock, Onii-san...<sprite=0>"
+@Name:Merino
+@Img:Center:Chara:Merino:Drunk_Open
+"Dinner can just go in the microwave, and the bath isn't going anywhere<sprite=0><>So first things first, why not let me spoil you pleeenty?<sprite=0>"
+@Name:Merino
+@Img:Center:Chara:Merino:Drunk_Open
+"C'mon, c'mon, Darling<sprite=0> Let's head over to the bed~<sprite=0>"
+@Name:Delete
+Merino took my hand and led me to the bed at the back of the one-room.<>A bed I knew well, but a little cramped for two.
+@Name:Merino
+@Img:Center:Chara:Merino:Drunk_Open
+"Now then, let's get these clothes off~<sprite=0> Let me take a look at how hard you worked today, Onii-san~<sprite=0>"

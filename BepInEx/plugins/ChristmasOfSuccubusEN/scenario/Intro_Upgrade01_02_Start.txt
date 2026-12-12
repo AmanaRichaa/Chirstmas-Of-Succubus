@@ -1,0 +1,24 @@
+@BGM:Stop
+@SE:Stop
+@BGM:BGM_Intro_SnowyVillage
+@Img:Left:Delete
+@Img:Right:Delete
+@Img:Center:Delete
+@Event:FadeOut
+@Event:SwitchMesageBox_Intro
+@Name:Delete
+@Img:Back:BG:Dining_Unlit_Noon
+@Event:FadeIn:WaitSys
+@Name:Delete
+I stored the wood I'd chopped in the Warehouse and headed back to the log cabin.
+@Name:Delete
+@Img:Center:Chara:Merino:Normal_Closed
+Merino happened to be lounging at the dining table.
+@Name:Merino
+@Img:Center:Chara:Merino:Normal_Open
+"Ooh, great work out there, Onii-san~<sprite=0><sprite=0><>How's it going? Smoothly?<sprite=0>"
+@Name:Merino
+@Img:Center:Chara:Merino:Normal_Open_S
+"Oh my, oh my, Onii-san, you're frozen stiff! Your ears are bright red.<>Why don't you sit over here and rest a bit?"
+@Name:Delete
+I decided to sit down across from Merino and catch my breath.

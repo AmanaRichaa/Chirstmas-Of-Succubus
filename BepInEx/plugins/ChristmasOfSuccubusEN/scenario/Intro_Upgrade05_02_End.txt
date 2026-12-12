@@ -1,0 +1,37 @@
+@BGM:Stop
+@SE:Stop
+@BGM:BGM_Intro_SnowyVillage
+@Img:Left:Delete
+@Img:Right:Delete
+@Img:Center:Delete
+@Name:Delete
+@Event:FadeOut
+@Event:SwitchMesageBox_Intro
+@Img:Back:BG:Bedroom_Evening
+@Event:FadeIn:WaitSys
+@Img:Center:Chara:Merino:Normal_Closed
+And then...<>once things had calmed down, I finally asked Merino about something that had been bugging me.
+@Name:Merino
+@Img:Center:Chara:Merino:Normal_Open_S
+"Huh? 'Did you ever really mean to cure my masochism?'"
+@Name:Merino
+@Img:Center:Chara:Merino:Eager_Smile
+"Of course I did! Obviously! I'm seriously worried about you, you know!"
+@Name:Merino
+@Img:Center:Chara:Merino:Drunk_Open
+"...But, like, it's your fault for being so cute...<>Like, when you react all hungry like that, I just can't help wanting to tease you..."
+@Img:Center:Chara:Merino:Drunk_Pout
+@Name:Merino
+"...And, like, I was happy watching you get more and more hooked on me..."
+@Name:Merino
+@Img:Center:Chara:Merino:Eager_Smile
+"Anyway! Point is, if you really wanna cure your masochism,<>we'll both need to get serious about it!"
+@Name:Merino
+@Img:Center:Chara:Merino:Drunk_Open
+"...Well, that's only if you seriously wanna cure your masochism too...<sprite=0><sprite=0>"
+@Name:Merino
+@Img:Center:Chara:Merino:Drunk_Grin
+"......Let's do it again, okay?<sprite=0> More Maso Therapy<sprite=0>"
+@Name:Delete
+Seeing the delight on Merino's face, I couldn't come up with a single word—or reason—to refuse.
+@Event:FadeOut:WaitSys

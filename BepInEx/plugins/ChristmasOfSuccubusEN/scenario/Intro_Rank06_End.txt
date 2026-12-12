@@ -1,0 +1,43 @@
+@BGM:Stop
+@SE:Stop
+@BGM:BGM_Intro_SnowyVillage
+@Img:Left:Delete
+@Img:Right:Delete
+@Img:Center:Delete
+@Name:Delete
+@Event:FadeOut
+@Event:SwitchMesageBox_Intro
+@Img:Back:BG:Room
+@Event:FadeIn:WaitSys
+@Name:Merino
+@Img:Center:Chara:Merino:Normal_Open_S
+"Huh? Dream demons other than Christmas ones?"
+@Img:Center:Chara:Merino:Normal_Open
+"Well, I'd imagine there are. There's a dream demon for every human fantasy, after all.<>Just like the eight million gods, there could be dream demons for even the pettiest things, and it wouldn't be..."
+@Name:Delete
+@Img:Center:Chara:Merino:Normal_Open_S
+Just then, the intercom rang.<>I broke off our conversation to answer it, and there...
+@Img:Main:Chara:Tokiko:Normal
+"Please forgive me for calling at so late an hour. I am Tokiko, the dream demon who presides over the New Year.
+@Name:Tokiko
+I have come tonight with an earnest request: I humbly seek your assistance with the New Year preparations..."
+@Name:Delete
+On the screen was a bewitching woman, bowing her head reverently.<>Merino and I couldn't help looking at each other.
+@Name:Merino
+@Img:Center:Chara:Merino:Annoyed
+"Um... Onii-san? There's just one thing I'm going to say, okay?"
+@Name:Delete
+Merino stared straight into my eyes and raised her voice.
+@Name:Merino
+@Img:Center:Chara:Merino:Serious
+"'A wonderful wife' is me and me alone, got it!"
+@Name:Delete
+...For now, I'd at least hear her out.<>Keeping my complicated feelings to myself, I opened the front door.
+@Img:Front:BG:Epilogue1:Fade=1
+@Wait:1
+@Img:SpecialImage1:BG:Epilogue2
+@SE:SEIntro_Epilogue_Yokokudon
+@Wait:2
+@Img:SpecialImage2:BG:Epilogue3
+@SE:SEIntro_Epilogue_Piro
+@Wait:Input:5

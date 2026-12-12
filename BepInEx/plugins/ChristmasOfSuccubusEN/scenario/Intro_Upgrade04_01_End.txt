@@ -1,0 +1,30 @@
+@BGM:Stop
+@SE:Stop
+@BGM:BGM_Intro_SnowyVillage
+@Img:Left:Delete
+@Img:Right:Delete
+@Img:Center:Delete
+@Name:Delete
+@Event:FadeOut
+@Event:SwitchMesageBox_Intro
+@Img:Back:BG:Dining_Unlit_Noon
+@Event:FadeIn:WaitSys
+@Name:Merino
+@Img:Center:Chara:Merino:Drunk_Open
+"Pwaaaah!! Wow... I thought I was a goner...!"
+@Name:Delete
+@Img:Center:Chara:Merino:Drunk_Open_S
+The two of us collapsed side by side onto the log cabin's rug, sprawled out spread-eagle.
+@Name:Merino
+@Img:Center:Chara:Merino:Forced_Smile
+"I guess the sauna just got us all worked up...<sprite=0><>Doing lewd stuff and nearly passing out from the heat...<>We're such idiots, huh...!<sprite=0>"
+@Name:Delete
+Even so, Merino was laughing cheerfully.
+@Img:Center:Chara:Merino:Smile_Closed
+"But it made for a really great memory<sprite=0>
+@Img:Center:Chara:Merino:Drunk_Open
+Only if you're up for it, Onii-san... but let's go in again sometime<sprite=0> The sauna, I mean<sprite=0>"
+@Name:Delete
+@Img:Center:Chara:Merino:Smile_Closed
+The suggestion that we turn the heat down a bit next time was on the tip of my tongue,<>but seeing how much fun Merino was having, I left it at that.
+@Event:FadeOut:WaitSys

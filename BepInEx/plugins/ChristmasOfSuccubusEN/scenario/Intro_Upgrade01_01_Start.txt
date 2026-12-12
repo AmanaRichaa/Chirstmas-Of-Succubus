@@ -1,0 +1,84 @@
+@BGM:Stop
+@SE:Stop
+@BGM:BGM_Intro_SnowyVillage
+@Img:Left:Delete
+@Img:Right:Delete
+@Img:Center:Delete
+@Name:Delete
+@Event:FadeOut
+@Event:SwitchMesageBox_Intro
+A blizzard suddenly kicked up outside, and in no time everything turned white.<>Deciding it was too hard to keep working, I hurried back to the log cabin.
+@Img:Back:BG:Dining_Lit_Noon
+@Event:FadeIn:WaitSys
+@Img:Center:Chara:Merino:Normal_Open
+@Name:Merino
+"Oh, welcome baaack~<sprite=0><>It's turned into a blizzard out there, huh...<>I was just wondering if you were okay, Onii-san~<sprite=0>"
+@Img:Center:Chara:Merino:Normal_Open_S
+"Oh my, your poor hands are all numb with cold, Onii-san...
+@Img:Center:Chara:Merino:Normal_Open
+Hurry over here, and let's warm up by the fire together!<sprite=0>"
+@Name:Delete
+Merino patted the spot beside her on the sofa.
+@Name:Merino
+@Img:Center:Chara:Merino:Normal_Open_S
+"Hmm? What's with that dirty look?
+@Img:Center:Chara:Merino:Annoyed
+'I've been out there freezing in a blizzard doing all the work, and you've just been slacking off, all toasty in a warm room!'
+@Img:Center:Chara:Merino:Normal_Open_S
+Isn't that what your face is saying?"
+@Img:Center:Chara:Merino:Smile_Ehe
+"Sorryyy~<sprite=0> But it's cold outside, and I figured if I went out there, I'd catch a cold~<sprite=0>
+@Img:Center:Chara:Merino:Forced_Smile
+Just look at how skimpy my clothes are!<sprite=0>"
+@Img:Center:Chara:Merino:Normal_Open_S
+"'Put some clothes on'?
+@Img:Center:Chara:Merino:Smile_Ehe
+But this is all I've got~... Just a bikini and a sweater~..."
+@Img:Center:Chara:Merino:Normal_Open
+"So I've decided to stay home all alone, quietly and diligently keeping watch over the fire!
+@Img:Center:Chara:Merino:Eager_Smile
+How's that?<sprite=0> Pretty admirable, right?<sprite=0>"
+@Img:Center:Chara:Merino:Forced_Smile
+"Gonna get mad? Eek~<sprite=0>
+@Img:Center:Chara:Merino:Smile_Ehe
+But, like, there are things that only I can do, you know~...<sprite=0>"
+@Name:Delete
+@Img:Center:Chara:Merino:Drunk_Grin
+Saying that, Merino narrowed her eyes and looked over at me.<>She had the face of someone who'd just thought of something.
+@Name:Merino
+@Img:Center:Chara:Merino:Drunk_Open
+"...Phew~<sprite=0> It really is warm inside the house, huh~<sprite=0><>Maybe I made the fire a bit too strong. I'm getting all sweaty...<sprite=0>"
+@Name:Delete
+@Img:Center:Chara:Merino:Drunk_Grin
+As she spoke, Merino pinched the collar of her sweater between her fingertips and started fanning herself with it, flap-flap.
+@Name:Merino
+@Img:Center:Chara:Merino:Drunk_Open
+"When it's hot, you do it like this~... and let all the heat out<sprite=0><>All the heat that got trapped around my boobs...<sprite=0>"
+@Name:Delete
+@Event:PinkFlash
+Waft...<sprite=0>
+@Name:Merino
+@Img:Center:Chara:Merino:Drunk_Open
+"...Oh my?<sprite=0> What's the matter, Onii-san?<sprite=0>"
+@Name:Delete
+@Event:PinkFlash
+...Waaaaft...<sprite=0>
+@Name:Merino
+@Img:Center:Chara:Merino:Drunk_Grin
+"Nfufu~?<sprite=0> Is something on your mind?<sprite=0><>Go ahead, go ahead<sprite=0> Don't be shy, just say it~<sprite=0>"
+@Img:Center:Chara:Merino:Drunk_Open
+"Huh?<sprite=0> 'It's nothing'?<sprite=0><>Are you suuure?<sprite=0>"
+@Img:Center:Chara:Merino:Drunk_Open
+"...Aww, getting all shy~<sprite=0> Do you think I haven't noticed?<sprite=0>"
+@Img:Center:Chara:Merino:Drunk_Grin
+"Your c-o-c-k<sprite=0> It's hard, isn't it?<sprite=0>"
+@Img:Center:Chara:Merino:Drunk_Open
+"...Ahaha<sprite=0> It got even bigger when I pointed it out~<sprite=0>
+@Img:Center:Chara:Merino:Drunk_Grin
+Your nose twitch-twitching as you sniffed my boobs, Onii-san,<>and your willy twitch-twitching too,<>I noticed aaall of it, you know?<sprite=0>"
+@Img:Center:Chara:Merino:Drunk_Open
+"The heat off my boobs got you all hot and bothered, right?<sprite=0><>...From my thick 'female musk'...<sprite=0>"
+@Img:Center:Chara:Merino:Drunk_Open
+"Then for a scent-fetish Onii-san like you~<sprite=0><>how about I give you some extra-special service?<sprite=0>"
+@Img:Center:Chara:Merino:Drunk_Grin
+"This ultra-concentrated scent that's been getting steamier and steamier under these boobs since this morning...<sprite=0><>I'm gonna let it all out, just for you, Onii-san~<sprite=0>"

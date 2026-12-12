@@ -1,0 +1,59 @@
+@BGM:Stop
+@SE:Stop
+@BGM:BGM_Intro_SnowyVillage
+@Img:Left:Delete
+@Img:Right:Delete
+@Img:Center:Delete
+@Name:Delete
+@Event:FadeOut
+@Img:Back:BG:Dining_Lit_Noon
+@Event:SwitchMesageBox_Intro
+@Event:FadeIn:WaitSys
+@Img:Center:Chara:Merino:Normal_Open
+@Name:Merino
+"Oniii-san!<sprite=0> Thanks for all your hard work today!<sprite=0>"
+@Name:Delete
+Merino greeted me brightly as I came back from work.<>A carefree, innocent smile. And yet—
+@Name:Merino
+@Img:Center:Chara:Merino:Drunk_Open
+"Wait...<sprite=0> You're already hard?<sprite=0> Hey, hey~<sprite=0><>What kind of fantasies were you having out there? Honestly~<sprite=0><sprite=0><sprite=0>"
+@Name:Delete
+Lately, whenever I saw Merino's face, I'd remember the other day, and my lower half would react on its own.<>Even after being humiliated like that... even so—
+@Name:Merino
+@Img:Center:Chara:Merino:Drunk_Grin
+"Ehehe~<sprite=0> I'm just guessing, but were you thinking something like,<>'I want her to be mean to me while she makes my willy feel good<sprite=0>'?"
+@Name:Merino
+@Img:Center:Chara:Merino:Drunk_Open
+"If you're up for it, Onii-san, I'll be mean to you as many times as you like~<sprite=0> How about it~?<sprite=0>"
+@Name:Delete
+I shook my head, trying to shake off the temptation.
+@Name:Merino
+@Img:Center:Chara:Merino:Drunk_Open
+"Eeh~?<sprite=0> Really? You're not forcing yourself?<sprite=0><>It's just the two of us here~<sprite=0> You're allowed to be honest, you know?<sprite=0>"
+@Name:Merino
+@Img:Center:Chara:Merino:Normal_Open_S
+"...Huh? 'If we keep doing stuff like that, I'll turn into a masochist'...?"
+@Name:Merino
+@Img:Center:Chara:Merino:Normal_Open_S
+"..............."
+@Name:Merino
+@Img:Center:Chara:Merino:Normal_Open_S
+"...Um, actually, you're a masochist, aren't you, Onii-san?<>Not 'turn into' one. You already are."
+@Name:Delete
+I shook my head desperately.
+@Name:Merino
+@Img:Center:Chara:Merino:Eager_Smile
+"No, no! It's not, like, 'Merino's fault' or anything!<>I knew you were a masochist,<>and I did it to make you happy, okay!?"
+@Name:Merino
+@Img:Center:Chara:Merino:Eager_Smile
+"This isn't some chicken-or-the-egg kind of thing!
+@Img:Center:Chara:Merino:Serious
+Listen, okay!? Calm down and hear me out, okay!? You are a masochist! A total masochist, even!"
+@Name:Merino
+@Img:Center:Chara:Merino:Serious
+"Well, well... You're a stubborn one.
+@Img:Center:Chara:Merino:Drunk_Open
+Then shall we put it to the test?<sprite=0><sprite=0><>Whether or not you're a masochist...<sprite=0>"
+@Name:Merino
+@Img:Center:Chara:Merino:Drunk_Grin
+"Let's go to bed...<sprite=0> I'll make you understand, nice and slowly~<sprite=0><sprite=0><>Just how pathetic a masochist you are...<sprite=0><sprite=0><sprite=0>"

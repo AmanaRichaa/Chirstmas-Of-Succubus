@@ -1,0 +1,128 @@
+@BGM:Stop
+@SE:Stop
+@BGM:BGM_Intro_SnowyVillage
+@Img:Left:Delete
+@Img:Right:Delete
+@Img:Center:Delete
+@Name:Delete
+@Event:FadeOut
+@Event:SwitchMesageBox_Intro
+@Img:Back:BG:Dining_Lit_Noon
+@Event:FadeIn:WaitSys
+Christmas Eve had arrived at last.<>Thanks to all our preparations, the forest was decked out in festive Christmas decorations.
+@Name:Delete
+The little people had the day off too.<>Caught up in the Christmas mood filling the air, they seemed a bit giddy.
+@Name:Delete
+Merino, meanwhile, was sitting at her desk with an unusually serious face,<>sorting out the delivery list for tonight's final job: "present delivery."
+@Name:Merino
+@Img:Center:Chara:Merino:Normal_Open_S
+"...This house has brothers, so they need two...<>...And these two are different colors, so make sure not to mix them up..."
+@Name:Delete
+I absently watched Merino's profile.
+@Name:Delete
+How long had it been since I was dragged here against my will?<>Tossed about by wave after wave of work raining down on me, it felt like today had come in the blink of an eye.
+@Name:Delete
+What had I been doing all this work for?<>While I was working, I'd never had time to face that question.
+@Name:Delete
+I made some hot cocoa for the hardworking Merino<>and sat down across the table from her.
+@Name:Merino
+@Img:Center:Chara:Merino:Normal_Open
+"Wow!<sprite=0> You're so sweet, Onii-san<sprite=0> Don't mind if I do~<sprite=0>"
+@Name:Delete
+Merino was the same as always.<>I stayed in my seat and waited for her to finish her work.
+@Name:Merino
+@Img:Center:Chara:Merino:Normal_Closed
+"...Yep, that does it. All done~<sprite=0> Tonight's deliveries are all set~<sprite=0>"
+@Name:Delete
+Merino let her pen tumble onto the table, rolled her shoulders, and let out a breath.<>When I told her she'd done good work, she turned a smile my way.
+@Name:Merino
+@Img:Center:Chara:Merino:Normal_Open
+"What are you talking about~?<sprite=0> It's all thanks to you that things went so smoothly, Onii-san<sprite=0>"
+@Name:Merino
+@Img:Center:Chara:Merino:Normal_Closed
+"You're the one who did all the hard work, Onii-san<sprite=0>
+@Img:Center:Chara:Merino:Forced_Smile
+...You got dragged here without a clue what was going on,<>then got aaall the hassle dumped on you, and still handled it so diligently...<>I'm really grateful, you know?<sprite=0>"
+@Img:Center:Chara:Merino:Normal_Grin
+"So anyway... I told you at the very start, didn't I? That once the preparations were done,<>you'd get anything you like from Santa!"
+@Img:Center:Chara:Merino:Smile_Closed
+"Here you go! This is it!"
+@Name:Delete
+Merino handed me a Christmas card.<>When I opened it, there was a small space inside for writing something, like a notecard.
+@Name:Merino
+@Img:Center:Chara:Merino:Normal_Open
+"Write one thing you want on it, anything at all.<>Then just leave it by your pillow, and while you're asleep, Santa will come<>and leave you a present<sprite=0>"
+@Img:Center:Chara:Merino:Doya
+"As for the present, pretty much anything goes!<>You could even get five quadrillion yen!
+@Img:Center:Chara:Merino:Smile_Ehe
+...Though it'd probably come as a check or something..."
+@Img:Center:Chara:Merino:Normal_Open
+"So, have you already decided what you're going to wish for, Onii-san?<sprite=0>"
+@Img:Center:Chara:Merino:Normal_Open_S
+"...'A wonderful wife'...?"
+@Img:Center:Chara:Merino:Forced_Smile
+"...Pfft, ahahahahahahahahaha!<sprite=0><sprite=0><sprite=0><sprite=0><>'A wonderful wife'!? What even is thaaat?<sprite=0>"
+@Img:Center:Chara:Merino:Forced_Smile
+"No, no, I'm sure it's fine~<sprite=0> It's just, that's such a cute wish!<sprite=0><sprite=0>"
+@Img:Center:Chara:Merino:Smile_Ehe
+"Goodness, though... I bet someone like you would find one soon enough without even asking for it<sprite=0><>I mean, you're nice enough to devote yourself to a dream demon you'd never even met."
+@Img:Center:Chara:Merino:Forced_Smile
+"Fufu<sprite=0> Got it<sprite=0> Then go ahead and write that down~<sprite=0><>I'm sure Santa will grant your wish<sprite=0>"
+@Img:Center:Chara:Merino:Serious
+"Oh, but, but, Santa only visits children who are asleep, you know?
+@Img:Center:Chara:Merino:Normal_Open
+So no staying up late. Make sure you get to sleep, okay?"
+@Img:Center:Chara:Merino:Normal_Closed
+"All right... So that means all the preparations we had to do are finished..."
+@Img:Center:Chara:Merino:Smile_Closed
+"Come on, Onii-san! It's Christmas Eve! Let's party!<>Let's drink, eat, have fun, and make today the best memory ever!"
+ 
+@Event:FadeOut:WaitSys
+@Img:Back:BG:Dining_Lit_Night
+@Event:FadeIn:WaitSys
+@Name:Merino
+@Img:Center:Chara:Merino:Smile_Ehe
+"Phew~...<sprite=0> Wow, we really pigged out, huh<sprite=0> I'm so full it hurts<sprite=0>"
+@Img:Center:Chara:Merino:Doya
+"The little ones kept bringing out one thing after another,<>so the table ended up super lavish, huh... That was amazing...<sprite=0>"
+@Img:Center:Chara:Merino:Smile_Closed
+"I've never had such a fun Christmas party in my whole life<sprite=0>
+@Img:Center:Chara:Merino:Smile_Ehe
+...Well, I only came into being this year, but still!<sprite=0>"
+@Img:Center:Chara:Merino:Normal_Open
+"Did you have fun too, Onii-san?<sprite=0> <>Fufu, though there's no way you didn't, after we laughed together till our sides hurt<sprite=0>"
+@Img:Center:Chara:Merino:Forced_Smile
+"...Oh, look. It's already gotten this late..."
+@Name:Delete
+Merino looked up at the clock on the wall and narrowed her eyes, a little wistfully.<>Outside, snow was falling softly, and everything was wrapped in a hushed stillness.
+@Name:Merino
+@Img:Center:Chara:Merino:Normal_Closed
+"It's not long now until I head out to deliver the Christmas presents...
+@Img:Center:Chara:Merino:Normal_Open
+Oh, right, Onii-san, did you write your request to Santa and put it by your pillow?"
+@Img:Center:Chara:Merino:Normal_Open
+"Mm-hmm, perfect<sprite=0>
+@Img:Center:Chara:Merino:Normal_Closed
+Once I head out on my deliveries, you sleep soundly till morning, okay?<>Otherwise Santa can't leave your present."
+@Name:Delete
+Merino broke off there and quietly stepped up right in front of me.<>Her eyes, looking straight into mine, seemed a bit more teary than usual.
+@Name:Merino
+@Img:Center:Chara:Merino:Smile_Closed
+"I'm truly grateful to you, Onii-san. And not just for the preparations, okay?<>For spending such fun times with me like this, for making so many memories with me..."
+@Img:Center:Chara:Merino:Normal_Closed
+"...I told you I'd disappear at Christmas, didn't I?<>That doesn't mean 'my job's done, so that's it for this year, see you next year' or anything."
+@Img:Center:Chara:Merino:Forced_Smile
+"I'll vanish. I'm only this year's Christmas dream demon.<>So these last few hours until this year's Christmas arrives are all the time I have left to be here."
+@Img:Center:Chara:Merino:Forced_Smile
+"And you were so, so good to someone like me.<>You gave me so, so many things."
+@Img:Center:Chara:Merino:Drunk_Pout
+"So... so may I ask for just one more thing,<>just one last thing?"
+@Img:Center:Chara:Merino:Drunk_Pout
+"I want a 'special memory' with you, Onii-san.<>No... one that will be a 'special memory' for you, too."
+@Img:Center:Chara:Merino:Drunk_Pout
+"I've been a little mean to you, Onii-san, and made you do embarrassing things too...<>but tonight, instead of bullying you,<>...I'd like to have sex where we both really want each other...<sprite=0>"
+@Name:Delete
+Merino gently held out her pale hand and tenderly laced her fingers with mine.
+@Name:Merino
+@Img:Center:Chara:Merino:Drunk_Open
+"Come to the bedroom<sprite=0><>One last time, I'll give you the very best 'service'...<>so sweet and melting that you'll never be able to forget me as long as you live...<sprite=0>"

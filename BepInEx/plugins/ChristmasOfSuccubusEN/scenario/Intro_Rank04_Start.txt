@@ -1,0 +1,89 @@
+@BGM:Stop
+@SE:Stop
+@BGM:BGM_Intro_SnowyVillage
+@Img:Left:Delete
+@Img:Right:Delete
+@Img:Center:Delete
+@Name:Delete
+@Event:FadeOut
+@Event:SwitchMesageBox_Intro
+@Img:Back:BG:Dining_Lit_Morning
+@Event:FadeIn:WaitSys
+With the Christmas preparations finally in the home stretch, tonight the two of us were getting started on prepping Christmas dinner.
+@Name:Merino
+@Img:Center:Chara:Merino:Eager_Smile
+"When I say Christmas, you think~?<sprite=0> Okay! Onii-san, what is it!?"
+@Img:Center:Chara:Merino:Eager_Smile
+"...Chicken! Correct! It's roast chicken~<sprite=0>
+@Img:Center:Chara:Merino:Doya
+Don't you just wanna eat some? Chicken, all nice and roasted!"
+@Img:Center:Chara:Merino:Smile_Ehe
+"Well, brining a whole bird or marinating it and letting it rest takes two or three days...<>but thanks to the little people's mysterious powers, you just chuck the ingredients into the Big Pot and somehow it's done..."
+@Img:Center:Chara:Merino:Serious
+"So anyway, what are we doing today, you ask? Taste-testing!"
+@Img:Center:Chara:Merino:Serious
+"We taste the dishes for the dinner ahead of time, and if anything's off, we have the little people adjust it!
+@Img:Center:Chara:Merino:Eager_Smile
+That's the plan! Let's dig in right away!"
+@Name:Delete
+@Img:Center:Chara:Merino:Normal_Closed
+I handed the materials we'd gathered so far to the little people and had them mix everything into the Big Pot.<>Right away, finished dishes came popping out one after another!
+@Name:Merino
+@Img:Center:Chara:Merino:Normal_Open
+"Waaah~!<sprite=0><sprite=0> Chicken! It's chicken! And isn't that soup, too!?<sprite=0><>Mashed potatoes! Caprese! Salad! Oh, this is the beeest!<sprite=0>"
+@Name:Delete
+Merino's wings and tail bounced with glee as she gazed happily at the dishes lined up on the table.
+@Name:Delete
+The thought came to me out of nowhere: even dinner on some ordinary day would be fun if I could make it and eat it with someone like this.
+@Name:Merino
+@Img:Center:Chara:Merino:Normal_Grin
+"Oh, what's thiiis...?<sprite=0> It's mulled wine~<sprite=0><>I love this stuff<sprite=0> Can I have some!?<sprite=0>"
+@Img:Center:Chara:Merino:Smile_Ehe
+"Sniff, sniff...<sprite=0> Haaah...<sprite=0> Cinnamon~...<sprite=0><>Now that's the smell of Christmas, isn't it...<sprite=0>"
+@Img:Center:Chara:Merino:Smile_Ehe
+"Okay, okay, time for a sip...<sprite=0> Gulp...<sprite=0><>Oohh...<sprite=0> That hits the spot~...<sprite=0><sprite=0>"
+@Img:Center:Chara:Merino:Smile_Ehe
+"...Gulp, glug...<sprite=0> Pwaah~<sprite=0>
+@Img:Center:Chara:Merino:Drunk_Open
+I could drink this stuff all night long~...<sprite=0>"
+@Img:Center:Chara:Merino:Drunk_Open
+"Seriously, all night long... It's just...<>the ceiling kinda feels like it's spinning, though~...<sprite=0>"
+@Img:Center:Chara:Merino:Drunk_Grin
+"Aheheh...<sprite=0> I'm getting all warm and toasty~<sprite=0>
+@Img:Center:Chara:Merino:Drunk_Open
+Oh, I know~<sprite=0> How about you, Onii-san?<sprite=0> It's yummy, this mulled wine~<sprite=0>"
+@Name:Delete
+Merino came toddling over on unsteady feet—then promptly tipped right over and slumped against me.
+@Name:Merino
+@Img:Center:Chara:Merino:Drunk_Grin
+"Whoopsie-daisy~<sprite=0> Oh, sorry 'bout that~<sprite=0> My feet are a little...<sprite=0><>...Ooh<sprite=0> Your body's so big and warm, Onii-san...<sprite=0>"
+@Img:Center:Chara:Merino:Drunk_Open
+"The alcohol~?<sprite=0> Nooo~<sprite=0> I can hold my drink<sprite=0> I mean, it's just mulled wine, y'know~?<sprite=0>
+@Img:Center:Chara:Merino:Drunk_Grin
+This is just~<sprite=0> ...more like, I got a whiff of you, Onii-san, and my head went all floaty, y'know<sprite=0>"
+@Img:Center:Chara:Merino:Drunk_Open_S
+"Sooo... just a little longer like this...<sprite=0>
+@Img:Center:Chara:Merino:Drunk_Grin
+Ehe~<sprite=0> You're really so sweet, Onii-san~...<sprite=0>"
+@Img:Center:Chara:Merino:Drunk_Open
+"At first, it was just so I could dump all the annoying work on you...<sprite=0><>But you turned out to be so kind... so dependable..."
+@Img:Center:Chara:Merino:Drunk_Open
+"...It's going to end, isn't it...<>Christmas will be here soon... and then..."
+@Img:Center:Chara:Merino:Drunk_Pout
+"...I don't want that."
+@Img:Center:Chara:Merino:Drunk_Pout
+"Why."
+@Img:Center:Chara:Merino:Drunk_Pout
+"Why is it that I have to disappear?"
+@Img:Center:Chara:Merino:Drunk_Pout
+"...Even I want to be with someone I love... like this, forever..."
+@Img:Center:Chara:Merino:Drunk_Open
+"...A-Ahaha!<sprite=0> Onii-san, whaaat's with that face!?<sprite=0><>Geez~ Why are you the one who looks like it hurts?<sprite=0>"
+@Img:Center:Chara:Merino:Drunk_Open
+"You get to have fun like this until Christmas, get your present from Santa,<>and then you get to go home, right?<sprite=0> So you'd be missing out if you didn't enjoy it~<sprite=0>"
+@Img:Center:Chara:Merino:Drunk_Open
+"Don't tell me... you're lonely?<sprite=0> Kyaa~<sprite=0><>Geez, Onii-san, honestly<sprite=0> I'm a dream demon, remember?<sprite=0> You don't have to worry about it<sprite=0>"
+@Img:Center:Chara:Merino:Drunk_Grin
+"Oh, I know<sprite=0> So you won't be lonely tonight, Onii-san~<sprite=0><>how about I spoil you lots and lots~?<sprite=0><sprite=0>"
+@Img:Center:Chara:Merino:Drunk_Open
+"Yeah, let's do that~<sprite=0> C'mon, c'mon, let'sh go to bed~!<sprite=0>"
