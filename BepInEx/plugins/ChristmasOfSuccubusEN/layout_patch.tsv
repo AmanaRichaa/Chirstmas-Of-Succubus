@@ -116,3 +116,6 @@ S1	/UI/TargetRoot[1]/ForestUpgradeView[10]/ForestUpgradeTreeView[2]/Surface[1]/V
 S1	/UI/TargetRoot[1]/ForestUpgradeView[10]/ForestUpgradeTreeView[2]/Surface[1]/Viewport[3]/Content[0]/*/NodesRoot[3]/LittlePerson[1]/*/NodeNameText[2]	autosize	9.5,16
 S1	/UI/TargetRoot[1]/ForestUpgradeView[10]/ForestUpgradeTreeView[2]/Surface[1]/Viewport[3]/Content[0]/*/NodesRoot[3]/Cg[2]/*/NodeNameText[2]	size	144,34
 S1	/UI/TargetRoot[1]/ForestUpgradeView[10]/ForestUpgradeTreeView[2]/Surface[1]/Viewport[3]/Content[0]/*/NodesRoot[3]/Cg[2]/*/NodeNameText[2]	autosize	8.5,16
+S1	/UI/TargetRoot[1]/CommonUIRoot[22]/InitialExplanationView[5]/InfoAreaRoot[1]/WindowRoot[1]/ContentRoot[4]/BodyRoot[1]/BodyText[0]	autosize	18,25
+S1	/UI/TargetRoot[1]/CommonUIRoot[22]/InitialExplanationView[5]/InfoAreaRoot[1]/WindowRoot[1]/ContentRoot[4]/BodyRoot[1]/BodyText[0]	wrap	Normal
+S1	/UI/TargetRoot[1]/ForestLittlePeopleView[9]/ForestWorkManagementView[1]/Panel[0]/Cost[9]	autosize	13,18
